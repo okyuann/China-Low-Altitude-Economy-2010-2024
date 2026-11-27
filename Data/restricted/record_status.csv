@@ -1,0 +1,2431 @@
+year,region,indicator,status
+2010,Beijing,A1,Archived zero; register coverage unresolved
+2010,Beijing,A2,Documented pre-commercial zero
+2010,Beijing,A3,Archive status unresolved
+2010,Beijing,A4,Archive status unresolved
+2010,Beijing,B1,Archive status unresolved
+2010,Beijing,B2,Archive status unresolved
+2010,Beijing,B3,Archive status unresolved
+2010,Beijing,B4,Original anchor/observed status unresolved
+2010,Beijing,B5,Archive status unresolved
+2010,Beijing,C1,Archive status unresolved
+2010,Beijing,C2,Archive status unresolved
+2010,Beijing,C3,Archive status unresolved
+2010,Beijing,C4,Archive status unresolved
+2010,Beijing,D1,Archive status unresolved
+2010,Beijing,D2,Archived zero; policy corpus coverage unresolved
+2010,Beijing,D3,Archive status unresolved
+2010,Beijing,E1,Archive status unresolved
+2010,Beijing,E2,Geometric backcast
+2010,Chongqing,A1,Archived zero; register coverage unresolved
+2010,Chongqing,A2,Documented pre-commercial zero
+2010,Chongqing,A3,Archive status unresolved
+2010,Chongqing,A4,Archive status unresolved
+2010,Chongqing,B1,Archive status unresolved
+2010,Chongqing,B2,Archive status unresolved
+2010,Chongqing,B3,Archive status unresolved
+2010,Chongqing,B4,Original anchor/observed status unresolved
+2010,Chongqing,B5,Archive status unresolved
+2010,Chongqing,C1,Archive status unresolved
+2010,Chongqing,C2,Archive status unresolved
+2010,Chongqing,C3,Archive status unresolved
+2010,Chongqing,C4,Archive status unresolved
+2010,Chongqing,D1,Archive status unresolved
+2010,Chongqing,D2,Archived zero; policy corpus coverage unresolved
+2010,Chongqing,D3,Archive status unresolved
+2010,Chongqing,E1,Archive status unresolved
+2010,Chongqing,E2,Geometric backcast
+2010,Guangdong,A1,Archived zero; register coverage unresolved
+2010,Guangdong,A2,Documented pre-commercial zero
+2010,Guangdong,A3,Archive status unresolved
+2010,Guangdong,A4,Archive status unresolved
+2010,Guangdong,B1,Archive status unresolved
+2010,Guangdong,B2,Archive status unresolved
+2010,Guangdong,B3,Archive status unresolved
+2010,Guangdong,B4,Original anchor/observed status unresolved
+2010,Guangdong,B5,Archive status unresolved
+2010,Guangdong,C1,Archive status unresolved
+2010,Guangdong,C2,Archive status unresolved
+2010,Guangdong,C3,Archive status unresolved
+2010,Guangdong,C4,Archive status unresolved
+2010,Guangdong,D1,Archive status unresolved
+2010,Guangdong,D2,Archived zero; policy corpus coverage unresolved
+2010,Guangdong,D3,Archive status unresolved
+2010,Guangdong,E1,Archive status unresolved
+2010,Guangdong,E2,Geometric backcast
+2010,Jiangsu,A1,Archived zero; register coverage unresolved
+2010,Jiangsu,A2,Documented pre-commercial zero
+2010,Jiangsu,A3,Archive status unresolved
+2010,Jiangsu,A4,Archive status unresolved
+2010,Jiangsu,B1,Archive status unresolved
+2010,Jiangsu,B2,Archive status unresolved
+2010,Jiangsu,B3,Archive status unresolved
+2010,Jiangsu,B4,Original anchor/observed status unresolved
+2010,Jiangsu,B5,Archive status unresolved
+2010,Jiangsu,C1,Archive status unresolved
+2010,Jiangsu,C2,Archive status unresolved
+2010,Jiangsu,C3,Archive status unresolved
+2010,Jiangsu,C4,Archive status unresolved
+2010,Jiangsu,D1,Archive status unresolved
+2010,Jiangsu,D2,Archived zero; policy corpus coverage unresolved
+2010,Jiangsu,D3,Archive status unresolved
+2010,Jiangsu,E1,Archive status unresolved
+2010,Jiangsu,E2,Geometric backcast
+2010,Shaanxi,A1,Archived zero; register coverage unresolved
+2010,Shaanxi,A2,Documented pre-commercial zero
+2010,Shaanxi,A3,Archive status unresolved
+2010,Shaanxi,A4,Archive status unresolved
+2010,Shaanxi,B1,Archive status unresolved
+2010,Shaanxi,B2,Archive status unresolved
+2010,Shaanxi,B3,Archive status unresolved
+2010,Shaanxi,B4,Original anchor/observed status unresolved
+2010,Shaanxi,B5,Archive status unresolved
+2010,Shaanxi,C1,Archive status unresolved
+2010,Shaanxi,C2,Archive status unresolved
+2010,Shaanxi,C3,Archive status unresolved
+2010,Shaanxi,C4,Archive status unresolved
+2010,Shaanxi,D1,Archive status unresolved
+2010,Shaanxi,D2,Archived zero; policy corpus coverage unresolved
+2010,Shaanxi,D3,Archive status unresolved
+2010,Shaanxi,E1,Archive status unresolved
+2010,Shaanxi,E2,Geometric backcast
+2010,Shanghai,A1,Archived zero; register coverage unresolved
+2010,Shanghai,A2,Documented pre-commercial zero
+2010,Shanghai,A3,Archive status unresolved
+2010,Shanghai,A4,Archive status unresolved
+2010,Shanghai,B1,Archive status unresolved
+2010,Shanghai,B2,Archive status unresolved
+2010,Shanghai,B3,Archive status unresolved
+2010,Shanghai,B4,Original anchor/observed status unresolved
+2010,Shanghai,B5,Archive status unresolved
+2010,Shanghai,C1,Archive status unresolved
+2010,Shanghai,C2,Archive status unresolved
+2010,Shanghai,C3,Archive status unresolved
+2010,Shanghai,C4,Archive status unresolved
+2010,Shanghai,D1,Archive status unresolved
+2010,Shanghai,D2,Archived zero; policy corpus coverage unresolved
+2010,Shanghai,D3,Archive status unresolved
+2010,Shanghai,E1,Archive status unresolved
+2010,Shanghai,E2,Geometric backcast
+2010,Sichuan,A1,Archived zero; register coverage unresolved
+2010,Sichuan,A2,Documented pre-commercial zero
+2010,Sichuan,A3,Archive status unresolved
+2010,Sichuan,A4,Archive status unresolved
+2010,Sichuan,B1,Archive status unresolved
+2010,Sichuan,B2,Archive status unresolved
+2010,Sichuan,B3,Archive status unresolved
+2010,Sichuan,B4,Original anchor/observed status unresolved
+2010,Sichuan,B5,Archive status unresolved
+2010,Sichuan,C1,Archive status unresolved
+2010,Sichuan,C2,Archive status unresolved
+2010,Sichuan,C3,Archive status unresolved
+2010,Sichuan,C4,Archive status unresolved
+2010,Sichuan,D1,Archive status unresolved
+2010,Sichuan,D2,Archived zero; policy corpus coverage unresolved
+2010,Sichuan,D3,Archive status unresolved
+2010,Sichuan,E1,Archive status unresolved
+2010,Sichuan,E2,Geometric backcast
+2010,Tianjin,A1,Archived zero; register coverage unresolved
+2010,Tianjin,A2,Documented pre-commercial zero
+2010,Tianjin,A3,Archive status unresolved
+2010,Tianjin,A4,Archive status unresolved
+2010,Tianjin,B1,Archive status unresolved
+2010,Tianjin,B2,Archive status unresolved
+2010,Tianjin,B3,Archive status unresolved
+2010,Tianjin,B4,Original anchor/observed status unresolved
+2010,Tianjin,B5,Archive status unresolved
+2010,Tianjin,C1,Archive status unresolved
+2010,Tianjin,C2,Archive status unresolved
+2010,Tianjin,C3,Archive status unresolved
+2010,Tianjin,C4,Archive status unresolved
+2010,Tianjin,D1,Archive status unresolved
+2010,Tianjin,D2,Archived zero; policy corpus coverage unresolved
+2010,Tianjin,D3,Archive status unresolved
+2010,Tianjin,E1,Archive status unresolved
+2010,Tianjin,E2,Geometric backcast
+2010,Zhejiang,A1,Archived zero; register coverage unresolved
+2010,Zhejiang,A2,Documented pre-commercial zero
+2010,Zhejiang,A3,Archive status unresolved
+2010,Zhejiang,A4,Archive status unresolved
+2010,Zhejiang,B1,Archive status unresolved
+2010,Zhejiang,B2,Archive status unresolved
+2010,Zhejiang,B3,Archive status unresolved
+2010,Zhejiang,B4,Original anchor/observed status unresolved
+2010,Zhejiang,B5,Archive status unresolved
+2010,Zhejiang,C1,Archive status unresolved
+2010,Zhejiang,C2,Archive status unresolved
+2010,Zhejiang,C3,Archive status unresolved
+2010,Zhejiang,C4,Archive status unresolved
+2010,Zhejiang,D1,Archive status unresolved
+2010,Zhejiang,D2,Archived zero; policy corpus coverage unresolved
+2010,Zhejiang,D3,Archive status unresolved
+2010,Zhejiang,E1,Archive status unresolved
+2010,Zhejiang,E2,Geometric backcast
+2011,Beijing,A1,Archived zero; register coverage unresolved
+2011,Beijing,A2,Documented pre-commercial zero
+2011,Beijing,A3,Archive status unresolved
+2011,Beijing,A4,Archive status unresolved
+2011,Beijing,B1,Archive status unresolved
+2011,Beijing,B2,Archive status unresolved
+2011,Beijing,B3,Archive status unresolved
+2011,Beijing,B4,Original anchor/observed status unresolved
+2011,Beijing,B5,Archive status unresolved
+2011,Beijing,C1,Archive status unresolved
+2011,Beijing,C2,Archive status unresolved
+2011,Beijing,C3,Archive status unresolved
+2011,Beijing,C4,Archive status unresolved
+2011,Beijing,D1,Archive status unresolved
+2011,Beijing,D2,Archived zero; policy corpus coverage unresolved
+2011,Beijing,D3,Archive status unresolved
+2011,Beijing,E1,Archive status unresolved
+2011,Beijing,E2,Matches Peking University September 2024 release
+2011,Chongqing,A1,Archived zero; register coverage unresolved
+2011,Chongqing,A2,Documented pre-commercial zero
+2011,Chongqing,A3,Archive status unresolved
+2011,Chongqing,A4,Archive status unresolved
+2011,Chongqing,B1,Archive status unresolved
+2011,Chongqing,B2,Archive status unresolved
+2011,Chongqing,B3,Archive status unresolved
+2011,Chongqing,B4,Original anchor/observed status unresolved
+2011,Chongqing,B5,Archive status unresolved
+2011,Chongqing,C1,Archive status unresolved
+2011,Chongqing,C2,Archive status unresolved
+2011,Chongqing,C3,Archive status unresolved
+2011,Chongqing,C4,Archive status unresolved
+2011,Chongqing,D1,Archive status unresolved
+2011,Chongqing,D2,Archived zero; policy corpus coverage unresolved
+2011,Chongqing,D3,Archive status unresolved
+2011,Chongqing,E1,Archive status unresolved
+2011,Chongqing,E2,Matches Peking University September 2024 release
+2011,Guangdong,A1,Archived zero; register coverage unresolved
+2011,Guangdong,A2,Documented pre-commercial zero
+2011,Guangdong,A3,Archive status unresolved
+2011,Guangdong,A4,Archive status unresolved
+2011,Guangdong,B1,Archive status unresolved
+2011,Guangdong,B2,Archive status unresolved
+2011,Guangdong,B3,Archive status unresolved
+2011,Guangdong,B4,Original anchor/observed status unresolved
+2011,Guangdong,B5,Archive status unresolved
+2011,Guangdong,C1,Archive status unresolved
+2011,Guangdong,C2,Archive status unresolved
+2011,Guangdong,C3,Archive status unresolved
+2011,Guangdong,C4,Archive status unresolved
+2011,Guangdong,D1,Archive status unresolved
+2011,Guangdong,D2,Archived zero; policy corpus coverage unresolved
+2011,Guangdong,D3,Archive status unresolved
+2011,Guangdong,E1,Archive status unresolved
+2011,Guangdong,E2,Matches Peking University September 2024 release
+2011,Jiangsu,A1,Archived zero; register coverage unresolved
+2011,Jiangsu,A2,Documented pre-commercial zero
+2011,Jiangsu,A3,Archive status unresolved
+2011,Jiangsu,A4,Archive status unresolved
+2011,Jiangsu,B1,Archive status unresolved
+2011,Jiangsu,B2,Archive status unresolved
+2011,Jiangsu,B3,Archive status unresolved
+2011,Jiangsu,B4,Original anchor/observed status unresolved
+2011,Jiangsu,B5,Archive status unresolved
+2011,Jiangsu,C1,Archive status unresolved
+2011,Jiangsu,C2,Archive status unresolved
+2011,Jiangsu,C3,Archive status unresolved
+2011,Jiangsu,C4,Archive status unresolved
+2011,Jiangsu,D1,Archive status unresolved
+2011,Jiangsu,D2,Archived zero; policy corpus coverage unresolved
+2011,Jiangsu,D3,Archive status unresolved
+2011,Jiangsu,E1,Archive status unresolved
+2011,Jiangsu,E2,Matches Peking University September 2024 release
+2011,Shaanxi,A1,Archived zero; register coverage unresolved
+2011,Shaanxi,A2,Documented pre-commercial zero
+2011,Shaanxi,A3,Archive status unresolved
+2011,Shaanxi,A4,Archive status unresolved
+2011,Shaanxi,B1,Archive status unresolved
+2011,Shaanxi,B2,Archive status unresolved
+2011,Shaanxi,B3,Archive status unresolved
+2011,Shaanxi,B4,Original anchor/observed status unresolved
+2011,Shaanxi,B5,Archive status unresolved
+2011,Shaanxi,C1,Archive status unresolved
+2011,Shaanxi,C2,Archive status unresolved
+2011,Shaanxi,C3,Archive status unresolved
+2011,Shaanxi,C4,Archive status unresolved
+2011,Shaanxi,D1,Archive status unresolved
+2011,Shaanxi,D2,Archived zero; policy corpus coverage unresolved
+2011,Shaanxi,D3,Archive status unresolved
+2011,Shaanxi,E1,Archive status unresolved
+2011,Shaanxi,E2,Matches Peking University September 2024 release
+2011,Shanghai,A1,Archived zero; register coverage unresolved
+2011,Shanghai,A2,Documented pre-commercial zero
+2011,Shanghai,A3,Archive status unresolved
+2011,Shanghai,A4,Archive status unresolved
+2011,Shanghai,B1,Archive status unresolved
+2011,Shanghai,B2,Archive status unresolved
+2011,Shanghai,B3,Archive status unresolved
+2011,Shanghai,B4,Original anchor/observed status unresolved
+2011,Shanghai,B5,Archive status unresolved
+2011,Shanghai,C1,Archive status unresolved
+2011,Shanghai,C2,Archive status unresolved
+2011,Shanghai,C3,Archive status unresolved
+2011,Shanghai,C4,Archive status unresolved
+2011,Shanghai,D1,Archive status unresolved
+2011,Shanghai,D2,Archived zero; policy corpus coverage unresolved
+2011,Shanghai,D3,Archive status unresolved
+2011,Shanghai,E1,Archive status unresolved
+2011,Shanghai,E2,Matches Peking University September 2024 release
+2011,Sichuan,A1,Archived zero; register coverage unresolved
+2011,Sichuan,A2,Documented pre-commercial zero
+2011,Sichuan,A3,Archive status unresolved
+2011,Sichuan,A4,Archive status unresolved
+2011,Sichuan,B1,Archive status unresolved
+2011,Sichuan,B2,Archive status unresolved
+2011,Sichuan,B3,Archive status unresolved
+2011,Sichuan,B4,Original anchor/observed status unresolved
+2011,Sichuan,B5,Archive status unresolved
+2011,Sichuan,C1,Archive status unresolved
+2011,Sichuan,C2,Archive status unresolved
+2011,Sichuan,C3,Archive status unresolved
+2011,Sichuan,C4,Archive status unresolved
+2011,Sichuan,D1,Archive status unresolved
+2011,Sichuan,D2,Archived zero; policy corpus coverage unresolved
+2011,Sichuan,D3,Archive status unresolved
+2011,Sichuan,E1,Archive status unresolved
+2011,Sichuan,E2,Matches Peking University September 2024 release
+2011,Tianjin,A1,Archived zero; register coverage unresolved
+2011,Tianjin,A2,Documented pre-commercial zero
+2011,Tianjin,A3,Archive status unresolved
+2011,Tianjin,A4,Archive status unresolved
+2011,Tianjin,B1,Archive status unresolved
+2011,Tianjin,B2,Archive status unresolved
+2011,Tianjin,B3,Archive status unresolved
+2011,Tianjin,B4,Original anchor/observed status unresolved
+2011,Tianjin,B5,Archive status unresolved
+2011,Tianjin,C1,Archive status unresolved
+2011,Tianjin,C2,Archive status unresolved
+2011,Tianjin,C3,Archive status unresolved
+2011,Tianjin,C4,Archive status unresolved
+2011,Tianjin,D1,Archive status unresolved
+2011,Tianjin,D2,Archived zero; policy corpus coverage unresolved
+2011,Tianjin,D3,Archive status unresolved
+2011,Tianjin,E1,Archive status unresolved
+2011,Tianjin,E2,Matches Peking University September 2024 release
+2011,Zhejiang,A1,Archived zero; register coverage unresolved
+2011,Zhejiang,A2,Documented pre-commercial zero
+2011,Zhejiang,A3,Archive status unresolved
+2011,Zhejiang,A4,Archive status unresolved
+2011,Zhejiang,B1,Archive status unresolved
+2011,Zhejiang,B2,Archive status unresolved
+2011,Zhejiang,B3,Archive status unresolved
+2011,Zhejiang,B4,Original anchor/observed status unresolved
+2011,Zhejiang,B5,Archive status unresolved
+2011,Zhejiang,C1,Archive status unresolved
+2011,Zhejiang,C2,Archive status unresolved
+2011,Zhejiang,C3,Archive status unresolved
+2011,Zhejiang,C4,Archive status unresolved
+2011,Zhejiang,D1,Archive status unresolved
+2011,Zhejiang,D2,Archived zero; policy corpus coverage unresolved
+2011,Zhejiang,D3,Archive status unresolved
+2011,Zhejiang,E1,Archive status unresolved
+2011,Zhejiang,E2,Matches Peking University September 2024 release
+2012,Beijing,A1,Archived zero; register coverage unresolved
+2012,Beijing,A2,Documented pre-commercial zero
+2012,Beijing,A3,Archive status unresolved
+2012,Beijing,A4,Archive status unresolved
+2012,Beijing,B1,Archive status unresolved
+2012,Beijing,B2,Archive status unresolved
+2012,Beijing,B3,Archive status unresolved
+2012,Beijing,B4,Original anchor/observed status unresolved
+2012,Beijing,B5,Archive status unresolved
+2012,Beijing,C1,Archive status unresolved
+2012,Beijing,C2,Archive status unresolved
+2012,Beijing,C3,Archive status unresolved
+2012,Beijing,C4,Archive status unresolved
+2012,Beijing,D1,Archive status unresolved
+2012,Beijing,D2,Archived zero; policy corpus coverage unresolved
+2012,Beijing,D3,Archive status unresolved
+2012,Beijing,E1,Archive status unresolved
+2012,Beijing,E2,Matches Peking University September 2024 release
+2012,Chongqing,A1,Archived zero; register coverage unresolved
+2012,Chongqing,A2,Documented pre-commercial zero
+2012,Chongqing,A3,Archive status unresolved
+2012,Chongqing,A4,Archive status unresolved
+2012,Chongqing,B1,Archive status unresolved
+2012,Chongqing,B2,Archive status unresolved
+2012,Chongqing,B3,Archive status unresolved
+2012,Chongqing,B4,Original anchor/observed status unresolved
+2012,Chongqing,B5,Archive status unresolved
+2012,Chongqing,C1,Archive status unresolved
+2012,Chongqing,C2,Archive status unresolved
+2012,Chongqing,C3,Archive status unresolved
+2012,Chongqing,C4,Archive status unresolved
+2012,Chongqing,D1,Archive status unresolved
+2012,Chongqing,D2,Archived zero; policy corpus coverage unresolved
+2012,Chongqing,D3,Archive status unresolved
+2012,Chongqing,E1,Archive status unresolved
+2012,Chongqing,E2,Matches Peking University September 2024 release
+2012,Guangdong,A1,Archived zero; register coverage unresolved
+2012,Guangdong,A2,Documented pre-commercial zero
+2012,Guangdong,A3,Archive status unresolved
+2012,Guangdong,A4,Archive status unresolved
+2012,Guangdong,B1,Archive status unresolved
+2012,Guangdong,B2,Archive status unresolved
+2012,Guangdong,B3,Archive status unresolved
+2012,Guangdong,B4,Original anchor/observed status unresolved
+2012,Guangdong,B5,Archive status unresolved
+2012,Guangdong,C1,Archive status unresolved
+2012,Guangdong,C2,Archive status unresolved
+2012,Guangdong,C3,Archive status unresolved
+2012,Guangdong,C4,Archive status unresolved
+2012,Guangdong,D1,Archive status unresolved
+2012,Guangdong,D2,Archived zero; policy corpus coverage unresolved
+2012,Guangdong,D3,Archive status unresolved
+2012,Guangdong,E1,Archive status unresolved
+2012,Guangdong,E2,Matches Peking University September 2024 release
+2012,Jiangsu,A1,Archived zero; register coverage unresolved
+2012,Jiangsu,A2,Documented pre-commercial zero
+2012,Jiangsu,A3,Archive status unresolved
+2012,Jiangsu,A4,Archive status unresolved
+2012,Jiangsu,B1,Archive status unresolved
+2012,Jiangsu,B2,Archive status unresolved
+2012,Jiangsu,B3,Archive status unresolved
+2012,Jiangsu,B4,Original anchor/observed status unresolved
+2012,Jiangsu,B5,Archive status unresolved
+2012,Jiangsu,C1,Archive status unresolved
+2012,Jiangsu,C2,Archive status unresolved
+2012,Jiangsu,C3,Archive status unresolved
+2012,Jiangsu,C4,Archive status unresolved
+2012,Jiangsu,D1,Archive status unresolved
+2012,Jiangsu,D2,Archived zero; policy corpus coverage unresolved
+2012,Jiangsu,D3,Archive status unresolved
+2012,Jiangsu,E1,Archive status unresolved
+2012,Jiangsu,E2,Matches Peking University September 2024 release
+2012,Shaanxi,A1,Archived zero; register coverage unresolved
+2012,Shaanxi,A2,Documented pre-commercial zero
+2012,Shaanxi,A3,Archive status unresolved
+2012,Shaanxi,A4,Archive status unresolved
+2012,Shaanxi,B1,Archive status unresolved
+2012,Shaanxi,B2,Archive status unresolved
+2012,Shaanxi,B3,Archive status unresolved
+2012,Shaanxi,B4,Original anchor/observed status unresolved
+2012,Shaanxi,B5,Archive status unresolved
+2012,Shaanxi,C1,Archive status unresolved
+2012,Shaanxi,C2,Archive status unresolved
+2012,Shaanxi,C3,Archive status unresolved
+2012,Shaanxi,C4,Archive status unresolved
+2012,Shaanxi,D1,Archive status unresolved
+2012,Shaanxi,D2,Archived zero; policy corpus coverage unresolved
+2012,Shaanxi,D3,Archive status unresolved
+2012,Shaanxi,E1,Archive status unresolved
+2012,Shaanxi,E2,Matches Peking University September 2024 release
+2012,Shanghai,A1,Archived zero; register coverage unresolved
+2012,Shanghai,A2,Documented pre-commercial zero
+2012,Shanghai,A3,Archive status unresolved
+2012,Shanghai,A4,Archive status unresolved
+2012,Shanghai,B1,Archive status unresolved
+2012,Shanghai,B2,Archive status unresolved
+2012,Shanghai,B3,Archive status unresolved
+2012,Shanghai,B4,Original anchor/observed status unresolved
+2012,Shanghai,B5,Archive status unresolved
+2012,Shanghai,C1,Archive status unresolved
+2012,Shanghai,C2,Archive status unresolved
+2012,Shanghai,C3,Archive status unresolved
+2012,Shanghai,C4,Archive status unresolved
+2012,Shanghai,D1,Archive status unresolved
+2012,Shanghai,D2,Archived zero; policy corpus coverage unresolved
+2012,Shanghai,D3,Archive status unresolved
+2012,Shanghai,E1,Archive status unresolved
+2012,Shanghai,E2,Matches Peking University September 2024 release
+2012,Sichuan,A1,Archived zero; register coverage unresolved
+2012,Sichuan,A2,Documented pre-commercial zero
+2012,Sichuan,A3,Archive status unresolved
+2012,Sichuan,A4,Archive status unresolved
+2012,Sichuan,B1,Archive status unresolved
+2012,Sichuan,B2,Archive status unresolved
+2012,Sichuan,B3,Archive status unresolved
+2012,Sichuan,B4,Original anchor/observed status unresolved
+2012,Sichuan,B5,Archive status unresolved
+2012,Sichuan,C1,Archive status unresolved
+2012,Sichuan,C2,Archive status unresolved
+2012,Sichuan,C3,Archive status unresolved
+2012,Sichuan,C4,Archive status unresolved
+2012,Sichuan,D1,Archive status unresolved
+2012,Sichuan,D2,Archived zero; policy corpus coverage unresolved
+2012,Sichuan,D3,Archive status unresolved
+2012,Sichuan,E1,Archive status unresolved
+2012,Sichuan,E2,Matches Peking University September 2024 release
+2012,Tianjin,A1,Archived zero; register coverage unresolved
+2012,Tianjin,A2,Documented pre-commercial zero
+2012,Tianjin,A3,Archive status unresolved
+2012,Tianjin,A4,Archive status unresolved
+2012,Tianjin,B1,Archive status unresolved
+2012,Tianjin,B2,Archive status unresolved
+2012,Tianjin,B3,Archive status unresolved
+2012,Tianjin,B4,Original anchor/observed status unresolved
+2012,Tianjin,B5,Archive status unresolved
+2012,Tianjin,C1,Archive status unresolved
+2012,Tianjin,C2,Archive status unresolved
+2012,Tianjin,C3,Archive status unresolved
+2012,Tianjin,C4,Archive status unresolved
+2012,Tianjin,D1,Archive status unresolved
+2012,Tianjin,D2,Archived zero; policy corpus coverage unresolved
+2012,Tianjin,D3,Archive status unresolved
+2012,Tianjin,E1,Archive status unresolved
+2012,Tianjin,E2,Matches Peking University September 2024 release
+2012,Zhejiang,A1,Archived zero; register coverage unresolved
+2012,Zhejiang,A2,Documented pre-commercial zero
+2012,Zhejiang,A3,Archive status unresolved
+2012,Zhejiang,A4,Archive status unresolved
+2012,Zhejiang,B1,Archive status unresolved
+2012,Zhejiang,B2,Archive status unresolved
+2012,Zhejiang,B3,Archive status unresolved
+2012,Zhejiang,B4,Original anchor/observed status unresolved
+2012,Zhejiang,B5,Archive status unresolved
+2012,Zhejiang,C1,Archive status unresolved
+2012,Zhejiang,C2,Archive status unresolved
+2012,Zhejiang,C3,Archive status unresolved
+2012,Zhejiang,C4,Archive status unresolved
+2012,Zhejiang,D1,Archive status unresolved
+2012,Zhejiang,D2,Archived zero; policy corpus coverage unresolved
+2012,Zhejiang,D3,Archive status unresolved
+2012,Zhejiang,E1,Archive status unresolved
+2012,Zhejiang,E2,Matches Peking University September 2024 release
+2013,Beijing,A1,Archived zero; register coverage unresolved
+2013,Beijing,A2,Documented pre-commercial zero
+2013,Beijing,A3,Archive status unresolved
+2013,Beijing,A4,Archive status unresolved
+2013,Beijing,B1,Archive status unresolved
+2013,Beijing,B2,Archive status unresolved
+2013,Beijing,B3,Archive status unresolved
+2013,Beijing,B4,Original anchor/observed status unresolved
+2013,Beijing,B5,Archive status unresolved
+2013,Beijing,C1,Archive status unresolved
+2013,Beijing,C2,Archive status unresolved
+2013,Beijing,C3,Archive status unresolved
+2013,Beijing,C4,Archive status unresolved
+2013,Beijing,D1,Archive status unresolved
+2013,Beijing,D2,Archived zero; policy corpus coverage unresolved
+2013,Beijing,D3,Archive status unresolved
+2013,Beijing,E1,Archive status unresolved
+2013,Beijing,E2,Matches Peking University September 2024 release
+2013,Chongqing,A1,Archived zero; register coverage unresolved
+2013,Chongqing,A2,Documented pre-commercial zero
+2013,Chongqing,A3,Archive status unresolved
+2013,Chongqing,A4,Archive status unresolved
+2013,Chongqing,B1,Archive status unresolved
+2013,Chongqing,B2,Archive status unresolved
+2013,Chongqing,B3,Archive status unresolved
+2013,Chongqing,B4,Original anchor/observed status unresolved
+2013,Chongqing,B5,Archive status unresolved
+2013,Chongqing,C1,Archive status unresolved
+2013,Chongqing,C2,Archive status unresolved
+2013,Chongqing,C3,Archive status unresolved
+2013,Chongqing,C4,Archive status unresolved
+2013,Chongqing,D1,Archive status unresolved
+2013,Chongqing,D2,Archived zero; policy corpus coverage unresolved
+2013,Chongqing,D3,Archive status unresolved
+2013,Chongqing,E1,Archive status unresolved
+2013,Chongqing,E2,Matches Peking University September 2024 release
+2013,Guangdong,A1,Archived zero; register coverage unresolved
+2013,Guangdong,A2,Documented pre-commercial zero
+2013,Guangdong,A3,Archive status unresolved
+2013,Guangdong,A4,Archive status unresolved
+2013,Guangdong,B1,Archive status unresolved
+2013,Guangdong,B2,Archive status unresolved
+2013,Guangdong,B3,Archive status unresolved
+2013,Guangdong,B4,Original anchor/observed status unresolved
+2013,Guangdong,B5,Archive status unresolved
+2013,Guangdong,C1,Archive status unresolved
+2013,Guangdong,C2,Archive status unresolved
+2013,Guangdong,C3,Archive status unresolved
+2013,Guangdong,C4,Archive status unresolved
+2013,Guangdong,D1,Archive status unresolved
+2013,Guangdong,D2,Archived zero; policy corpus coverage unresolved
+2013,Guangdong,D3,Archive status unresolved
+2013,Guangdong,E1,Archive status unresolved
+2013,Guangdong,E2,Matches Peking University September 2024 release
+2013,Jiangsu,A1,Archived zero; register coverage unresolved
+2013,Jiangsu,A2,Documented pre-commercial zero
+2013,Jiangsu,A3,Archive status unresolved
+2013,Jiangsu,A4,Archive status unresolved
+2013,Jiangsu,B1,Archive status unresolved
+2013,Jiangsu,B2,Archive status unresolved
+2013,Jiangsu,B3,Archive status unresolved
+2013,Jiangsu,B4,Original anchor/observed status unresolved
+2013,Jiangsu,B5,Archive status unresolved
+2013,Jiangsu,C1,Archive status unresolved
+2013,Jiangsu,C2,Archive status unresolved
+2013,Jiangsu,C3,Archive status unresolved
+2013,Jiangsu,C4,Archive status unresolved
+2013,Jiangsu,D1,Archive status unresolved
+2013,Jiangsu,D2,Archived zero; policy corpus coverage unresolved
+2013,Jiangsu,D3,Archive status unresolved
+2013,Jiangsu,E1,Archive status unresolved
+2013,Jiangsu,E2,Matches Peking University September 2024 release
+2013,Shaanxi,A1,Archived zero; register coverage unresolved
+2013,Shaanxi,A2,Documented pre-commercial zero
+2013,Shaanxi,A3,Archive status unresolved
+2013,Shaanxi,A4,Archive status unresolved
+2013,Shaanxi,B1,Archive status unresolved
+2013,Shaanxi,B2,Archive status unresolved
+2013,Shaanxi,B3,Archive status unresolved
+2013,Shaanxi,B4,Original anchor/observed status unresolved
+2013,Shaanxi,B5,Archive status unresolved
+2013,Shaanxi,C1,Archive status unresolved
+2013,Shaanxi,C2,Archive status unresolved
+2013,Shaanxi,C3,Archive status unresolved
+2013,Shaanxi,C4,Archive status unresolved
+2013,Shaanxi,D1,Archive status unresolved
+2013,Shaanxi,D2,Archived zero; policy corpus coverage unresolved
+2013,Shaanxi,D3,Archive status unresolved
+2013,Shaanxi,E1,Archive status unresolved
+2013,Shaanxi,E2,Matches Peking University September 2024 release
+2013,Shanghai,A1,Archived zero; register coverage unresolved
+2013,Shanghai,A2,Documented pre-commercial zero
+2013,Shanghai,A3,Archive status unresolved
+2013,Shanghai,A4,Archive status unresolved
+2013,Shanghai,B1,Archive status unresolved
+2013,Shanghai,B2,Archive status unresolved
+2013,Shanghai,B3,Archive status unresolved
+2013,Shanghai,B4,Original anchor/observed status unresolved
+2013,Shanghai,B5,Archive status unresolved
+2013,Shanghai,C1,Archive status unresolved
+2013,Shanghai,C2,Archive status unresolved
+2013,Shanghai,C3,Archive status unresolved
+2013,Shanghai,C4,Archive status unresolved
+2013,Shanghai,D1,Archive status unresolved
+2013,Shanghai,D2,Archived zero; policy corpus coverage unresolved
+2013,Shanghai,D3,Archive status unresolved
+2013,Shanghai,E1,Archive status unresolved
+2013,Shanghai,E2,Matches Peking University September 2024 release
+2013,Sichuan,A1,Archived zero; register coverage unresolved
+2013,Sichuan,A2,Documented pre-commercial zero
+2013,Sichuan,A3,Archive status unresolved
+2013,Sichuan,A4,Archive status unresolved
+2013,Sichuan,B1,Archive status unresolved
+2013,Sichuan,B2,Archive status unresolved
+2013,Sichuan,B3,Archive status unresolved
+2013,Sichuan,B4,Original anchor/observed status unresolved
+2013,Sichuan,B5,Archive status unresolved
+2013,Sichuan,C1,Archive status unresolved
+2013,Sichuan,C2,Archive status unresolved
+2013,Sichuan,C3,Archive status unresolved
+2013,Sichuan,C4,Archive status unresolved
+2013,Sichuan,D1,Archive status unresolved
+2013,Sichuan,D2,Archived zero; policy corpus coverage unresolved
+2013,Sichuan,D3,Archive status unresolved
+2013,Sichuan,E1,Archive status unresolved
+2013,Sichuan,E2,Matches Peking University September 2024 release
+2013,Tianjin,A1,Archived zero; register coverage unresolved
+2013,Tianjin,A2,Documented pre-commercial zero
+2013,Tianjin,A3,Archive status unresolved
+2013,Tianjin,A4,Archive status unresolved
+2013,Tianjin,B1,Archive status unresolved
+2013,Tianjin,B2,Archive status unresolved
+2013,Tianjin,B3,Archive status unresolved
+2013,Tianjin,B4,Original anchor/observed status unresolved
+2013,Tianjin,B5,Archive status unresolved
+2013,Tianjin,C1,Archive status unresolved
+2013,Tianjin,C2,Archive status unresolved
+2013,Tianjin,C3,Archive status unresolved
+2013,Tianjin,C4,Archive status unresolved
+2013,Tianjin,D1,Archive status unresolved
+2013,Tianjin,D2,Archived zero; policy corpus coverage unresolved
+2013,Tianjin,D3,Archive status unresolved
+2013,Tianjin,E1,Archive status unresolved
+2013,Tianjin,E2,Matches Peking University September 2024 release
+2013,Zhejiang,A1,Archived zero; register coverage unresolved
+2013,Zhejiang,A2,Documented pre-commercial zero
+2013,Zhejiang,A3,Archive status unresolved
+2013,Zhejiang,A4,Archive status unresolved
+2013,Zhejiang,B1,Archive status unresolved
+2013,Zhejiang,B2,Archive status unresolved
+2013,Zhejiang,B3,Archive status unresolved
+2013,Zhejiang,B4,Original anchor/observed status unresolved
+2013,Zhejiang,B5,Archive status unresolved
+2013,Zhejiang,C1,Archive status unresolved
+2013,Zhejiang,C2,Archive status unresolved
+2013,Zhejiang,C3,Archive status unresolved
+2013,Zhejiang,C4,Archive status unresolved
+2013,Zhejiang,D1,Archive status unresolved
+2013,Zhejiang,D2,Archived zero; policy corpus coverage unresolved
+2013,Zhejiang,D3,Archive status unresolved
+2013,Zhejiang,E1,Archive status unresolved
+2013,Zhejiang,E2,Matches Peking University September 2024 release
+2014,Beijing,A1,Archived zero; register coverage unresolved
+2014,Beijing,A2,Documented pre-commercial zero
+2014,Beijing,A3,Archive status unresolved
+2014,Beijing,A4,Archive status unresolved
+2014,Beijing,B1,Archive status unresolved
+2014,Beijing,B2,Archive status unresolved
+2014,Beijing,B3,Archive status unresolved
+2014,Beijing,B4,Original anchor/observed status unresolved
+2014,Beijing,B5,Archive status unresolved
+2014,Beijing,C1,Archive status unresolved
+2014,Beijing,C2,Archive status unresolved
+2014,Beijing,C3,Archive status unresolved
+2014,Beijing,C4,Archive status unresolved
+2014,Beijing,D1,Archive status unresolved
+2014,Beijing,D2,Archived zero; policy corpus coverage unresolved
+2014,Beijing,D3,Archive status unresolved
+2014,Beijing,E1,Archive status unresolved
+2014,Beijing,E2,Matches Peking University September 2024 release
+2014,Chongqing,A1,Archived zero; register coverage unresolved
+2014,Chongqing,A2,Documented pre-commercial zero
+2014,Chongqing,A3,Archive status unresolved
+2014,Chongqing,A4,Archive status unresolved
+2014,Chongqing,B1,Archive status unresolved
+2014,Chongqing,B2,Archive status unresolved
+2014,Chongqing,B3,Archive status unresolved
+2014,Chongqing,B4,Original anchor/observed status unresolved
+2014,Chongqing,B5,Archive status unresolved
+2014,Chongqing,C1,Archive status unresolved
+2014,Chongqing,C2,Archive status unresolved
+2014,Chongqing,C3,Archive status unresolved
+2014,Chongqing,C4,Archive status unresolved
+2014,Chongqing,D1,Archive status unresolved
+2014,Chongqing,D2,Archived zero; policy corpus coverage unresolved
+2014,Chongqing,D3,Archive status unresolved
+2014,Chongqing,E1,Archive status unresolved
+2014,Chongqing,E2,Matches Peking University September 2024 release
+2014,Guangdong,A1,Archived zero; register coverage unresolved
+2014,Guangdong,A2,Documented pre-commercial zero
+2014,Guangdong,A3,Archive status unresolved
+2014,Guangdong,A4,Archive status unresolved
+2014,Guangdong,B1,Archive status unresolved
+2014,Guangdong,B2,Archive status unresolved
+2014,Guangdong,B3,Archive status unresolved
+2014,Guangdong,B4,Original anchor/observed status unresolved
+2014,Guangdong,B5,Archive status unresolved
+2014,Guangdong,C1,Archive status unresolved
+2014,Guangdong,C2,Archive status unresolved
+2014,Guangdong,C3,Archive status unresolved
+2014,Guangdong,C4,Archive status unresolved
+2014,Guangdong,D1,Archive status unresolved
+2014,Guangdong,D2,Archived zero; policy corpus coverage unresolved
+2014,Guangdong,D3,Archive status unresolved
+2014,Guangdong,E1,Archive status unresolved
+2014,Guangdong,E2,Matches Peking University September 2024 release
+2014,Jiangsu,A1,Archived zero; register coverage unresolved
+2014,Jiangsu,A2,Documented pre-commercial zero
+2014,Jiangsu,A3,Archive status unresolved
+2014,Jiangsu,A4,Archive status unresolved
+2014,Jiangsu,B1,Archive status unresolved
+2014,Jiangsu,B2,Archive status unresolved
+2014,Jiangsu,B3,Archive status unresolved
+2014,Jiangsu,B4,Original anchor/observed status unresolved
+2014,Jiangsu,B5,Archive status unresolved
+2014,Jiangsu,C1,Archive status unresolved
+2014,Jiangsu,C2,Archive status unresolved
+2014,Jiangsu,C3,Archive status unresolved
+2014,Jiangsu,C4,Archive status unresolved
+2014,Jiangsu,D1,Archive status unresolved
+2014,Jiangsu,D2,Archived zero; policy corpus coverage unresolved
+2014,Jiangsu,D3,Archive status unresolved
+2014,Jiangsu,E1,Archive status unresolved
+2014,Jiangsu,E2,Matches Peking University September 2024 release
+2014,Shaanxi,A1,Archived zero; register coverage unresolved
+2014,Shaanxi,A2,Documented pre-commercial zero
+2014,Shaanxi,A3,Archive status unresolved
+2014,Shaanxi,A4,Archive status unresolved
+2014,Shaanxi,B1,Archive status unresolved
+2014,Shaanxi,B2,Archive status unresolved
+2014,Shaanxi,B3,Archive status unresolved
+2014,Shaanxi,B4,Original anchor/observed status unresolved
+2014,Shaanxi,B5,Archive status unresolved
+2014,Shaanxi,C1,Archive status unresolved
+2014,Shaanxi,C2,Archive status unresolved
+2014,Shaanxi,C3,Archive status unresolved
+2014,Shaanxi,C4,Archive status unresolved
+2014,Shaanxi,D1,Archive status unresolved
+2014,Shaanxi,D2,Archived zero; policy corpus coverage unresolved
+2014,Shaanxi,D3,Archive status unresolved
+2014,Shaanxi,E1,Archive status unresolved
+2014,Shaanxi,E2,Matches Peking University September 2024 release
+2014,Shanghai,A1,Archived zero; register coverage unresolved
+2014,Shanghai,A2,Documented pre-commercial zero
+2014,Shanghai,A3,Archive status unresolved
+2014,Shanghai,A4,Archive status unresolved
+2014,Shanghai,B1,Archive status unresolved
+2014,Shanghai,B2,Archive status unresolved
+2014,Shanghai,B3,Archive status unresolved
+2014,Shanghai,B4,Original anchor/observed status unresolved
+2014,Shanghai,B5,Archive status unresolved
+2014,Shanghai,C1,Archive status unresolved
+2014,Shanghai,C2,Archive status unresolved
+2014,Shanghai,C3,Archive status unresolved
+2014,Shanghai,C4,Archive status unresolved
+2014,Shanghai,D1,Archive status unresolved
+2014,Shanghai,D2,Archived zero; policy corpus coverage unresolved
+2014,Shanghai,D3,Archive status unresolved
+2014,Shanghai,E1,Archive status unresolved
+2014,Shanghai,E2,Matches Peking University September 2024 release
+2014,Sichuan,A1,Archived zero; register coverage unresolved
+2014,Sichuan,A2,Documented pre-commercial zero
+2014,Sichuan,A3,Archive status unresolved
+2014,Sichuan,A4,Archive status unresolved
+2014,Sichuan,B1,Archive status unresolved
+2014,Sichuan,B2,Archive status unresolved
+2014,Sichuan,B3,Archive status unresolved
+2014,Sichuan,B4,Original anchor/observed status unresolved
+2014,Sichuan,B5,Archive status unresolved
+2014,Sichuan,C1,Archive status unresolved
+2014,Sichuan,C2,Archive status unresolved
+2014,Sichuan,C3,Archive status unresolved
+2014,Sichuan,C4,Archive status unresolved
+2014,Sichuan,D1,Archive status unresolved
+2014,Sichuan,D2,Archived zero; policy corpus coverage unresolved
+2014,Sichuan,D3,Archive status unresolved
+2014,Sichuan,E1,Archive status unresolved
+2014,Sichuan,E2,Matches Peking University September 2024 release
+2014,Tianjin,A1,Archived zero; register coverage unresolved
+2014,Tianjin,A2,Documented pre-commercial zero
+2014,Tianjin,A3,Archive status unresolved
+2014,Tianjin,A4,Archive status unresolved
+2014,Tianjin,B1,Archive status unresolved
+2014,Tianjin,B2,Archive status unresolved
+2014,Tianjin,B3,Archive status unresolved
+2014,Tianjin,B4,Original anchor/observed status unresolved
+2014,Tianjin,B5,Archive status unresolved
+2014,Tianjin,C1,Archive status unresolved
+2014,Tianjin,C2,Archive status unresolved
+2014,Tianjin,C3,Archive status unresolved
+2014,Tianjin,C4,Archive status unresolved
+2014,Tianjin,D1,Archive status unresolved
+2014,Tianjin,D2,Archived zero; policy corpus coverage unresolved
+2014,Tianjin,D3,Archive status unresolved
+2014,Tianjin,E1,Archive status unresolved
+2014,Tianjin,E2,Matches Peking University September 2024 release
+2014,Zhejiang,A1,Archived zero; register coverage unresolved
+2014,Zhejiang,A2,Documented pre-commercial zero
+2014,Zhejiang,A3,Archive status unresolved
+2014,Zhejiang,A4,Archive status unresolved
+2014,Zhejiang,B1,Archive status unresolved
+2014,Zhejiang,B2,Archive status unresolved
+2014,Zhejiang,B3,Archive status unresolved
+2014,Zhejiang,B4,Original anchor/observed status unresolved
+2014,Zhejiang,B5,Archive status unresolved
+2014,Zhejiang,C1,Archive status unresolved
+2014,Zhejiang,C2,Archive status unresolved
+2014,Zhejiang,C3,Archive status unresolved
+2014,Zhejiang,C4,Archive status unresolved
+2014,Zhejiang,D1,Archive status unresolved
+2014,Zhejiang,D2,Archived zero; policy corpus coverage unresolved
+2014,Zhejiang,D3,Archive status unresolved
+2014,Zhejiang,E1,Archive status unresolved
+2014,Zhejiang,E2,Matches Peking University September 2024 release
+2015,Beijing,A1,Archived zero; register coverage unresolved
+2015,Beijing,A2,Documented pre-commercial zero
+2015,Beijing,A3,Archive status unresolved
+2015,Beijing,A4,Archive status unresolved
+2015,Beijing,B1,Archive status unresolved
+2015,Beijing,B2,Archive status unresolved
+2015,Beijing,B3,Archive status unresolved
+2015,Beijing,B4,Original anchor/observed status unresolved
+2015,Beijing,B5,Archive status unresolved
+2015,Beijing,C1,Archive status unresolved
+2015,Beijing,C2,Archive status unresolved
+2015,Beijing,C3,Archive status unresolved
+2015,Beijing,C4,Archive status unresolved
+2015,Beijing,D1,Archive status unresolved
+2015,Beijing,D2,Archived zero; policy corpus coverage unresolved
+2015,Beijing,D3,Archive status unresolved
+2015,Beijing,E1,Archive status unresolved
+2015,Beijing,E2,Matches Peking University September 2024 release
+2015,Chongqing,A1,Archived zero; register coverage unresolved
+2015,Chongqing,A2,Documented pre-commercial zero
+2015,Chongqing,A3,Archive status unresolved
+2015,Chongqing,A4,Archive status unresolved
+2015,Chongqing,B1,Archive status unresolved
+2015,Chongqing,B2,Archive status unresolved
+2015,Chongqing,B3,Archive status unresolved
+2015,Chongqing,B4,Original anchor/observed status unresolved
+2015,Chongqing,B5,Archive status unresolved
+2015,Chongqing,C1,Archive status unresolved
+2015,Chongqing,C2,Archive status unresolved
+2015,Chongqing,C3,Archive status unresolved
+2015,Chongqing,C4,Archive status unresolved
+2015,Chongqing,D1,Archive status unresolved
+2015,Chongqing,D2,Archived zero; policy corpus coverage unresolved
+2015,Chongqing,D3,Archive status unresolved
+2015,Chongqing,E1,Archive status unresolved
+2015,Chongqing,E2,Matches Peking University September 2024 release
+2015,Guangdong,A1,Archived zero; register coverage unresolved
+2015,Guangdong,A2,Documented pre-commercial zero
+2015,Guangdong,A3,Archive status unresolved
+2015,Guangdong,A4,Archive status unresolved
+2015,Guangdong,B1,Archive status unresolved
+2015,Guangdong,B2,Archive status unresolved
+2015,Guangdong,B3,Archive status unresolved
+2015,Guangdong,B4,Original anchor/observed status unresolved
+2015,Guangdong,B5,Archive status unresolved
+2015,Guangdong,C1,Archive status unresolved
+2015,Guangdong,C2,Archive status unresolved
+2015,Guangdong,C3,Archive status unresolved
+2015,Guangdong,C4,Archive status unresolved
+2015,Guangdong,D1,Archive status unresolved
+2015,Guangdong,D2,Archived zero; policy corpus coverage unresolved
+2015,Guangdong,D3,Archive status unresolved
+2015,Guangdong,E1,Archive status unresolved
+2015,Guangdong,E2,Matches Peking University September 2024 release
+2015,Jiangsu,A1,Archived zero; register coverage unresolved
+2015,Jiangsu,A2,Documented pre-commercial zero
+2015,Jiangsu,A3,Archive status unresolved
+2015,Jiangsu,A4,Archive status unresolved
+2015,Jiangsu,B1,Archive status unresolved
+2015,Jiangsu,B2,Archive status unresolved
+2015,Jiangsu,B3,Archive status unresolved
+2015,Jiangsu,B4,Original anchor/observed status unresolved
+2015,Jiangsu,B5,Archive status unresolved
+2015,Jiangsu,C1,Archive status unresolved
+2015,Jiangsu,C2,Archive status unresolved
+2015,Jiangsu,C3,Archive status unresolved
+2015,Jiangsu,C4,Archive status unresolved
+2015,Jiangsu,D1,Archive status unresolved
+2015,Jiangsu,D2,Archived zero; policy corpus coverage unresolved
+2015,Jiangsu,D3,Archive status unresolved
+2015,Jiangsu,E1,Archive status unresolved
+2015,Jiangsu,E2,Matches Peking University September 2024 release
+2015,Shaanxi,A1,Archived zero; register coverage unresolved
+2015,Shaanxi,A2,Documented pre-commercial zero
+2015,Shaanxi,A3,Archive status unresolved
+2015,Shaanxi,A4,Archive status unresolved
+2015,Shaanxi,B1,Archive status unresolved
+2015,Shaanxi,B2,Archive status unresolved
+2015,Shaanxi,B3,Archive status unresolved
+2015,Shaanxi,B4,Original anchor/observed status unresolved
+2015,Shaanxi,B5,Archive status unresolved
+2015,Shaanxi,C1,Archive status unresolved
+2015,Shaanxi,C2,Archive status unresolved
+2015,Shaanxi,C3,Archive status unresolved
+2015,Shaanxi,C4,Archive status unresolved
+2015,Shaanxi,D1,Archive status unresolved
+2015,Shaanxi,D2,Archived zero; policy corpus coverage unresolved
+2015,Shaanxi,D3,Archive status unresolved
+2015,Shaanxi,E1,Archive status unresolved
+2015,Shaanxi,E2,Matches Peking University September 2024 release
+2015,Shanghai,A1,Archived zero; register coverage unresolved
+2015,Shanghai,A2,Documented pre-commercial zero
+2015,Shanghai,A3,Archive status unresolved
+2015,Shanghai,A4,Archive status unresolved
+2015,Shanghai,B1,Archive status unresolved
+2015,Shanghai,B2,Archive status unresolved
+2015,Shanghai,B3,Archive status unresolved
+2015,Shanghai,B4,Original anchor/observed status unresolved
+2015,Shanghai,B5,Archive status unresolved
+2015,Shanghai,C1,Archive status unresolved
+2015,Shanghai,C2,Archive status unresolved
+2015,Shanghai,C3,Archive status unresolved
+2015,Shanghai,C4,Archive status unresolved
+2015,Shanghai,D1,Archive status unresolved
+2015,Shanghai,D2,Archived zero; policy corpus coverage unresolved
+2015,Shanghai,D3,Archive status unresolved
+2015,Shanghai,E1,Archive status unresolved
+2015,Shanghai,E2,Matches Peking University September 2024 release
+2015,Sichuan,A1,Archived zero; register coverage unresolved
+2015,Sichuan,A2,Documented pre-commercial zero
+2015,Sichuan,A3,Archive status unresolved
+2015,Sichuan,A4,Archive status unresolved
+2015,Sichuan,B1,Archive status unresolved
+2015,Sichuan,B2,Archive status unresolved
+2015,Sichuan,B3,Archive status unresolved
+2015,Sichuan,B4,Original anchor/observed status unresolved
+2015,Sichuan,B5,Archive status unresolved
+2015,Sichuan,C1,Archive status unresolved
+2015,Sichuan,C2,Archive status unresolved
+2015,Sichuan,C3,Archive status unresolved
+2015,Sichuan,C4,Archive status unresolved
+2015,Sichuan,D1,Archive status unresolved
+2015,Sichuan,D2,Archived zero; policy corpus coverage unresolved
+2015,Sichuan,D3,Archive status unresolved
+2015,Sichuan,E1,Archive status unresolved
+2015,Sichuan,E2,Matches Peking University September 2024 release
+2015,Tianjin,A1,Archived zero; register coverage unresolved
+2015,Tianjin,A2,Documented pre-commercial zero
+2015,Tianjin,A3,Archive status unresolved
+2015,Tianjin,A4,Archive status unresolved
+2015,Tianjin,B1,Archive status unresolved
+2015,Tianjin,B2,Archive status unresolved
+2015,Tianjin,B3,Archive status unresolved
+2015,Tianjin,B4,Original anchor/observed status unresolved
+2015,Tianjin,B5,Archive status unresolved
+2015,Tianjin,C1,Archive status unresolved
+2015,Tianjin,C2,Archive status unresolved
+2015,Tianjin,C3,Archive status unresolved
+2015,Tianjin,C4,Archive status unresolved
+2015,Tianjin,D1,Archive status unresolved
+2015,Tianjin,D2,Archived zero; policy corpus coverage unresolved
+2015,Tianjin,D3,Archive status unresolved
+2015,Tianjin,E1,Archive status unresolved
+2015,Tianjin,E2,Matches Peking University September 2024 release
+2015,Zhejiang,A1,Archived zero; register coverage unresolved
+2015,Zhejiang,A2,Documented pre-commercial zero
+2015,Zhejiang,A3,Archive status unresolved
+2015,Zhejiang,A4,Archive status unresolved
+2015,Zhejiang,B1,Archive status unresolved
+2015,Zhejiang,B2,Archive status unresolved
+2015,Zhejiang,B3,Archive status unresolved
+2015,Zhejiang,B4,Original anchor/observed status unresolved
+2015,Zhejiang,B5,Archive status unresolved
+2015,Zhejiang,C1,Archive status unresolved
+2015,Zhejiang,C2,Archive status unresolved
+2015,Zhejiang,C3,Archive status unresolved
+2015,Zhejiang,C4,Archive status unresolved
+2015,Zhejiang,D1,Archive status unresolved
+2015,Zhejiang,D2,Archived zero; policy corpus coverage unresolved
+2015,Zhejiang,D3,Archive status unresolved
+2015,Zhejiang,E1,Archive status unresolved
+2015,Zhejiang,E2,Matches Peking University September 2024 release
+2016,Beijing,A1,Archived zero; register coverage unresolved
+2016,Beijing,A2,Documented pre-commercial zero
+2016,Beijing,A3,Archive status unresolved
+2016,Beijing,A4,Archive status unresolved
+2016,Beijing,B1,Archive status unresolved
+2016,Beijing,B2,Archive status unresolved
+2016,Beijing,B3,Archive status unresolved
+2016,Beijing,B4,Original anchor/observed status unresolved
+2016,Beijing,B5,Archive status unresolved
+2016,Beijing,C1,Archive status unresolved
+2016,Beijing,C2,Archive status unresolved
+2016,Beijing,C3,Archive status unresolved
+2016,Beijing,C4,Archive status unresolved
+2016,Beijing,D1,Archive status unresolved
+2016,Beijing,D2,Archived zero; policy corpus coverage unresolved
+2016,Beijing,D3,Archive status unresolved
+2016,Beijing,E1,Archive status unresolved
+2016,Beijing,E2,Matches Peking University September 2024 release
+2016,Chongqing,A1,Archived zero; register coverage unresolved
+2016,Chongqing,A2,Documented pre-commercial zero
+2016,Chongqing,A3,Archive status unresolved
+2016,Chongqing,A4,Archive status unresolved
+2016,Chongqing,B1,Archive status unresolved
+2016,Chongqing,B2,Archive status unresolved
+2016,Chongqing,B3,Archive status unresolved
+2016,Chongqing,B4,Original anchor/observed status unresolved
+2016,Chongqing,B5,Archive status unresolved
+2016,Chongqing,C1,Archive status unresolved
+2016,Chongqing,C2,Archive status unresolved
+2016,Chongqing,C3,Archive status unresolved
+2016,Chongqing,C4,Archive status unresolved
+2016,Chongqing,D1,Archive status unresolved
+2016,Chongqing,D2,Archived zero; policy corpus coverage unresolved
+2016,Chongqing,D3,Archive status unresolved
+2016,Chongqing,E1,Archive status unresolved
+2016,Chongqing,E2,Matches Peking University September 2024 release
+2016,Guangdong,A1,Archived zero; register coverage unresolved
+2016,Guangdong,A2,Documented pre-commercial zero
+2016,Guangdong,A3,Archive status unresolved
+2016,Guangdong,A4,Archive status unresolved
+2016,Guangdong,B1,Archive status unresolved
+2016,Guangdong,B2,Archive status unresolved
+2016,Guangdong,B3,Archive status unresolved
+2016,Guangdong,B4,Original anchor/observed status unresolved
+2016,Guangdong,B5,Archive status unresolved
+2016,Guangdong,C1,Archive status unresolved
+2016,Guangdong,C2,Archive status unresolved
+2016,Guangdong,C3,Archive status unresolved
+2016,Guangdong,C4,Archive status unresolved
+2016,Guangdong,D1,Archive status unresolved
+2016,Guangdong,D2,Archived zero; policy corpus coverage unresolved
+2016,Guangdong,D3,Archive status unresolved
+2016,Guangdong,E1,Archive status unresolved
+2016,Guangdong,E2,Matches Peking University September 2024 release
+2016,Jiangsu,A1,Archived zero; register coverage unresolved
+2016,Jiangsu,A2,Documented pre-commercial zero
+2016,Jiangsu,A3,Archive status unresolved
+2016,Jiangsu,A4,Archive status unresolved
+2016,Jiangsu,B1,Archive status unresolved
+2016,Jiangsu,B2,Archive status unresolved
+2016,Jiangsu,B3,Archive status unresolved
+2016,Jiangsu,B4,Original anchor/observed status unresolved
+2016,Jiangsu,B5,Archive status unresolved
+2016,Jiangsu,C1,Archive status unresolved
+2016,Jiangsu,C2,Archive status unresolved
+2016,Jiangsu,C3,Archive status unresolved
+2016,Jiangsu,C4,Archive status unresolved
+2016,Jiangsu,D1,Archive status unresolved
+2016,Jiangsu,D2,Archived zero; policy corpus coverage unresolved
+2016,Jiangsu,D3,Archive status unresolved
+2016,Jiangsu,E1,Archive status unresolved
+2016,Jiangsu,E2,Matches Peking University September 2024 release
+2016,Shaanxi,A1,Archived zero; register coverage unresolved
+2016,Shaanxi,A2,Documented pre-commercial zero
+2016,Shaanxi,A3,Archive status unresolved
+2016,Shaanxi,A4,Archive status unresolved
+2016,Shaanxi,B1,Archive status unresolved
+2016,Shaanxi,B2,Archive status unresolved
+2016,Shaanxi,B3,Archive status unresolved
+2016,Shaanxi,B4,Original anchor/observed status unresolved
+2016,Shaanxi,B5,Archive status unresolved
+2016,Shaanxi,C1,Archive status unresolved
+2016,Shaanxi,C2,Archive status unresolved
+2016,Shaanxi,C3,Archive status unresolved
+2016,Shaanxi,C4,Archive status unresolved
+2016,Shaanxi,D1,Archive status unresolved
+2016,Shaanxi,D2,Archived zero; policy corpus coverage unresolved
+2016,Shaanxi,D3,Archive status unresolved
+2016,Shaanxi,E1,Archive status unresolved
+2016,Shaanxi,E2,Matches Peking University September 2024 release
+2016,Shanghai,A1,Archived zero; register coverage unresolved
+2016,Shanghai,A2,Documented pre-commercial zero
+2016,Shanghai,A3,Archive status unresolved
+2016,Shanghai,A4,Archive status unresolved
+2016,Shanghai,B1,Archive status unresolved
+2016,Shanghai,B2,Archive status unresolved
+2016,Shanghai,B3,Archive status unresolved
+2016,Shanghai,B4,Original anchor/observed status unresolved
+2016,Shanghai,B5,Archive status unresolved
+2016,Shanghai,C1,Archive status unresolved
+2016,Shanghai,C2,Archive status unresolved
+2016,Shanghai,C3,Archive status unresolved
+2016,Shanghai,C4,Archive status unresolved
+2016,Shanghai,D1,Archive status unresolved
+2016,Shanghai,D2,Archived zero; policy corpus coverage unresolved
+2016,Shanghai,D3,Archive status unresolved
+2016,Shanghai,E1,Archive status unresolved
+2016,Shanghai,E2,Matches Peking University September 2024 release
+2016,Sichuan,A1,Archived zero; register coverage unresolved
+2016,Sichuan,A2,Documented pre-commercial zero
+2016,Sichuan,A3,Archive status unresolved
+2016,Sichuan,A4,Archive status unresolved
+2016,Sichuan,B1,Archive status unresolved
+2016,Sichuan,B2,Archive status unresolved
+2016,Sichuan,B3,Archive status unresolved
+2016,Sichuan,B4,Original anchor/observed status unresolved
+2016,Sichuan,B5,Archive status unresolved
+2016,Sichuan,C1,Archive status unresolved
+2016,Sichuan,C2,Archive status unresolved
+2016,Sichuan,C3,Archive status unresolved
+2016,Sichuan,C4,Archive status unresolved
+2016,Sichuan,D1,Archive status unresolved
+2016,Sichuan,D2,Archived zero; policy corpus coverage unresolved
+2016,Sichuan,D3,Archive status unresolved
+2016,Sichuan,E1,Archive status unresolved
+2016,Sichuan,E2,Matches Peking University September 2024 release
+2016,Tianjin,A1,Archived zero; register coverage unresolved
+2016,Tianjin,A2,Documented pre-commercial zero
+2016,Tianjin,A3,Archive status unresolved
+2016,Tianjin,A4,Archive status unresolved
+2016,Tianjin,B1,Archive status unresolved
+2016,Tianjin,B2,Archive status unresolved
+2016,Tianjin,B3,Archive status unresolved
+2016,Tianjin,B4,Original anchor/observed status unresolved
+2016,Tianjin,B5,Archive status unresolved
+2016,Tianjin,C1,Archive status unresolved
+2016,Tianjin,C2,Archive status unresolved
+2016,Tianjin,C3,Archive status unresolved
+2016,Tianjin,C4,Archive status unresolved
+2016,Tianjin,D1,Archive status unresolved
+2016,Tianjin,D2,Archived zero; policy corpus coverage unresolved
+2016,Tianjin,D3,Archive status unresolved
+2016,Tianjin,E1,Archive status unresolved
+2016,Tianjin,E2,Matches Peking University September 2024 release
+2016,Zhejiang,A1,Archived zero; register coverage unresolved
+2016,Zhejiang,A2,Documented pre-commercial zero
+2016,Zhejiang,A3,Archive status unresolved
+2016,Zhejiang,A4,Archive status unresolved
+2016,Zhejiang,B1,Archive status unresolved
+2016,Zhejiang,B2,Archive status unresolved
+2016,Zhejiang,B3,Archive status unresolved
+2016,Zhejiang,B4,Original anchor/observed status unresolved
+2016,Zhejiang,B5,Archive status unresolved
+2016,Zhejiang,C1,Archive status unresolved
+2016,Zhejiang,C2,Archive status unresolved
+2016,Zhejiang,C3,Archive status unresolved
+2016,Zhejiang,C4,Archive status unresolved
+2016,Zhejiang,D1,Archive status unresolved
+2016,Zhejiang,D2,Archived zero; policy corpus coverage unresolved
+2016,Zhejiang,D3,Archive status unresolved
+2016,Zhejiang,E1,Archive status unresolved
+2016,Zhejiang,E2,Matches Peking University September 2024 release
+2017,Beijing,A1,Archived zero; register coverage unresolved
+2017,Beijing,A2,Documented pre-commercial zero
+2017,Beijing,A3,Archive status unresolved
+2017,Beijing,A4,Archive status unresolved
+2017,Beijing,B1,Archive status unresolved
+2017,Beijing,B2,Documented interpolation
+2017,Beijing,B3,Archive status unresolved
+2017,Beijing,B4,Original anchor/observed status unresolved
+2017,Beijing,B5,Archive status unresolved
+2017,Beijing,C1,Archive status unresolved
+2017,Beijing,C2,Archive status unresolved
+2017,Beijing,C3,Archive status unresolved
+2017,Beijing,C4,Archive status unresolved
+2017,Beijing,D1,Archive status unresolved
+2017,Beijing,D2,Archived zero; policy corpus coverage unresolved
+2017,Beijing,D3,Archive status unresolved
+2017,Beijing,E1,Archive status unresolved
+2017,Beijing,E2,Matches Peking University September 2024 release
+2017,Chongqing,A1,Archived zero; register coverage unresolved
+2017,Chongqing,A2,Documented pre-commercial zero
+2017,Chongqing,A3,Archive status unresolved
+2017,Chongqing,A4,Archive status unresolved
+2017,Chongqing,B1,Archive status unresolved
+2017,Chongqing,B2,Documented interpolation
+2017,Chongqing,B3,Archive status unresolved
+2017,Chongqing,B4,Original anchor/observed status unresolved
+2017,Chongqing,B5,Archive status unresolved
+2017,Chongqing,C1,Archive status unresolved
+2017,Chongqing,C2,Archive status unresolved
+2017,Chongqing,C3,Archive status unresolved
+2017,Chongqing,C4,Archive status unresolved
+2017,Chongqing,D1,Archive status unresolved
+2017,Chongqing,D2,Archived zero; policy corpus coverage unresolved
+2017,Chongqing,D3,Archive status unresolved
+2017,Chongqing,E1,Archive status unresolved
+2017,Chongqing,E2,Matches Peking University September 2024 release
+2017,Guangdong,A1,Archived zero; register coverage unresolved
+2017,Guangdong,A2,Documented pre-commercial zero
+2017,Guangdong,A3,Archive status unresolved
+2017,Guangdong,A4,Archive status unresolved
+2017,Guangdong,B1,Archive status unresolved
+2017,Guangdong,B2,Documented interpolation
+2017,Guangdong,B3,Archive status unresolved
+2017,Guangdong,B4,Original anchor/observed status unresolved
+2017,Guangdong,B5,Archive status unresolved
+2017,Guangdong,C1,Archive status unresolved
+2017,Guangdong,C2,Archive status unresolved
+2017,Guangdong,C3,Archive status unresolved
+2017,Guangdong,C4,Archive status unresolved
+2017,Guangdong,D1,Archive status unresolved
+2017,Guangdong,D2,Archived zero; policy corpus coverage unresolved
+2017,Guangdong,D3,Archive status unresolved
+2017,Guangdong,E1,Archive status unresolved
+2017,Guangdong,E2,Matches Peking University September 2024 release
+2017,Jiangsu,A1,Archived zero; register coverage unresolved
+2017,Jiangsu,A2,Documented pre-commercial zero
+2017,Jiangsu,A3,Archive status unresolved
+2017,Jiangsu,A4,Archive status unresolved
+2017,Jiangsu,B1,Archive status unresolved
+2017,Jiangsu,B2,Documented interpolation
+2017,Jiangsu,B3,Archive status unresolved
+2017,Jiangsu,B4,Original anchor/observed status unresolved
+2017,Jiangsu,B5,Archive status unresolved
+2017,Jiangsu,C1,Archive status unresolved
+2017,Jiangsu,C2,Archive status unresolved
+2017,Jiangsu,C3,Archive status unresolved
+2017,Jiangsu,C4,Archive status unresolved
+2017,Jiangsu,D1,Archive status unresolved
+2017,Jiangsu,D2,Archived zero; policy corpus coverage unresolved
+2017,Jiangsu,D3,Archive status unresolved
+2017,Jiangsu,E1,Archive status unresolved
+2017,Jiangsu,E2,Matches Peking University September 2024 release
+2017,Shaanxi,A1,Archived zero; register coverage unresolved
+2017,Shaanxi,A2,Documented pre-commercial zero
+2017,Shaanxi,A3,Archive status unresolved
+2017,Shaanxi,A4,Archive status unresolved
+2017,Shaanxi,B1,Archive status unresolved
+2017,Shaanxi,B2,Documented interpolation
+2017,Shaanxi,B3,Archive status unresolved
+2017,Shaanxi,B4,Original anchor/observed status unresolved
+2017,Shaanxi,B5,Archive status unresolved
+2017,Shaanxi,C1,Archive status unresolved
+2017,Shaanxi,C2,Archive status unresolved
+2017,Shaanxi,C3,Archive status unresolved
+2017,Shaanxi,C4,Archive status unresolved
+2017,Shaanxi,D1,Archive status unresolved
+2017,Shaanxi,D2,Archived zero; policy corpus coverage unresolved
+2017,Shaanxi,D3,Archive status unresolved
+2017,Shaanxi,E1,Archive status unresolved
+2017,Shaanxi,E2,Matches Peking University September 2024 release
+2017,Shanghai,A1,Archived zero; register coverage unresolved
+2017,Shanghai,A2,Documented pre-commercial zero
+2017,Shanghai,A3,Archive status unresolved
+2017,Shanghai,A4,Archive status unresolved
+2017,Shanghai,B1,Archive status unresolved
+2017,Shanghai,B2,Documented interpolation
+2017,Shanghai,B3,Archive status unresolved
+2017,Shanghai,B4,Original anchor/observed status unresolved
+2017,Shanghai,B5,Archive status unresolved
+2017,Shanghai,C1,Archive status unresolved
+2017,Shanghai,C2,Archive status unresolved
+2017,Shanghai,C3,Archive status unresolved
+2017,Shanghai,C4,Archive status unresolved
+2017,Shanghai,D1,Archive status unresolved
+2017,Shanghai,D2,Archived zero; policy corpus coverage unresolved
+2017,Shanghai,D3,Archive status unresolved
+2017,Shanghai,E1,Archive status unresolved
+2017,Shanghai,E2,Matches Peking University September 2024 release
+2017,Sichuan,A1,Archived zero; register coverage unresolved
+2017,Sichuan,A2,Documented pre-commercial zero
+2017,Sichuan,A3,Archive status unresolved
+2017,Sichuan,A4,Archive status unresolved
+2017,Sichuan,B1,Archive status unresolved
+2017,Sichuan,B2,Documented interpolation
+2017,Sichuan,B3,Archive status unresolved
+2017,Sichuan,B4,Original anchor/observed status unresolved
+2017,Sichuan,B5,Archive status unresolved
+2017,Sichuan,C1,Archive status unresolved
+2017,Sichuan,C2,Archive status unresolved
+2017,Sichuan,C3,Archive status unresolved
+2017,Sichuan,C4,Archive status unresolved
+2017,Sichuan,D1,Archive status unresolved
+2017,Sichuan,D2,Archived zero; policy corpus coverage unresolved
+2017,Sichuan,D3,Archive status unresolved
+2017,Sichuan,E1,Archive status unresolved
+2017,Sichuan,E2,Matches Peking University September 2024 release
+2017,Tianjin,A1,Archived zero; register coverage unresolved
+2017,Tianjin,A2,Documented pre-commercial zero
+2017,Tianjin,A3,Archive status unresolved
+2017,Tianjin,A4,Archive status unresolved
+2017,Tianjin,B1,Archive status unresolved
+2017,Tianjin,B2,Documented interpolation
+2017,Tianjin,B3,Archive status unresolved
+2017,Tianjin,B4,Original anchor/observed status unresolved
+2017,Tianjin,B5,Archive status unresolved
+2017,Tianjin,C1,Archive status unresolved
+2017,Tianjin,C2,Archive status unresolved
+2017,Tianjin,C3,Archive status unresolved
+2017,Tianjin,C4,Archive status unresolved
+2017,Tianjin,D1,Archive status unresolved
+2017,Tianjin,D2,Archived zero; policy corpus coverage unresolved
+2017,Tianjin,D3,Archive status unresolved
+2017,Tianjin,E1,Archive status unresolved
+2017,Tianjin,E2,Matches Peking University September 2024 release
+2017,Zhejiang,A1,Archived zero; register coverage unresolved
+2017,Zhejiang,A2,Documented pre-commercial zero
+2017,Zhejiang,A3,Archive status unresolved
+2017,Zhejiang,A4,Archive status unresolved
+2017,Zhejiang,B1,Archive status unresolved
+2017,Zhejiang,B2,Documented interpolation
+2017,Zhejiang,B3,Archive status unresolved
+2017,Zhejiang,B4,Original anchor/observed status unresolved
+2017,Zhejiang,B5,Archive status unresolved
+2017,Zhejiang,C1,Archive status unresolved
+2017,Zhejiang,C2,Archive status unresolved
+2017,Zhejiang,C3,Archive status unresolved
+2017,Zhejiang,C4,Archive status unresolved
+2017,Zhejiang,D1,Archive status unresolved
+2017,Zhejiang,D2,Archived zero; policy corpus coverage unresolved
+2017,Zhejiang,D3,Archive status unresolved
+2017,Zhejiang,E1,Archive status unresolved
+2017,Zhejiang,E2,Matches Peking University September 2024 release
+2018,Beijing,A1,Archive status unresolved
+2018,Beijing,A2,Documented pre-commercial zero
+2018,Beijing,A3,Archive status unresolved
+2018,Beijing,A4,Archive status unresolved
+2018,Beijing,B1,Archive status unresolved
+2018,Beijing,B2,Archive status unresolved
+2018,Beijing,B3,Archive status unresolved
+2018,Beijing,B4,Original anchor/observed status unresolved
+2018,Beijing,B5,Archive status unresolved
+2018,Beijing,C1,Archive status unresolved
+2018,Beijing,C2,Archive status unresolved
+2018,Beijing,C3,Archive status unresolved
+2018,Beijing,C4,Archive status unresolved
+2018,Beijing,D1,Archive status unresolved
+2018,Beijing,D2,Archived zero; policy corpus coverage unresolved
+2018,Beijing,D3,Archive status unresolved
+2018,Beijing,E1,Archive status unresolved
+2018,Beijing,E2,Matches Peking University September 2024 release
+2018,Chongqing,A1,Archive status unresolved
+2018,Chongqing,A2,Documented pre-commercial zero
+2018,Chongqing,A3,Archive status unresolved
+2018,Chongqing,A4,Archive status unresolved
+2018,Chongqing,B1,Archive status unresolved
+2018,Chongqing,B2,Archive status unresolved
+2018,Chongqing,B3,Archive status unresolved
+2018,Chongqing,B4,Original anchor/observed status unresolved
+2018,Chongqing,B5,Archive status unresolved
+2018,Chongqing,C1,Archive status unresolved
+2018,Chongqing,C2,Archive status unresolved
+2018,Chongqing,C3,Archive status unresolved
+2018,Chongqing,C4,Archive status unresolved
+2018,Chongqing,D1,Archive status unresolved
+2018,Chongqing,D2,Archived zero; policy corpus coverage unresolved
+2018,Chongqing,D3,Archive status unresolved
+2018,Chongqing,E1,Archive status unresolved
+2018,Chongqing,E2,Matches Peking University September 2024 release
+2018,Guangdong,A1,Archive status unresolved
+2018,Guangdong,A2,Documented pre-commercial zero
+2018,Guangdong,A3,Archive status unresolved
+2018,Guangdong,A4,Archive status unresolved
+2018,Guangdong,B1,Archive status unresolved
+2018,Guangdong,B2,Archive status unresolved
+2018,Guangdong,B3,Archive status unresolved
+2018,Guangdong,B4,Original anchor/observed status unresolved
+2018,Guangdong,B5,Archive status unresolved
+2018,Guangdong,C1,Archive status unresolved
+2018,Guangdong,C2,Archive status unresolved
+2018,Guangdong,C3,Archive status unresolved
+2018,Guangdong,C4,Archive status unresolved
+2018,Guangdong,D1,Archive status unresolved
+2018,Guangdong,D2,Archived zero; policy corpus coverage unresolved
+2018,Guangdong,D3,Archive status unresolved
+2018,Guangdong,E1,Archive status unresolved
+2018,Guangdong,E2,Matches Peking University September 2024 release
+2018,Jiangsu,A1,Archive status unresolved
+2018,Jiangsu,A2,Documented pre-commercial zero
+2018,Jiangsu,A3,Archive status unresolved
+2018,Jiangsu,A4,Archive status unresolved
+2018,Jiangsu,B1,Archive status unresolved
+2018,Jiangsu,B2,Archive status unresolved
+2018,Jiangsu,B3,Archive status unresolved
+2018,Jiangsu,B4,Original anchor/observed status unresolved
+2018,Jiangsu,B5,Archive status unresolved
+2018,Jiangsu,C1,Archive status unresolved
+2018,Jiangsu,C2,Archive status unresolved
+2018,Jiangsu,C3,Archive status unresolved
+2018,Jiangsu,C4,Archive status unresolved
+2018,Jiangsu,D1,Archive status unresolved
+2018,Jiangsu,D2,Archived zero; policy corpus coverage unresolved
+2018,Jiangsu,D3,Archive status unresolved
+2018,Jiangsu,E1,Archive status unresolved
+2018,Jiangsu,E2,Matches Peking University September 2024 release
+2018,Shaanxi,A1,Archive status unresolved
+2018,Shaanxi,A2,Documented pre-commercial zero
+2018,Shaanxi,A3,Archive status unresolved
+2018,Shaanxi,A4,Archive status unresolved
+2018,Shaanxi,B1,Archive status unresolved
+2018,Shaanxi,B2,Archive status unresolved
+2018,Shaanxi,B3,Archive status unresolved
+2018,Shaanxi,B4,Original anchor/observed status unresolved
+2018,Shaanxi,B5,Archive status unresolved
+2018,Shaanxi,C1,Archive status unresolved
+2018,Shaanxi,C2,Archive status unresolved
+2018,Shaanxi,C3,Archive status unresolved
+2018,Shaanxi,C4,Archive status unresolved
+2018,Shaanxi,D1,Archive status unresolved
+2018,Shaanxi,D2,Archived zero; policy corpus coverage unresolved
+2018,Shaanxi,D3,Archive status unresolved
+2018,Shaanxi,E1,Archive status unresolved
+2018,Shaanxi,E2,Matches Peking University September 2024 release
+2018,Shanghai,A1,Archive status unresolved
+2018,Shanghai,A2,Documented pre-commercial zero
+2018,Shanghai,A3,Archive status unresolved
+2018,Shanghai,A4,Archive status unresolved
+2018,Shanghai,B1,Archive status unresolved
+2018,Shanghai,B2,Archive status unresolved
+2018,Shanghai,B3,Archive status unresolved
+2018,Shanghai,B4,Original anchor/observed status unresolved
+2018,Shanghai,B5,Archive status unresolved
+2018,Shanghai,C1,Archive status unresolved
+2018,Shanghai,C2,Archive status unresolved
+2018,Shanghai,C3,Archive status unresolved
+2018,Shanghai,C4,Archive status unresolved
+2018,Shanghai,D1,Archive status unresolved
+2018,Shanghai,D2,Archived zero; policy corpus coverage unresolved
+2018,Shanghai,D3,Archive status unresolved
+2018,Shanghai,E1,Archive status unresolved
+2018,Shanghai,E2,Matches Peking University September 2024 release
+2018,Sichuan,A1,Archive status unresolved
+2018,Sichuan,A2,Documented pre-commercial zero
+2018,Sichuan,A3,Archive status unresolved
+2018,Sichuan,A4,Archive status unresolved
+2018,Sichuan,B1,Archive status unresolved
+2018,Sichuan,B2,Archive status unresolved
+2018,Sichuan,B3,Archive status unresolved
+2018,Sichuan,B4,Original anchor/observed status unresolved
+2018,Sichuan,B5,Archive status unresolved
+2018,Sichuan,C1,Archive status unresolved
+2018,Sichuan,C2,Archive status unresolved
+2018,Sichuan,C3,Archive status unresolved
+2018,Sichuan,C4,Archive status unresolved
+2018,Sichuan,D1,Archive status unresolved
+2018,Sichuan,D2,Archived zero; policy corpus coverage unresolved
+2018,Sichuan,D3,Archive status unresolved
+2018,Sichuan,E1,Archive status unresolved
+2018,Sichuan,E2,Matches Peking University September 2024 release
+2018,Tianjin,A1,Archive status unresolved
+2018,Tianjin,A2,Documented pre-commercial zero
+2018,Tianjin,A3,Archive status unresolved
+2018,Tianjin,A4,Archive status unresolved
+2018,Tianjin,B1,Archive status unresolved
+2018,Tianjin,B2,Archive status unresolved
+2018,Tianjin,B3,Archive status unresolved
+2018,Tianjin,B4,Original anchor/observed status unresolved
+2018,Tianjin,B5,Archive status unresolved
+2018,Tianjin,C1,Archive status unresolved
+2018,Tianjin,C2,Archive status unresolved
+2018,Tianjin,C3,Archive status unresolved
+2018,Tianjin,C4,Archive status unresolved
+2018,Tianjin,D1,Archive status unresolved
+2018,Tianjin,D2,Archived zero; policy corpus coverage unresolved
+2018,Tianjin,D3,Archive status unresolved
+2018,Tianjin,E1,Archive status unresolved
+2018,Tianjin,E2,Matches Peking University September 2024 release
+2018,Zhejiang,A1,Archive status unresolved
+2018,Zhejiang,A2,Documented pre-commercial zero
+2018,Zhejiang,A3,Archive status unresolved
+2018,Zhejiang,A4,Archive status unresolved
+2018,Zhejiang,B1,Archive status unresolved
+2018,Zhejiang,B2,Archive status unresolved
+2018,Zhejiang,B3,Archive status unresolved
+2018,Zhejiang,B4,Original anchor/observed status unresolved
+2018,Zhejiang,B5,Archive status unresolved
+2018,Zhejiang,C1,Archive status unresolved
+2018,Zhejiang,C2,Archive status unresolved
+2018,Zhejiang,C3,Archive status unresolved
+2018,Zhejiang,C4,Archive status unresolved
+2018,Zhejiang,D1,Archive status unresolved
+2018,Zhejiang,D2,Archived zero; policy corpus coverage unresolved
+2018,Zhejiang,D3,Archive status unresolved
+2018,Zhejiang,E1,Archive status unresolved
+2018,Zhejiang,E2,Matches Peking University September 2024 release
+2019,Beijing,A1,Archive status unresolved
+2019,Beijing,A2,Archive status unresolved
+2019,Beijing,A3,Archive status unresolved
+2019,Beijing,A4,Archive status unresolved
+2019,Beijing,B1,Archive status unresolved
+2019,Beijing,B2,Archive status unresolved
+2019,Beijing,B3,Archive status unresolved
+2019,Beijing,B4,Original anchor/observed status unresolved
+2019,Beijing,B5,Archive status unresolved
+2019,Beijing,C1,Archive status unresolved
+2019,Beijing,C2,Archive status unresolved
+2019,Beijing,C3,Archive status unresolved
+2019,Beijing,C4,Archive status unresolved
+2019,Beijing,D1,Archive status unresolved
+2019,Beijing,D2,Archived zero; policy corpus coverage unresolved
+2019,Beijing,D3,Archive status unresolved
+2019,Beijing,E1,Archive status unresolved
+2019,Beijing,E2,Matches Peking University September 2024 release
+2019,Chongqing,A1,Archive status unresolved
+2019,Chongqing,A2,Archive status unresolved
+2019,Chongqing,A3,Archive status unresolved
+2019,Chongqing,A4,Archive status unresolved
+2019,Chongqing,B1,Archive status unresolved
+2019,Chongqing,B2,Archive status unresolved
+2019,Chongqing,B3,Archive status unresolved
+2019,Chongqing,B4,Original anchor/observed status unresolved
+2019,Chongqing,B5,Archive status unresolved
+2019,Chongqing,C1,Archive status unresolved
+2019,Chongqing,C2,Archive status unresolved
+2019,Chongqing,C3,Archive status unresolved
+2019,Chongqing,C4,Archive status unresolved
+2019,Chongqing,D1,Archive status unresolved
+2019,Chongqing,D2,Archived zero; policy corpus coverage unresolved
+2019,Chongqing,D3,Archive status unresolved
+2019,Chongqing,E1,Archive status unresolved
+2019,Chongqing,E2,Matches Peking University September 2024 release
+2019,Guangdong,A1,Archive status unresolved
+2019,Guangdong,A2,Archive status unresolved
+2019,Guangdong,A3,Archive status unresolved
+2019,Guangdong,A4,Archive status unresolved
+2019,Guangdong,B1,Archive status unresolved
+2019,Guangdong,B2,Archive status unresolved
+2019,Guangdong,B3,Archive status unresolved
+2019,Guangdong,B4,Original anchor/observed status unresolved
+2019,Guangdong,B5,Archive status unresolved
+2019,Guangdong,C1,Archive status unresolved
+2019,Guangdong,C2,Archive status unresolved
+2019,Guangdong,C3,Archive status unresolved
+2019,Guangdong,C4,Archive status unresolved
+2019,Guangdong,D1,Archive status unresolved
+2019,Guangdong,D2,Archived zero; policy corpus coverage unresolved
+2019,Guangdong,D3,Archive status unresolved
+2019,Guangdong,E1,Archive status unresolved
+2019,Guangdong,E2,Matches Peking University September 2024 release
+2019,Jiangsu,A1,Archive status unresolved
+2019,Jiangsu,A2,Archive status unresolved
+2019,Jiangsu,A3,Archive status unresolved
+2019,Jiangsu,A4,Archive status unresolved
+2019,Jiangsu,B1,Archive status unresolved
+2019,Jiangsu,B2,Archive status unresolved
+2019,Jiangsu,B3,Archive status unresolved
+2019,Jiangsu,B4,Original anchor/observed status unresolved
+2019,Jiangsu,B5,Archive status unresolved
+2019,Jiangsu,C1,Archive status unresolved
+2019,Jiangsu,C2,Archive status unresolved
+2019,Jiangsu,C3,Archive status unresolved
+2019,Jiangsu,C4,Archive status unresolved
+2019,Jiangsu,D1,Archive status unresolved
+2019,Jiangsu,D2,Archived zero; policy corpus coverage unresolved
+2019,Jiangsu,D3,Archive status unresolved
+2019,Jiangsu,E1,Archive status unresolved
+2019,Jiangsu,E2,Matches Peking University September 2024 release
+2019,Shaanxi,A1,Archive status unresolved
+2019,Shaanxi,A2,Archive status unresolved
+2019,Shaanxi,A3,Archive status unresolved
+2019,Shaanxi,A4,Archive status unresolved
+2019,Shaanxi,B1,Archive status unresolved
+2019,Shaanxi,B2,Archive status unresolved
+2019,Shaanxi,B3,Archive status unresolved
+2019,Shaanxi,B4,Original anchor/observed status unresolved
+2019,Shaanxi,B5,Archive status unresolved
+2019,Shaanxi,C1,Archive status unresolved
+2019,Shaanxi,C2,Archive status unresolved
+2019,Shaanxi,C3,Archive status unresolved
+2019,Shaanxi,C4,Archive status unresolved
+2019,Shaanxi,D1,Archive status unresolved
+2019,Shaanxi,D2,Archived zero; policy corpus coverage unresolved
+2019,Shaanxi,D3,Archive status unresolved
+2019,Shaanxi,E1,Archive status unresolved
+2019,Shaanxi,E2,Matches Peking University September 2024 release
+2019,Shanghai,A1,Archive status unresolved
+2019,Shanghai,A2,Archive status unresolved
+2019,Shanghai,A3,Archive status unresolved
+2019,Shanghai,A4,Archive status unresolved
+2019,Shanghai,B1,Archive status unresolved
+2019,Shanghai,B2,Archive status unresolved
+2019,Shanghai,B3,Archive status unresolved
+2019,Shanghai,B4,Original anchor/observed status unresolved
+2019,Shanghai,B5,Archive status unresolved
+2019,Shanghai,C1,Archive status unresolved
+2019,Shanghai,C2,Archive status unresolved
+2019,Shanghai,C3,Archive status unresolved
+2019,Shanghai,C4,Archive status unresolved
+2019,Shanghai,D1,Archive status unresolved
+2019,Shanghai,D2,Archived zero; policy corpus coverage unresolved
+2019,Shanghai,D3,Archive status unresolved
+2019,Shanghai,E1,Archive status unresolved
+2019,Shanghai,E2,Matches Peking University September 2024 release
+2019,Sichuan,A1,Archive status unresolved
+2019,Sichuan,A2,Archive status unresolved
+2019,Sichuan,A3,Archive status unresolved
+2019,Sichuan,A4,Archive status unresolved
+2019,Sichuan,B1,Archive status unresolved
+2019,Sichuan,B2,Archive status unresolved
+2019,Sichuan,B3,Archive status unresolved
+2019,Sichuan,B4,Original anchor/observed status unresolved
+2019,Sichuan,B5,Archive status unresolved
+2019,Sichuan,C1,Archive status unresolved
+2019,Sichuan,C2,Archive status unresolved
+2019,Sichuan,C3,Archive status unresolved
+2019,Sichuan,C4,Archive status unresolved
+2019,Sichuan,D1,Archive status unresolved
+2019,Sichuan,D2,Archived zero; policy corpus coverage unresolved
+2019,Sichuan,D3,Archive status unresolved
+2019,Sichuan,E1,Archive status unresolved
+2019,Sichuan,E2,Matches Peking University September 2024 release
+2019,Tianjin,A1,Archive status unresolved
+2019,Tianjin,A2,Archive status unresolved
+2019,Tianjin,A3,Archive status unresolved
+2019,Tianjin,A4,Archive status unresolved
+2019,Tianjin,B1,Archive status unresolved
+2019,Tianjin,B2,Archive status unresolved
+2019,Tianjin,B3,Archive status unresolved
+2019,Tianjin,B4,Original anchor/observed status unresolved
+2019,Tianjin,B5,Archive status unresolved
+2019,Tianjin,C1,Archive status unresolved
+2019,Tianjin,C2,Archive status unresolved
+2019,Tianjin,C3,Archive status unresolved
+2019,Tianjin,C4,Archive status unresolved
+2019,Tianjin,D1,Archive status unresolved
+2019,Tianjin,D2,Archived zero; policy corpus coverage unresolved
+2019,Tianjin,D3,Archive status unresolved
+2019,Tianjin,E1,Archive status unresolved
+2019,Tianjin,E2,Matches Peking University September 2024 release
+2019,Zhejiang,A1,Archive status unresolved
+2019,Zhejiang,A2,Archive status unresolved
+2019,Zhejiang,A3,Archive status unresolved
+2019,Zhejiang,A4,Archive status unresolved
+2019,Zhejiang,B1,Archive status unresolved
+2019,Zhejiang,B2,Archive status unresolved
+2019,Zhejiang,B3,Archive status unresolved
+2019,Zhejiang,B4,Original anchor/observed status unresolved
+2019,Zhejiang,B5,Archive status unresolved
+2019,Zhejiang,C1,Archive status unresolved
+2019,Zhejiang,C2,Archive status unresolved
+2019,Zhejiang,C3,Archive status unresolved
+2019,Zhejiang,C4,Archive status unresolved
+2019,Zhejiang,D1,Archive status unresolved
+2019,Zhejiang,D2,Archived zero; policy corpus coverage unresolved
+2019,Zhejiang,D3,Archive status unresolved
+2019,Zhejiang,E1,Archive status unresolved
+2019,Zhejiang,E2,Matches Peking University September 2024 release
+2020,Beijing,A1,Archive status unresolved
+2020,Beijing,A2,Archive status unresolved
+2020,Beijing,A3,Archive status unresolved
+2020,Beijing,A4,Archive status unresolved
+2020,Beijing,B1,Archive status unresolved
+2020,Beijing,B2,Archive status unresolved
+2020,Beijing,B3,Archive status unresolved
+2020,Beijing,B4,Original anchor/observed status unresolved
+2020,Beijing,B5,Archive status unresolved
+2020,Beijing,C1,Archive status unresolved
+2020,Beijing,C2,Archive status unresolved
+2020,Beijing,C3,Archive status unresolved
+2020,Beijing,C4,Archive status unresolved
+2020,Beijing,D1,Archive status unresolved
+2020,Beijing,D2,Archived zero; policy corpus coverage unresolved
+2020,Beijing,D3,Archive status unresolved
+2020,Beijing,E1,Archive status unresolved
+2020,Beijing,E2,Matches Peking University September 2024 release
+2020,Chongqing,A1,Archive status unresolved
+2020,Chongqing,A2,Archive status unresolved
+2020,Chongqing,A3,Archive status unresolved
+2020,Chongqing,A4,Archive status unresolved
+2020,Chongqing,B1,Archive status unresolved
+2020,Chongqing,B2,Archive status unresolved
+2020,Chongqing,B3,Archive status unresolved
+2020,Chongqing,B4,Original anchor/observed status unresolved
+2020,Chongqing,B5,Archive status unresolved
+2020,Chongqing,C1,Archive status unresolved
+2020,Chongqing,C2,Archive status unresolved
+2020,Chongqing,C3,Archive status unresolved
+2020,Chongqing,C4,Archive status unresolved
+2020,Chongqing,D1,Archive status unresolved
+2020,Chongqing,D2,Archived zero; policy corpus coverage unresolved
+2020,Chongqing,D3,Archive status unresolved
+2020,Chongqing,E1,Archive status unresolved
+2020,Chongqing,E2,Matches Peking University September 2024 release
+2020,Guangdong,A1,Archive status unresolved
+2020,Guangdong,A2,Archive status unresolved
+2020,Guangdong,A3,Archive status unresolved
+2020,Guangdong,A4,Archive status unresolved
+2020,Guangdong,B1,Archive status unresolved
+2020,Guangdong,B2,Archive status unresolved
+2020,Guangdong,B3,Archive status unresolved
+2020,Guangdong,B4,Original anchor/observed status unresolved
+2020,Guangdong,B5,Archive status unresolved
+2020,Guangdong,C1,Archive status unresolved
+2020,Guangdong,C2,Archive status unresolved
+2020,Guangdong,C3,Archive status unresolved
+2020,Guangdong,C4,Archive status unresolved
+2020,Guangdong,D1,Archive status unresolved
+2020,Guangdong,D2,Archived zero; policy corpus coverage unresolved
+2020,Guangdong,D3,Archive status unresolved
+2020,Guangdong,E1,Archive status unresolved
+2020,Guangdong,E2,Matches Peking University September 2024 release
+2020,Jiangsu,A1,Archive status unresolved
+2020,Jiangsu,A2,Archive status unresolved
+2020,Jiangsu,A3,Archive status unresolved
+2020,Jiangsu,A4,Archive status unresolved
+2020,Jiangsu,B1,Archive status unresolved
+2020,Jiangsu,B2,Archive status unresolved
+2020,Jiangsu,B3,Archive status unresolved
+2020,Jiangsu,B4,Original anchor/observed status unresolved
+2020,Jiangsu,B5,Archive status unresolved
+2020,Jiangsu,C1,Archive status unresolved
+2020,Jiangsu,C2,Archive status unresolved
+2020,Jiangsu,C3,Archive status unresolved
+2020,Jiangsu,C4,Archive status unresolved
+2020,Jiangsu,D1,Archive status unresolved
+2020,Jiangsu,D2,Archived zero; policy corpus coverage unresolved
+2020,Jiangsu,D3,Archive status unresolved
+2020,Jiangsu,E1,Archive status unresolved
+2020,Jiangsu,E2,Matches Peking University September 2024 release
+2020,Shaanxi,A1,Archive status unresolved
+2020,Shaanxi,A2,Archive status unresolved
+2020,Shaanxi,A3,Archive status unresolved
+2020,Shaanxi,A4,Archive status unresolved
+2020,Shaanxi,B1,Archive status unresolved
+2020,Shaanxi,B2,Archive status unresolved
+2020,Shaanxi,B3,Archive status unresolved
+2020,Shaanxi,B4,Original anchor/observed status unresolved
+2020,Shaanxi,B5,Archive status unresolved
+2020,Shaanxi,C1,Archive status unresolved
+2020,Shaanxi,C2,Archive status unresolved
+2020,Shaanxi,C3,Archive status unresolved
+2020,Shaanxi,C4,Archive status unresolved
+2020,Shaanxi,D1,Archive status unresolved
+2020,Shaanxi,D2,Archived zero; policy corpus coverage unresolved
+2020,Shaanxi,D3,Archive status unresolved
+2020,Shaanxi,E1,Archive status unresolved
+2020,Shaanxi,E2,Matches Peking University September 2024 release
+2020,Shanghai,A1,Archive status unresolved
+2020,Shanghai,A2,Archive status unresolved
+2020,Shanghai,A3,Archive status unresolved
+2020,Shanghai,A4,Archive status unresolved
+2020,Shanghai,B1,Archive status unresolved
+2020,Shanghai,B2,Archive status unresolved
+2020,Shanghai,B3,Archive status unresolved
+2020,Shanghai,B4,Original anchor/observed status unresolved
+2020,Shanghai,B5,Archive status unresolved
+2020,Shanghai,C1,Archive status unresolved
+2020,Shanghai,C2,Archive status unresolved
+2020,Shanghai,C3,Archive status unresolved
+2020,Shanghai,C4,Archive status unresolved
+2020,Shanghai,D1,Archive status unresolved
+2020,Shanghai,D2,Archived zero; policy corpus coverage unresolved
+2020,Shanghai,D3,Archive status unresolved
+2020,Shanghai,E1,Archive status unresolved
+2020,Shanghai,E2,Matches Peking University September 2024 release
+2020,Sichuan,A1,Archive status unresolved
+2020,Sichuan,A2,Archive status unresolved
+2020,Sichuan,A3,Archive status unresolved
+2020,Sichuan,A4,Archive status unresolved
+2020,Sichuan,B1,Archive status unresolved
+2020,Sichuan,B2,Archive status unresolved
+2020,Sichuan,B3,Archive status unresolved
+2020,Sichuan,B4,Original anchor/observed status unresolved
+2020,Sichuan,B5,Archive status unresolved
+2020,Sichuan,C1,Archive status unresolved
+2020,Sichuan,C2,Archive status unresolved
+2020,Sichuan,C3,Archive status unresolved
+2020,Sichuan,C4,Archive status unresolved
+2020,Sichuan,D1,Archive status unresolved
+2020,Sichuan,D2,Archived zero; policy corpus coverage unresolved
+2020,Sichuan,D3,Archive status unresolved
+2020,Sichuan,E1,Archive status unresolved
+2020,Sichuan,E2,Matches Peking University September 2024 release
+2020,Tianjin,A1,Archive status unresolved
+2020,Tianjin,A2,Archive status unresolved
+2020,Tianjin,A3,Archive status unresolved
+2020,Tianjin,A4,Archive status unresolved
+2020,Tianjin,B1,Archive status unresolved
+2020,Tianjin,B2,Archive status unresolved
+2020,Tianjin,B3,Archive status unresolved
+2020,Tianjin,B4,Original anchor/observed status unresolved
+2020,Tianjin,B5,Archive status unresolved
+2020,Tianjin,C1,Archive status unresolved
+2020,Tianjin,C2,Archive status unresolved
+2020,Tianjin,C3,Archive status unresolved
+2020,Tianjin,C4,Archive status unresolved
+2020,Tianjin,D1,Archive status unresolved
+2020,Tianjin,D2,Archived zero; policy corpus coverage unresolved
+2020,Tianjin,D3,Archive status unresolved
+2020,Tianjin,E1,Archive status unresolved
+2020,Tianjin,E2,Matches Peking University September 2024 release
+2020,Zhejiang,A1,Archive status unresolved
+2020,Zhejiang,A2,Archive status unresolved
+2020,Zhejiang,A3,Archive status unresolved
+2020,Zhejiang,A4,Archive status unresolved
+2020,Zhejiang,B1,Archive status unresolved
+2020,Zhejiang,B2,Archive status unresolved
+2020,Zhejiang,B3,Archive status unresolved
+2020,Zhejiang,B4,Original anchor/observed status unresolved
+2020,Zhejiang,B5,Archive status unresolved
+2020,Zhejiang,C1,Archive status unresolved
+2020,Zhejiang,C2,Archive status unresolved
+2020,Zhejiang,C3,Archive status unresolved
+2020,Zhejiang,C4,Archive status unresolved
+2020,Zhejiang,D1,Archive status unresolved
+2020,Zhejiang,D2,Archived zero; policy corpus coverage unresolved
+2020,Zhejiang,D3,Archive status unresolved
+2020,Zhejiang,E1,Archive status unresolved
+2020,Zhejiang,E2,Matches Peking University September 2024 release
+2021,Beijing,A1,Archive status unresolved
+2021,Beijing,A2,Archive status unresolved
+2021,Beijing,A3,Archive status unresolved
+2021,Beijing,A4,Archive status unresolved
+2021,Beijing,B1,Archive status unresolved
+2021,Beijing,B2,Archive status unresolved
+2021,Beijing,B3,Archive status unresolved
+2021,Beijing,B4,Original anchor/observed status unresolved
+2021,Beijing,B5,Archive status unresolved
+2021,Beijing,C1,Archive status unresolved
+2021,Beijing,C2,Archive status unresolved
+2021,Beijing,C3,Archive status unresolved
+2021,Beijing,C4,Archive status unresolved
+2021,Beijing,D1,Archive status unresolved
+2021,Beijing,D2,Archive status unresolved
+2021,Beijing,D3,Archive status unresolved
+2021,Beijing,E1,Archive status unresolved
+2021,Beijing,E2,Matches Peking University September 2024 release
+2021,Chongqing,A1,Archive status unresolved
+2021,Chongqing,A2,Archive status unresolved
+2021,Chongqing,A3,Archive status unresolved
+2021,Chongqing,A4,Archive status unresolved
+2021,Chongqing,B1,Archive status unresolved
+2021,Chongqing,B2,Archive status unresolved
+2021,Chongqing,B3,Archive status unresolved
+2021,Chongqing,B4,Original anchor/observed status unresolved
+2021,Chongqing,B5,Archive status unresolved
+2021,Chongqing,C1,Archive status unresolved
+2021,Chongqing,C2,Archive status unresolved
+2021,Chongqing,C3,Archive status unresolved
+2021,Chongqing,C4,Archive status unresolved
+2021,Chongqing,D1,Archive status unresolved
+2021,Chongqing,D2,Archive status unresolved
+2021,Chongqing,D3,Archive status unresolved
+2021,Chongqing,E1,Archive status unresolved
+2021,Chongqing,E2,Matches Peking University September 2024 release
+2021,Guangdong,A1,Archive status unresolved
+2021,Guangdong,A2,Archive status unresolved
+2021,Guangdong,A3,Archive status unresolved
+2021,Guangdong,A4,Archive status unresolved
+2021,Guangdong,B1,Archive status unresolved
+2021,Guangdong,B2,Archive status unresolved
+2021,Guangdong,B3,Archive status unresolved
+2021,Guangdong,B4,Original anchor/observed status unresolved
+2021,Guangdong,B5,Archive status unresolved
+2021,Guangdong,C1,Archive status unresolved
+2021,Guangdong,C2,Archive status unresolved
+2021,Guangdong,C3,Archive status unresolved
+2021,Guangdong,C4,Archive status unresolved
+2021,Guangdong,D1,Archive status unresolved
+2021,Guangdong,D2,Archive status unresolved
+2021,Guangdong,D3,Archive status unresolved
+2021,Guangdong,E1,Archive status unresolved
+2021,Guangdong,E2,Matches Peking University September 2024 release
+2021,Jiangsu,A1,Archive status unresolved
+2021,Jiangsu,A2,Archive status unresolved
+2021,Jiangsu,A3,Archive status unresolved
+2021,Jiangsu,A4,Archive status unresolved
+2021,Jiangsu,B1,Archive status unresolved
+2021,Jiangsu,B2,Archive status unresolved
+2021,Jiangsu,B3,Archive status unresolved
+2021,Jiangsu,B4,Original anchor/observed status unresolved
+2021,Jiangsu,B5,Archive status unresolved
+2021,Jiangsu,C1,Archive status unresolved
+2021,Jiangsu,C2,Archive status unresolved
+2021,Jiangsu,C3,Archive status unresolved
+2021,Jiangsu,C4,Archive status unresolved
+2021,Jiangsu,D1,Archive status unresolved
+2021,Jiangsu,D2,Archive status unresolved
+2021,Jiangsu,D3,Archive status unresolved
+2021,Jiangsu,E1,Archive status unresolved
+2021,Jiangsu,E2,Matches Peking University September 2024 release
+2021,Shaanxi,A1,Archive status unresolved
+2021,Shaanxi,A2,Archive status unresolved
+2021,Shaanxi,A3,Archive status unresolved
+2021,Shaanxi,A4,Archive status unresolved
+2021,Shaanxi,B1,Archive status unresolved
+2021,Shaanxi,B2,Archive status unresolved
+2021,Shaanxi,B3,Archive status unresolved
+2021,Shaanxi,B4,Original anchor/observed status unresolved
+2021,Shaanxi,B5,Archive status unresolved
+2021,Shaanxi,C1,Archive status unresolved
+2021,Shaanxi,C2,Archive status unresolved
+2021,Shaanxi,C3,Archive status unresolved
+2021,Shaanxi,C4,Archive status unresolved
+2021,Shaanxi,D1,Archive status unresolved
+2021,Shaanxi,D2,Archive status unresolved
+2021,Shaanxi,D3,Archive status unresolved
+2021,Shaanxi,E1,Archive status unresolved
+2021,Shaanxi,E2,Matches Peking University September 2024 release
+2021,Shanghai,A1,Archive status unresolved
+2021,Shanghai,A2,Archive status unresolved
+2021,Shanghai,A3,Archive status unresolved
+2021,Shanghai,A4,Archive status unresolved
+2021,Shanghai,B1,Archive status unresolved
+2021,Shanghai,B2,Archive status unresolved
+2021,Shanghai,B3,Archive status unresolved
+2021,Shanghai,B4,Original anchor/observed status unresolved
+2021,Shanghai,B5,Archive status unresolved
+2021,Shanghai,C1,Archive status unresolved
+2021,Shanghai,C2,Archive status unresolved
+2021,Shanghai,C3,Archive status unresolved
+2021,Shanghai,C4,Archive status unresolved
+2021,Shanghai,D1,Archive status unresolved
+2021,Shanghai,D2,Archive status unresolved
+2021,Shanghai,D3,Archive status unresolved
+2021,Shanghai,E1,Archive status unresolved
+2021,Shanghai,E2,Matches Peking University September 2024 release
+2021,Sichuan,A1,Archive status unresolved
+2021,Sichuan,A2,Archive status unresolved
+2021,Sichuan,A3,Archive status unresolved
+2021,Sichuan,A4,Archive status unresolved
+2021,Sichuan,B1,Archive status unresolved
+2021,Sichuan,B2,Archive status unresolved
+2021,Sichuan,B3,Archive status unresolved
+2021,Sichuan,B4,Original anchor/observed status unresolved
+2021,Sichuan,B5,Archive status unresolved
+2021,Sichuan,C1,Archive status unresolved
+2021,Sichuan,C2,Archive status unresolved
+2021,Sichuan,C3,Archive status unresolved
+2021,Sichuan,C4,Archive status unresolved
+2021,Sichuan,D1,Archive status unresolved
+2021,Sichuan,D2,Archive status unresolved
+2021,Sichuan,D3,Archive status unresolved
+2021,Sichuan,E1,Archive status unresolved
+2021,Sichuan,E2,Matches Peking University September 2024 release
+2021,Tianjin,A1,Archive status unresolved
+2021,Tianjin,A2,Archive status unresolved
+2021,Tianjin,A3,Archive status unresolved
+2021,Tianjin,A4,Archive status unresolved
+2021,Tianjin,B1,Archive status unresolved
+2021,Tianjin,B2,Archive status unresolved
+2021,Tianjin,B3,Archive status unresolved
+2021,Tianjin,B4,Original anchor/observed status unresolved
+2021,Tianjin,B5,Archive status unresolved
+2021,Tianjin,C1,Archive status unresolved
+2021,Tianjin,C2,Archive status unresolved
+2021,Tianjin,C3,Archive status unresolved
+2021,Tianjin,C4,Archive status unresolved
+2021,Tianjin,D1,Archive status unresolved
+2021,Tianjin,D2,Archive status unresolved
+2021,Tianjin,D3,Archive status unresolved
+2021,Tianjin,E1,Archive status unresolved
+2021,Tianjin,E2,Matches Peking University September 2024 release
+2021,Zhejiang,A1,Archive status unresolved
+2021,Zhejiang,A2,Archive status unresolved
+2021,Zhejiang,A3,Archive status unresolved
+2021,Zhejiang,A4,Archive status unresolved
+2021,Zhejiang,B1,Archive status unresolved
+2021,Zhejiang,B2,Archive status unresolved
+2021,Zhejiang,B3,Archive status unresolved
+2021,Zhejiang,B4,Original anchor/observed status unresolved
+2021,Zhejiang,B5,Archive status unresolved
+2021,Zhejiang,C1,Archive status unresolved
+2021,Zhejiang,C2,Archive status unresolved
+2021,Zhejiang,C3,Archive status unresolved
+2021,Zhejiang,C4,Archive status unresolved
+2021,Zhejiang,D1,Archive status unresolved
+2021,Zhejiang,D2,Archive status unresolved
+2021,Zhejiang,D3,Archive status unresolved
+2021,Zhejiang,E1,Archive status unresolved
+2021,Zhejiang,E2,Matches Peking University September 2024 release
+2022,Beijing,A1,Archive status unresolved
+2022,Beijing,A2,Archive status unresolved
+2022,Beijing,A3,Archive status unresolved
+2022,Beijing,A4,Archive status unresolved
+2022,Beijing,B1,Archive status unresolved
+2022,Beijing,B2,Archive status unresolved
+2022,Beijing,B3,Archive status unresolved
+2022,Beijing,B4,Original anchor/observed status unresolved
+2022,Beijing,B5,Archive status unresolved
+2022,Beijing,C1,Archive status unresolved
+2022,Beijing,C2,Archive status unresolved
+2022,Beijing,C3,Archive status unresolved
+2022,Beijing,C4,Archive status unresolved
+2022,Beijing,D1,Archive status unresolved
+2022,Beijing,D2,Archive status unresolved
+2022,Beijing,D3,Archive status unresolved
+2022,Beijing,E1,Archive status unresolved
+2022,Beijing,E2,Matches Peking University September 2024 release
+2022,Chongqing,A1,Archive status unresolved
+2022,Chongqing,A2,Archive status unresolved
+2022,Chongqing,A3,Archive status unresolved
+2022,Chongqing,A4,Archive status unresolved
+2022,Chongqing,B1,Archive status unresolved
+2022,Chongqing,B2,Archive status unresolved
+2022,Chongqing,B3,Archive status unresolved
+2022,Chongqing,B4,Original anchor/observed status unresolved
+2022,Chongqing,B5,Archive status unresolved
+2022,Chongqing,C1,Archive status unresolved
+2022,Chongqing,C2,Archive status unresolved
+2022,Chongqing,C3,Archive status unresolved
+2022,Chongqing,C4,Archive status unresolved
+2022,Chongqing,D1,Archive status unresolved
+2022,Chongqing,D2,Archive status unresolved
+2022,Chongqing,D3,Archive status unresolved
+2022,Chongqing,E1,Archive status unresolved
+2022,Chongqing,E2,Matches Peking University September 2024 release
+2022,Guangdong,A1,Archive status unresolved
+2022,Guangdong,A2,Archive status unresolved
+2022,Guangdong,A3,Archive status unresolved
+2022,Guangdong,A4,Archive status unresolved
+2022,Guangdong,B1,Archive status unresolved
+2022,Guangdong,B2,Archive status unresolved
+2022,Guangdong,B3,Archive status unresolved
+2022,Guangdong,B4,Original anchor/observed status unresolved
+2022,Guangdong,B5,Archive status unresolved
+2022,Guangdong,C1,Archive status unresolved
+2022,Guangdong,C2,Archive status unresolved
+2022,Guangdong,C3,Archive status unresolved
+2022,Guangdong,C4,Archive status unresolved
+2022,Guangdong,D1,Archive status unresolved
+2022,Guangdong,D2,Archive status unresolved
+2022,Guangdong,D3,Archive status unresolved
+2022,Guangdong,E1,Archive status unresolved
+2022,Guangdong,E2,Matches Peking University September 2024 release
+2022,Jiangsu,A1,Archive status unresolved
+2022,Jiangsu,A2,Archive status unresolved
+2022,Jiangsu,A3,Archive status unresolved
+2022,Jiangsu,A4,Archive status unresolved
+2022,Jiangsu,B1,Archive status unresolved
+2022,Jiangsu,B2,Archive status unresolved
+2022,Jiangsu,B3,Archive status unresolved
+2022,Jiangsu,B4,Original anchor/observed status unresolved
+2022,Jiangsu,B5,Archive status unresolved
+2022,Jiangsu,C1,Archive status unresolved
+2022,Jiangsu,C2,Archive status unresolved
+2022,Jiangsu,C3,Archive status unresolved
+2022,Jiangsu,C4,Archive status unresolved
+2022,Jiangsu,D1,Archive status unresolved
+2022,Jiangsu,D2,Archive status unresolved
+2022,Jiangsu,D3,Archive status unresolved
+2022,Jiangsu,E1,Archive status unresolved
+2022,Jiangsu,E2,Matches Peking University September 2024 release
+2022,Shaanxi,A1,Archive status unresolved
+2022,Shaanxi,A2,Archive status unresolved
+2022,Shaanxi,A3,Archive status unresolved
+2022,Shaanxi,A4,Archive status unresolved
+2022,Shaanxi,B1,Archive status unresolved
+2022,Shaanxi,B2,Archive status unresolved
+2022,Shaanxi,B3,Archive status unresolved
+2022,Shaanxi,B4,Original anchor/observed status unresolved
+2022,Shaanxi,B5,Archive status unresolved
+2022,Shaanxi,C1,Archive status unresolved
+2022,Shaanxi,C2,Archive status unresolved
+2022,Shaanxi,C3,Archive status unresolved
+2022,Shaanxi,C4,Archive status unresolved
+2022,Shaanxi,D1,Archive status unresolved
+2022,Shaanxi,D2,Archive status unresolved
+2022,Shaanxi,D3,Archive status unresolved
+2022,Shaanxi,E1,Archive status unresolved
+2022,Shaanxi,E2,Matches Peking University September 2024 release
+2022,Shanghai,A1,Archive status unresolved
+2022,Shanghai,A2,Archive status unresolved
+2022,Shanghai,A3,Archive status unresolved
+2022,Shanghai,A4,Archive status unresolved
+2022,Shanghai,B1,Archive status unresolved
+2022,Shanghai,B2,Archive status unresolved
+2022,Shanghai,B3,Archive status unresolved
+2022,Shanghai,B4,Original anchor/observed status unresolved
+2022,Shanghai,B5,Archive status unresolved
+2022,Shanghai,C1,Archive status unresolved
+2022,Shanghai,C2,Archive status unresolved
+2022,Shanghai,C3,Archive status unresolved
+2022,Shanghai,C4,Archive status unresolved
+2022,Shanghai,D1,Archive status unresolved
+2022,Shanghai,D2,Archive status unresolved
+2022,Shanghai,D3,Archive status unresolved
+2022,Shanghai,E1,Archive status unresolved
+2022,Shanghai,E2,Matches Peking University September 2024 release
+2022,Sichuan,A1,Archive status unresolved
+2022,Sichuan,A2,Archive status unresolved
+2022,Sichuan,A3,Archive status unresolved
+2022,Sichuan,A4,Archive status unresolved
+2022,Sichuan,B1,Archive status unresolved
+2022,Sichuan,B2,Archive status unresolved
+2022,Sichuan,B3,Archive status unresolved
+2022,Sichuan,B4,Original anchor/observed status unresolved
+2022,Sichuan,B5,Archive status unresolved
+2022,Sichuan,C1,Archive status unresolved
+2022,Sichuan,C2,Archive status unresolved
+2022,Sichuan,C3,Archive status unresolved
+2022,Sichuan,C4,Archive status unresolved
+2022,Sichuan,D1,Archive status unresolved
+2022,Sichuan,D2,Archive status unresolved
+2022,Sichuan,D3,Archive status unresolved
+2022,Sichuan,E1,Archive status unresolved
+2022,Sichuan,E2,Matches Peking University September 2024 release
+2022,Tianjin,A1,Archive status unresolved
+2022,Tianjin,A2,Archive status unresolved
+2022,Tianjin,A3,Archive status unresolved
+2022,Tianjin,A4,Archive status unresolved
+2022,Tianjin,B1,Archive status unresolved
+2022,Tianjin,B2,Archive status unresolved
+2022,Tianjin,B3,Archive status unresolved
+2022,Tianjin,B4,Original anchor/observed status unresolved
+2022,Tianjin,B5,Archive status unresolved
+2022,Tianjin,C1,Archive status unresolved
+2022,Tianjin,C2,Archive status unresolved
+2022,Tianjin,C3,Archive status unresolved
+2022,Tianjin,C4,Archive status unresolved
+2022,Tianjin,D1,Archive status unresolved
+2022,Tianjin,D2,Archive status unresolved
+2022,Tianjin,D3,Archive status unresolved
+2022,Tianjin,E1,Archive status unresolved
+2022,Tianjin,E2,Matches Peking University September 2024 release
+2022,Zhejiang,A1,Archive status unresolved
+2022,Zhejiang,A2,Archive status unresolved
+2022,Zhejiang,A3,Archive status unresolved
+2022,Zhejiang,A4,Archive status unresolved
+2022,Zhejiang,B1,Archive status unresolved
+2022,Zhejiang,B2,Archive status unresolved
+2022,Zhejiang,B3,Archive status unresolved
+2022,Zhejiang,B4,Original anchor/observed status unresolved
+2022,Zhejiang,B5,Archive status unresolved
+2022,Zhejiang,C1,Archive status unresolved
+2022,Zhejiang,C2,Archive status unresolved
+2022,Zhejiang,C3,Archive status unresolved
+2022,Zhejiang,C4,Archive status unresolved
+2022,Zhejiang,D1,Archive status unresolved
+2022,Zhejiang,D2,Archive status unresolved
+2022,Zhejiang,D3,Archive status unresolved
+2022,Zhejiang,E1,Archive status unresolved
+2022,Zhejiang,E2,Matches Peking University September 2024 release
+2023,Beijing,A1,Archive status unresolved
+2023,Beijing,A2,Archive status unresolved
+2023,Beijing,A3,Archive status unresolved
+2023,Beijing,A4,Archive status unresolved
+2023,Beijing,B1,Archive status unresolved
+2023,Beijing,B2,Archive status unresolved
+2023,Beijing,B3,Archive status unresolved
+2023,Beijing,B4,Original anchor/observed status unresolved
+2023,Beijing,B5,Archive status unresolved
+2023,Beijing,C1,Archive status unresolved
+2023,Beijing,C2,Archive status unresolved
+2023,Beijing,C3,Archive status unresolved
+2023,Beijing,C4,Archive status unresolved
+2023,Beijing,D1,Archive status unresolved
+2023,Beijing,D2,Archive status unresolved
+2023,Beijing,D3,Archive status unresolved
+2023,Beijing,E1,Archive status unresolved
+2023,Beijing,E2,Matches Peking University September 2024 release
+2023,Chongqing,A1,Archive status unresolved
+2023,Chongqing,A2,Archive status unresolved
+2023,Chongqing,A3,Archive status unresolved
+2023,Chongqing,A4,Archive status unresolved
+2023,Chongqing,B1,Archive status unresolved
+2023,Chongqing,B2,Archive status unresolved
+2023,Chongqing,B3,Archive status unresolved
+2023,Chongqing,B4,Original anchor/observed status unresolved
+2023,Chongqing,B5,Archive status unresolved
+2023,Chongqing,C1,Archive status unresolved
+2023,Chongqing,C2,Archive status unresolved
+2023,Chongqing,C3,Archive status unresolved
+2023,Chongqing,C4,Archive status unresolved
+2023,Chongqing,D1,Archive status unresolved
+2023,Chongqing,D2,Archive status unresolved
+2023,Chongqing,D3,Archive status unresolved
+2023,Chongqing,E1,Archive status unresolved
+2023,Chongqing,E2,Matches Peking University September 2024 release
+2023,Guangdong,A1,Archive status unresolved
+2023,Guangdong,A2,Archive status unresolved
+2023,Guangdong,A3,Archive status unresolved
+2023,Guangdong,A4,Archive status unresolved
+2023,Guangdong,B1,Archive status unresolved
+2023,Guangdong,B2,Archive status unresolved
+2023,Guangdong,B3,Archive status unresolved
+2023,Guangdong,B4,Original anchor/observed status unresolved
+2023,Guangdong,B5,Archive status unresolved
+2023,Guangdong,C1,Archive status unresolved
+2023,Guangdong,C2,Archive status unresolved
+2023,Guangdong,C3,Archive status unresolved
+2023,Guangdong,C4,Archive status unresolved
+2023,Guangdong,D1,Archive status unresolved
+2023,Guangdong,D2,Archive status unresolved
+2023,Guangdong,D3,Archive status unresolved
+2023,Guangdong,E1,Archive status unresolved
+2023,Guangdong,E2,Matches Peking University September 2024 release
+2023,Jiangsu,A1,Archive status unresolved
+2023,Jiangsu,A2,Archive status unresolved
+2023,Jiangsu,A3,Archive status unresolved
+2023,Jiangsu,A4,Archive status unresolved
+2023,Jiangsu,B1,Archive status unresolved
+2023,Jiangsu,B2,Archive status unresolved
+2023,Jiangsu,B3,Archive status unresolved
+2023,Jiangsu,B4,Original anchor/observed status unresolved
+2023,Jiangsu,B5,Archive status unresolved
+2023,Jiangsu,C1,Archive status unresolved
+2023,Jiangsu,C2,Archive status unresolved
+2023,Jiangsu,C3,Archive status unresolved
+2023,Jiangsu,C4,Archive status unresolved
+2023,Jiangsu,D1,Archive status unresolved
+2023,Jiangsu,D2,Archive status unresolved
+2023,Jiangsu,D3,Archive status unresolved
+2023,Jiangsu,E1,Archive status unresolved
+2023,Jiangsu,E2,Matches Peking University September 2024 release
+2023,Shaanxi,A1,Archive status unresolved
+2023,Shaanxi,A2,Archive status unresolved
+2023,Shaanxi,A3,Archive status unresolved
+2023,Shaanxi,A4,Archive status unresolved
+2023,Shaanxi,B1,Archive status unresolved
+2023,Shaanxi,B2,Archive status unresolved
+2023,Shaanxi,B3,Archive status unresolved
+2023,Shaanxi,B4,Original anchor/observed status unresolved
+2023,Shaanxi,B5,Archive status unresolved
+2023,Shaanxi,C1,Archive status unresolved
+2023,Shaanxi,C2,Archive status unresolved
+2023,Shaanxi,C3,Archive status unresolved
+2023,Shaanxi,C4,Archive status unresolved
+2023,Shaanxi,D1,Archive status unresolved
+2023,Shaanxi,D2,Archive status unresolved
+2023,Shaanxi,D3,Archive status unresolved
+2023,Shaanxi,E1,Archive status unresolved
+2023,Shaanxi,E2,Matches Peking University September 2024 release
+2023,Shanghai,A1,Archive status unresolved
+2023,Shanghai,A2,Archive status unresolved
+2023,Shanghai,A3,Archive status unresolved
+2023,Shanghai,A4,Archive status unresolved
+2023,Shanghai,B1,Archive status unresolved
+2023,Shanghai,B2,Archive status unresolved
+2023,Shanghai,B3,Archive status unresolved
+2023,Shanghai,B4,Original anchor/observed status unresolved
+2023,Shanghai,B5,Archive status unresolved
+2023,Shanghai,C1,Archive status unresolved
+2023,Shanghai,C2,Archive status unresolved
+2023,Shanghai,C3,Archive status unresolved
+2023,Shanghai,C4,Archive status unresolved
+2023,Shanghai,D1,Archive status unresolved
+2023,Shanghai,D2,Archive status unresolved
+2023,Shanghai,D3,Archive status unresolved
+2023,Shanghai,E1,Archive status unresolved
+2023,Shanghai,E2,Matches Peking University September 2024 release
+2023,Sichuan,A1,Archive status unresolved
+2023,Sichuan,A2,Archive status unresolved
+2023,Sichuan,A3,Archive status unresolved
+2023,Sichuan,A4,Archive status unresolved
+2023,Sichuan,B1,Archive status unresolved
+2023,Sichuan,B2,Archive status unresolved
+2023,Sichuan,B3,Archive status unresolved
+2023,Sichuan,B4,Original anchor/observed status unresolved
+2023,Sichuan,B5,Archive status unresolved
+2023,Sichuan,C1,Archive status unresolved
+2023,Sichuan,C2,Archive status unresolved
+2023,Sichuan,C3,Archive status unresolved
+2023,Sichuan,C4,Archive status unresolved
+2023,Sichuan,D1,Archive status unresolved
+2023,Sichuan,D2,Archive status unresolved
+2023,Sichuan,D3,Archive status unresolved
+2023,Sichuan,E1,Archive status unresolved
+2023,Sichuan,E2,Matches Peking University September 2024 release
+2023,Tianjin,A1,Archive status unresolved
+2023,Tianjin,A2,Archive status unresolved
+2023,Tianjin,A3,Archive status unresolved
+2023,Tianjin,A4,Archive status unresolved
+2023,Tianjin,B1,Archive status unresolved
+2023,Tianjin,B2,Archive status unresolved
+2023,Tianjin,B3,Archive status unresolved
+2023,Tianjin,B4,Original anchor/observed status unresolved
+2023,Tianjin,B5,Archive status unresolved
+2023,Tianjin,C1,Archive status unresolved
+2023,Tianjin,C2,Archive status unresolved
+2023,Tianjin,C3,Archive status unresolved
+2023,Tianjin,C4,Archive status unresolved
+2023,Tianjin,D1,Archive status unresolved
+2023,Tianjin,D2,Archive status unresolved
+2023,Tianjin,D3,Archive status unresolved
+2023,Tianjin,E1,Archive status unresolved
+2023,Tianjin,E2,Matches Peking University September 2024 release
+2023,Zhejiang,A1,Archive status unresolved
+2023,Zhejiang,A2,Archive status unresolved
+2023,Zhejiang,A3,Archive status unresolved
+2023,Zhejiang,A4,Archive status unresolved
+2023,Zhejiang,B1,Archive status unresolved
+2023,Zhejiang,B2,Archive status unresolved
+2023,Zhejiang,B3,Archive status unresolved
+2023,Zhejiang,B4,Original anchor/observed status unresolved
+2023,Zhejiang,B5,Archive status unresolved
+2023,Zhejiang,C1,Archive status unresolved
+2023,Zhejiang,C2,Archive status unresolved
+2023,Zhejiang,C3,Archive status unresolved
+2023,Zhejiang,C4,Archive status unresolved
+2023,Zhejiang,D1,Archive status unresolved
+2023,Zhejiang,D2,Archive status unresolved
+2023,Zhejiang,D3,Archive status unresolved
+2023,Zhejiang,E1,Archive status unresolved
+2023,Zhejiang,E2,Matches Peking University September 2024 release
+2024,Beijing,A1,Archive status unresolved
+2024,Beijing,A2,Archive status unresolved
+2024,Beijing,A3,Archive status unresolved
+2024,Beijing,A4,Archive status unresolved
+2024,Beijing,B1,Archive status unresolved
+2024,Beijing,B2,Archive status unresolved
+2024,Beijing,B3,Archive status unresolved
+2024,Beijing,B4,Original anchor/observed status unresolved
+2024,Beijing,B5,Archive status unresolved
+2024,Beijing,C1,Archive status unresolved
+2024,Beijing,C2,Archive status unresolved
+2024,Beijing,C3,Archive status unresolved
+2024,Beijing,C4,Archive status unresolved
+2024,Beijing,D1,Archive status unresolved
+2024,Beijing,D2,Archive status unresolved
+2024,Beijing,D3,Documented extrapolation
+2024,Beijing,E1,Archive status unresolved
+2024,Beijing,E2,Linear extrapolation
+2024,Chongqing,A1,Archive status unresolved
+2024,Chongqing,A2,Archive status unresolved
+2024,Chongqing,A3,Archive status unresolved
+2024,Chongqing,A4,Archive status unresolved
+2024,Chongqing,B1,Archive status unresolved
+2024,Chongqing,B2,Archive status unresolved
+2024,Chongqing,B3,Archive status unresolved
+2024,Chongqing,B4,Original anchor/observed status unresolved
+2024,Chongqing,B5,Archive status unresolved
+2024,Chongqing,C1,Archive status unresolved
+2024,Chongqing,C2,Archive status unresolved
+2024,Chongqing,C3,Archive status unresolved
+2024,Chongqing,C4,Archive status unresolved
+2024,Chongqing,D1,Archive status unresolved
+2024,Chongqing,D2,Archive status unresolved
+2024,Chongqing,D3,Documented extrapolation
+2024,Chongqing,E1,Archive status unresolved
+2024,Chongqing,E2,Linear extrapolation
+2024,Guangdong,A1,Archive status unresolved
+2024,Guangdong,A2,Archive status unresolved
+2024,Guangdong,A3,Archive status unresolved
+2024,Guangdong,A4,Archive status unresolved
+2024,Guangdong,B1,Archive status unresolved
+2024,Guangdong,B2,Archive status unresolved
+2024,Guangdong,B3,Archive status unresolved
+2024,Guangdong,B4,Original anchor/observed status unresolved
+2024,Guangdong,B5,Archive status unresolved
+2024,Guangdong,C1,Archive status unresolved
+2024,Guangdong,C2,Archive status unresolved
+2024,Guangdong,C3,Archive status unresolved
+2024,Guangdong,C4,Archive status unresolved
+2024,Guangdong,D1,Archive status unresolved
+2024,Guangdong,D2,Archive status unresolved
+2024,Guangdong,D3,Documented extrapolation
+2024,Guangdong,E1,Archive status unresolved
+2024,Guangdong,E2,Linear extrapolation
+2024,Jiangsu,A1,Archive status unresolved
+2024,Jiangsu,A2,Archive status unresolved
+2024,Jiangsu,A3,Archive status unresolved
+2024,Jiangsu,A4,Archive status unresolved
+2024,Jiangsu,B1,Archive status unresolved
+2024,Jiangsu,B2,Archive status unresolved
+2024,Jiangsu,B3,Archive status unresolved
+2024,Jiangsu,B4,Original anchor/observed status unresolved
+2024,Jiangsu,B5,Archive status unresolved
+2024,Jiangsu,C1,Archive status unresolved
+2024,Jiangsu,C2,Archive status unresolved
+2024,Jiangsu,C3,Archive status unresolved
+2024,Jiangsu,C4,Archive status unresolved
+2024,Jiangsu,D1,Archive status unresolved
+2024,Jiangsu,D2,Archive status unresolved
+2024,Jiangsu,D3,Documented extrapolation
+2024,Jiangsu,E1,Archive status unresolved
+2024,Jiangsu,E2,Linear extrapolation
+2024,Shaanxi,A1,Archive status unresolved
+2024,Shaanxi,A2,Archive status unresolved
+2024,Shaanxi,A3,Archive status unresolved
+2024,Shaanxi,A4,Archive status unresolved
+2024,Shaanxi,B1,Archive status unresolved
+2024,Shaanxi,B2,Archive status unresolved
+2024,Shaanxi,B3,Archive status unresolved
+2024,Shaanxi,B4,Original anchor/observed status unresolved
+2024,Shaanxi,B5,Archive status unresolved
+2024,Shaanxi,C1,Archive status unresolved
+2024,Shaanxi,C2,Archive status unresolved
+2024,Shaanxi,C3,Archive status unresolved
+2024,Shaanxi,C4,Archive status unresolved
+2024,Shaanxi,D1,Archive status unresolved
+2024,Shaanxi,D2,Archive status unresolved
+2024,Shaanxi,D3,Documented extrapolation
+2024,Shaanxi,E1,Archive status unresolved
+2024,Shaanxi,E2,Linear extrapolation
+2024,Shanghai,A1,Archive status unresolved
+2024,Shanghai,A2,Archive status unresolved
+2024,Shanghai,A3,Archive status unresolved
+2024,Shanghai,A4,Archive status unresolved
+2024,Shanghai,B1,Archive status unresolved
+2024,Shanghai,B2,Archive status unresolved
+2024,Shanghai,B3,Archive status unresolved
+2024,Shanghai,B4,Original anchor/observed status unresolved
+2024,Shanghai,B5,Archive status unresolved
+2024,Shanghai,C1,Archive status unresolved
+2024,Shanghai,C2,Archive status unresolved
+2024,Shanghai,C3,Archive status unresolved
+2024,Shanghai,C4,Archive status unresolved
+2024,Shanghai,D1,Archive status unresolved
+2024,Shanghai,D2,Archive status unresolved
+2024,Shanghai,D3,Documented extrapolation
+2024,Shanghai,E1,Archive status unresolved
+2024,Shanghai,E2,Linear extrapolation
+2024,Sichuan,A1,Archive status unresolved
+2024,Sichuan,A2,Archive status unresolved
+2024,Sichuan,A3,Archive status unresolved
+2024,Sichuan,A4,Archive status unresolved
+2024,Sichuan,B1,Archive status unresolved
+2024,Sichuan,B2,Archive status unresolved
+2024,Sichuan,B3,Archive status unresolved
+2024,Sichuan,B4,Original anchor/observed status unresolved
+2024,Sichuan,B5,Archive status unresolved
+2024,Sichuan,C1,Archive status unresolved
+2024,Sichuan,C2,Archive status unresolved
+2024,Sichuan,C3,Archive status unresolved
+2024,Sichuan,C4,Archive status unresolved
+2024,Sichuan,D1,Archive status unresolved
+2024,Sichuan,D2,Archive status unresolved
+2024,Sichuan,D3,Documented extrapolation
+2024,Sichuan,E1,Archive status unresolved
+2024,Sichuan,E2,Linear extrapolation
+2024,Tianjin,A1,Archive status unresolved
+2024,Tianjin,A2,Archive status unresolved
+2024,Tianjin,A3,Archive status unresolved
+2024,Tianjin,A4,Archive status unresolved
+2024,Tianjin,B1,Archive status unresolved
+2024,Tianjin,B2,Archive status unresolved
+2024,Tianjin,B3,Archive status unresolved
+2024,Tianjin,B4,Original anchor/observed status unresolved
+2024,Tianjin,B5,Archive status unresolved
+2024,Tianjin,C1,Archive status unresolved
+2024,Tianjin,C2,Archive status unresolved
+2024,Tianjin,C3,Archive status unresolved
+2024,Tianjin,C4,Archive status unresolved
+2024,Tianjin,D1,Archive status unresolved
+2024,Tianjin,D2,Archive status unresolved
+2024,Tianjin,D3,Documented extrapolation
+2024,Tianjin,E1,Archive status unresolved
+2024,Tianjin,E2,Linear extrapolation
+2024,Zhejiang,A1,Archive status unresolved
+2024,Zhejiang,A2,Archive status unresolved
+2024,Zhejiang,A3,Archive status unresolved
+2024,Zhejiang,A4,Archive status unresolved
+2024,Zhejiang,B1,Archive status unresolved
+2024,Zhejiang,B2,Archive status unresolved
+2024,Zhejiang,B3,Archive status unresolved
+2024,Zhejiang,B4,Original anchor/observed status unresolved
+2024,Zhejiang,B5,Archive status unresolved
+2024,Zhejiang,C1,Archive status unresolved
+2024,Zhejiang,C2,Archive status unresolved
+2024,Zhejiang,C3,Archive status unresolved
+2024,Zhejiang,C4,Archive status unresolved
+2024,Zhejiang,D1,Archive status unresolved
+2024,Zhejiang,D2,Archive status unresolved
+2024,Zhejiang,D3,Documented extrapolation
+2024,Zhejiang,E1,Archive status unresolved
+2024,Zhejiang,E2,Linear extrapolation
