@@ -1,0 +1,5 @@
+year,metric,n,spearman_rho,kendall_tau_b,common_top_three,binary_median_difference,mc_p05_rho,mc_median_rho,mc_p95_rho,recent_ga_index_rho
+2024,Wang et al. national low-altitude development rank,9,0.4,0.111111111111,1,,0.15,0.4,0.45,0.366666666667
+2020,CAAC first-batch test-area host,9,0.310529501704,0.267261241912,,0.0751759375756,0.103509833901,0.207019667803,0.310529501704,
+2023,CAAC UAS licence-holder count,9,-0.533333333333,-0.388888888889,0,,-0.666666666667,-0.4,-0.316666666667,-0.55
+2023,"CAAC UAS licence holders per 10,000 residents",9,-0.366666666667,-0.444444444444,1,,-0.516666666667,-0.383333333333,-0.283333333333,-0.5

@@ -1,0 +1,37 @@
+year,region,metric,benchmark,national_rank,national_tier,uas_pilots,score,include_registered_ga
+2024,Beijing,Wang et al. national low-altitude development rank,28,4,1,,0.777828572232,0.74211514817
+2024,Chongqing,Wang et al. national low-altitude development rank,15,17,3,,0.336088181813,0.250411100438
+2024,Guangdong,Wang et al. national low-altitude development rank,31,1,1,,0.378863252113,0.270972709461
+2024,Jiangsu,Wang et al. national low-altitude development rank,30,2,1,,0.476141196435,0.426196390047
+2024,Shaanxi,Wang et al. national low-altitude development rank,18,14,2,,0.255735078543,0.133620028662
+2024,Shanghai,Wang et al. national low-altitude development rank,20,12,2,,0.796970778305,0.795743730152
+2024,Sichuan,Wang et al. national low-altitude development rank,27,5,1,,0.25699932568,0.130442548437
+2024,Tianjin,Wang et al. national low-altitude development rank,8,24,4,,0.37378152537,0.265851619513
+2024,Zhejiang,Wang et al. national low-altitude development rank,29,3,1,,0.554867437015,0.51862081657
+2020,Beijing,CAAC first-batch test-area host,1,,,,0.628028685547,
+2020,Chongqing,CAAC first-batch test-area host,0,,,,0.238034072493,
+2020,Guangdong,CAAC first-batch test-area host,0,,,,0.3385983114,
+2020,Jiangsu,CAAC first-batch test-area host,1,,,,0.363492129522,
+2020,Shaanxi,CAAC first-batch test-area host,1,,,,0.157490066138,
+2020,Shanghai,CAAC first-batch test-area host,1,,,,0.635247070774,
+2020,Sichuan,CAAC first-batch test-area host,1,,,,0.176545753026,
+2020,Tianjin,CAAC first-batch test-area host,1,,,,0.34977234035,
+2020,Zhejiang,CAAC first-batch test-area host,1,,,,0.393477665363,
+2023,Beijing,CAAC UAS licence-holder count,4517,,,4517,0.742466344016,0.709636155246
+2023,Chongqing,CAAC UAS licence-holder count,4880,,,4880,0.323473561823,0.231169916617
+2023,Guangdong,CAAC UAS licence-holder count,15268,,,15268,0.376992667079,0.263878429372
+2023,Jiangsu,CAAC UAS licence-holder count,9314,,,9314,0.447768586622,0.3892481906
+2023,Shaanxi,CAAC UAS licence-holder count,7377,,,7377,0.241989285113,0.111770477358
+2023,Shanghai,CAAC UAS licence-holder count,2094,,,2094,0.736162184979,0.726040230973
+2023,Sichuan,CAAC UAS licence-holder count,12820,,,12820,0.237706066239,0.104003148071
+2023,Tianjin,CAAC UAS licence-holder count,1726,,,1726,0.383433988165,0.273958004033
+2023,Zhejiang,CAAC UAS licence-holder count,6426,,,6426,0.517154141021,0.471130249761
+2023,Beijing,"CAAC UAS licence holders per 10,000 residents",2.06633119854,,,4517,0.742466344016,0.709636155246
+2023,Chongqing,"CAAC UAS licence holders per 10,000 residents",1.52930115951,,,4880,0.323473561823,0.231169916617
+2023,Guangdong,"CAAC UAS licence holders per 10,000 residents",1.20163702188,,,15268,0.376992667079,0.263878429372
+2023,Jiangsu,"CAAC UAS licence holders per 10,000 residents",1.09242317617,,,9314,0.447768586622,0.3892481906
+2023,Shaanxi,"CAAC UAS licence holders per 10,000 residents",1.86664979757,,,7377,0.241989285113,0.111770477358
+2023,Shanghai,"CAAC UAS licence holders per 10,000 residents",0.841978287093,,,2094,0.736162184979,0.726040230973
+2023,Sichuan,"CAAC UAS licence holders per 10,000 residents",1.53202676864,,,12820,0.237706066239,0.104003148071
+2023,Tianjin,"CAAC UAS licence holders per 10,000 residents",1.26539589443,,,1726,0.383433988165,0.273958004033
+2023,Zhejiang,"CAAC UAS licence holders per 10,000 residents",0.969669533726,,,6426,0.517154141021,0.471130249761

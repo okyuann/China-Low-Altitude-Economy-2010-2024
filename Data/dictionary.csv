@@ -1,0 +1,9 @@
+﻿indicator,domain,label,unit,direction,transformation
+transport_airports_per_10000_km2,Aviation and connectivity,Civil transport airports with positive passenger movements,"airports/10,000 km2",1,"Transport airport count × 10,000 / fixed 2018 land area"
+passengers_per_resident,Aviation and connectivity,Civil transport-airport passenger movements per resident,passenger movements/resident,1,Passenger throughput in ten thousands / year-end residents in ten thousands
+rd_gdp_pct,Innovation,Official R&D expenditure intensity,%,1,Published provincial R&D expenditure as a share of gross regional product
+inventions_per_10000,Innovation,"Domestic invention grants per 10,000 residents","grants/10,000 residents",1,Domestic invention grants / year-end residents in ten thousands
+real_retail_per_resident,Market,Real retail sales per resident,2010 CNY/resident,1,"Retail sales in CNY 100 million × 10,000 / residents in ten thousands / chained CPI relative to 2010"
+fiscal_st_pct,Public commitment,Science and technology share of local public spending,%,1,Local general public budget science and technology expenditure × 100 / total expenditure on the same basis
+broadband_per_100,Digital context,Fixed broadband subscriptions per 100 residents,subscriptions/100 residents,1,Fixed broadband subscribers in ten thousands × 100 / residents in ten thousands
+mobile_per_100,Digital context,Mobile telephone subscriptions per 100 residents,subscriptions/100 residents,1,Published provincial mobile telephone penetration rate

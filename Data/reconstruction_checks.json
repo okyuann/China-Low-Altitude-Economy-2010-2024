@@ -1,0 +1,71 @@
+{
+  "developed_from": {
+    "Raw_Data_2010_2024.xlsx": "5c9a1ee53ed1c226c07f945c115171b7911d886048f6e4e50b98e9aeaac60005",
+    "Processed_Data_2010_2024.xlsx": "2c7a9b392413d836aeb59b9dd31edc84350f8db7765f2d31532902c7d8b2b527"
+  },
+  "region_years": 135,
+  "scored_values_rebuilt": 1080,
+  "source_records": 652,
+  "reconciled": {
+    "transport_airports_per_10000_km2": {
+      "n": 135,
+      "number_abs_diff_gt_1e-7": 0,
+      "max_abs_diff": 3.33333360913457e-12
+    },
+    "passengers_per_resident": {
+      "n": 135,
+      "number_abs_diff_gt_1e-7": 0,
+      "max_abs_diff": 4.9189541329042186e-12
+    },
+    "rd_gdp_pct": {
+      "n": 135,
+      "number_abs_diff_gt_1e-7": 0,
+      "max_abs_diff": 0.0
+    },
+    "inventions_per_10000": {
+      "n": 135,
+      "number_abs_diff_gt_1e-7": 0,
+      "max_abs_diff": 0.0
+    },
+    "real_retail_per_resident": {
+      "n": 135,
+      "number_abs_diff_gt_1e-7": 0,
+      "max_abs_diff": 4.981848178431392e-08
+    },
+    "fiscal_st_pct": {
+      "n": 135,
+      "number_abs_diff_gt_1e-7": 0,
+      "max_abs_diff": 5.000000413701855e-12
+    },
+    "broadband_per_100": {
+      "n": 135,
+      "number_abs_diff_gt_1e-7": 0,
+      "max_abs_diff": 4.972378064849181e-11
+    },
+    "mobile_per_100": {
+      "n": 135,
+      "number_abs_diff_gt_1e-7": 0,
+      "max_abs_diff": 0.0
+    },
+    "real_grp_per_resident": {
+      "n": 135,
+      "number_abs_diff_gt_1e-7": 27,
+      "max_abs_diff": 4.4977059587836266e-07
+    },
+    "real_income_per_resident": {
+      "n": 135,
+      "number_abs_diff_gt_1e-7": 0,
+      "max_abs_diff": 4.9951268010772765e-08
+    },
+    "cpi_2010_100": {
+      "n": 135,
+      "number_abs_diff_gt_1e-7": 0,
+      "max_abs_diff": 4.903171202386147e-10
+    },
+    "real_fiscal_st_per_resident": {
+      "n": 135,
+      "number_abs_diff_gt_1e-7": 0,
+      "max_abs_diff": 4.762114258483052e-09
+    }
+  }
+}

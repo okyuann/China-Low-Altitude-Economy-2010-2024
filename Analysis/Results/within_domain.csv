@@ -1,0 +1,11 @@
+sample,domain,items,within_domain_r,standardized_alpha
+pooled,Aviation and connectivity,2,0.702504098286,0.825259802891
+pooled,Innovation,4,0.554710656055,0.832857625198
+pooled,Market,1,,
+pooled,Public commitment,1,,
+pooled,Digital context,3,0.526675315835,0.7694866737
+year_demeaned,Aviation and connectivity,2,0.73208217187,0.845320370776
+year_demeaned,Innovation,4,0.480133589082,0.786974984644
+year_demeaned,Market,1,,
+year_demeaned,Public commitment,1,,
+year_demeaned,Digital context,3,0.329615404142,0.595966641585

@@ -1,0 +1,118 @@
+design,year,region,score,rank,rho_vs_baseline,tau_b_vs_baseline
+Only transport-airport density in aviation,2024,Beijing,0.712473242283,2,0.983333333333,0.944444444444
+Only transport-airport density in aviation,2024,Chongqing,0.324436059698,7,0.983333333333,0.944444444444
+Only transport-airport density in aviation,2024,Guangdong,0.368855177282,6,0.983333333333,0.944444444444
+Only transport-airport density in aviation,2024,Jiangsu,0.488963605938,4,0.983333333333,0.944444444444
+Only transport-airport density in aviation,2024,Shaanxi,0.237883397952,9,0.983333333333,0.944444444444
+Only transport-airport density in aviation,2024,Shanghai,0.803233689123,1,0.983333333333,0.944444444444
+Only transport-airport density in aviation,2024,Sichuan,0.244449595044,8,0.983333333333,0.944444444444
+Only transport-airport density in aviation,2024,Tianjin,0.370973205847,5,0.983333333333,0.944444444444
+Only transport-airport density in aviation,2024,Zhejiang,0.551413723344,3,0.983333333333,0.944444444444
+Only throughput per resident in aviation,2024,Beijing,0.843183902181,1,0.966666666667,0.888888888889
+Only throughput per resident in aviation,2024,Chongqing,0.347740303928,7,0.966666666667,0.888888888889
+Only throughput per resident in aviation,2024,Guangdong,0.388871326945,5,0.966666666667,0.888888888889
+Only throughput per resident in aviation,2024,Jiangsu,0.463318786932,4,0.966666666667,0.888888888889
+Only throughput per resident in aviation,2024,Shaanxi,0.273586759134,8,0.966666666667,0.888888888889
+Only throughput per resident in aviation,2024,Shanghai,0.790707867487,2,0.966666666667,0.888888888889
+Only throughput per resident in aviation,2024,Sichuan,0.269549056317,9,0.966666666667,0.888888888889
+Only throughput per resident in aviation,2024,Tianjin,0.376589844893,6,0.966666666667,0.888888888889
+Only throughput per resident in aviation,2024,Zhejiang,0.558321150687,3,0.966666666667,0.888888888889
+Omit technology transactions,2024,Beijing,0.776329771273,2,1,1
+Omit technology transactions,2024,Chongqing,0.33834437604,7,1,1
+Omit technology transactions,2024,Guangdong,0.390601269261,5,1,1
+Omit technology transactions,2024,Jiangsu,0.482343437313,4,1,1
+Omit technology transactions,2024,Shaanxi,0.239237792845,9,1,1
+Omit technology transactions,2024,Shanghai,0.798774991332,1,1,1
+Omit technology transactions,2024,Sichuan,0.256323352419,8,1,1
+Omit technology transactions,2024,Tianjin,0.365543361081,6,1,1
+Omit technology transactions,2024,Zhejiang,0.556752600791,3,1,1
+Omit cumulative UAS degree approvals,2024,Beijing,0.829870946578,1,0.95,0.833333333333
+Omit cumulative UAS degree approvals,2024,Chongqing,0.344783649351,6,0.95,0.833333333333
+Omit cumulative UAS degree approvals,2024,Guangdong,0.387760218645,5,0.95,0.833333333333
+Omit cumulative UAS degree approvals,2024,Jiangsu,0.488036793533,4,0.95,0.833333333333
+Omit cumulative UAS degree approvals,2024,Shaanxi,0.260329170049,8,0.95,0.833333333333
+Omit cumulative UAS degree approvals,2024,Shanghai,0.826857548912,2,0.95,0.833333333333
+Omit cumulative UAS degree approvals,2024,Sichuan,0.25490790518,9,0.95,0.833333333333
+Omit cumulative UAS degree approvals,2024,Tianjin,0.330840666991,7,0.95,0.833333333333
+Omit cumulative UAS degree approvals,2024,Zhejiang,0.568099261228,3,0.95,0.833333333333
+Omit optical cable density,2024,Beijing,0.818135774139,1,0.966666666667,0.888888888889
+Omit optical cable density,2024,Chongqing,0.375807126469,7,0.966666666667,0.888888888889
+Omit optical cable density,2024,Guangdong,0.410008677991,5,0.966666666667,0.888888888889
+Omit optical cable density,2024,Jiangsu,0.506024896271,4,0.966666666667,0.888888888889
+Omit optical cable density,2024,Shaanxi,0.299750417091,8,0.966666666667,0.888888888889
+Omit optical cable density,2024,Shanghai,0.793740363195,2,0.966666666667,0.888888888889
+Omit optical cable density,2024,Sichuan,0.294050210282,9,0.966666666667,0.888888888889
+Omit optical cable density,2024,Tianjin,0.409133239517,6,0.966666666667,0.888888888889
+Omit optical cable density,2024,Zhejiang,0.588546984392,3,0.966666666667,0.888888888889
+Only fixed broadband in digital,2024,Beijing,0.797344513859,1,0.95,0.833333333333
+Only fixed broadband in digital,2024,Chongqing,0.399350812945,7,0.95,0.833333333333
+Only fixed broadband in digital,2024,Guangdong,0.410298460439,6,0.95,0.833333333333
+Only fixed broadband in digital,2024,Jiangsu,0.549344932662,4,0.95,0.833333333333
+Only fixed broadband in digital,2024,Shaanxi,0.330449747419,8,0.95,0.833333333333
+Only fixed broadband in digital,2024,Shanghai,0.784049117864,2,0.95,0.833333333333
+Only fixed broadband in digital,2024,Sichuan,0.326470474389,9,0.95,0.833333333333
+Only fixed broadband in digital,2024,Tianjin,0.432568708266,5,0.95,0.833333333333
+Only fixed broadband in digital,2024,Zhejiang,0.6212069554,3,0.95,0.833333333333
+Only mobile subscriptions in digital,2024,Beijing,0.83892703442,1,0.966666666667,0.888888888889
+Only mobile subscriptions in digital,2024,Chongqing,0.352263439993,7,0.966666666667,0.888888888889
+Only mobile subscriptions in digital,2024,Guangdong,0.409718895543,5,0.966666666667,0.888888888889
+Only mobile subscriptions in digital,2024,Jiangsu,0.462704859879,4,0.966666666667,0.888888888889
+Only mobile subscriptions in digital,2024,Shaanxi,0.269051086763,8,0.966666666667,0.888888888889
+Only mobile subscriptions in digital,2024,Shanghai,0.803431608526,2,0.966666666667,0.888888888889
+Only mobile subscriptions in digital,2024,Sichuan,0.261629946176,9,0.966666666667,0.888888888889
+Only mobile subscriptions in digital,2024,Tianjin,0.385697770768,6,0.966666666667,0.888888888889
+Only mobile subscriptions in digital,2024,Zhejiang,0.555887013384,3,0.966666666667,0.888888888889
+Only optical cable density in digital,2024,Beijing,0.697214168417,2,1,1
+Only optical cable density in digital,2024,Chongqing,0.2566502925,7,1,1
+Only optical cable density in digital,2024,Guangdong,0.316572400358,5,1,1
+Only optical cable density in digital,2024,Jiangsu,0.416373796764,4,1,1
+Only optical cable density in digital,2024,Shaanxi,0.167704401447,9,1,1
+Only optical cable density in digital,2024,Shanghai,0.803431608526,1,1,1
+Only optical cable density in digital,2024,Sichuan,0.182897556477,8,1,1
+Only optical cable density in digital,2024,Tianjin,0.303078097075,6,1,1
+Only optical cable density in digital,2024,Zhejiang,0.487508342263,3,1,1
+Omit digital context,2024,Beijing,0.805324759852,1,0.983333333333,0.944444444444
+Omit digital context,2024,Chongqing,0.28321543618,7,0.983333333333,0.944444444444
+Omit digital context,2024,Guangdong,0.350713249564,5,0.983333333333,0.944444444444
+Omit digital context,2024,Jiangsu,0.436681165828,4,0.983333333333,0.944444444444
+Omit digital context,2024,Shaanxi,0.192776871961,9,0.983333333333,0.944444444444
+Omit digital context,2024,Shanghai,0.754289510657,2,0.983333333333,0.944444444444
+Omit digital context,2024,Sichuan,0.208484699848,8,0.983333333333,0.944444444444
+Omit digital context,2024,Tianjin,0.319024725882,6,0.983333333333,0.944444444444
+Omit digital context,2024,Zhejiang,0.53086898438,3,0.983333333333,0.944444444444
+Omit public commitment,2024,Beijing,0.73527380995,2,0.9,0.777777777778
+Omit public commitment,2024,Chongqing,0.377144458746,6,0.9,0.777777777778
+Omit public commitment,2024,Guangdong,0.308622505907,7,0.9,0.777777777778
+Omit public commitment,2024,Jiangsu,0.42116582064,5,0.9,0.777777777778
+Omit public commitment,2024,Shaanxi,0.293076948355,8,0.9,0.777777777778
+Omit public commitment,2024,Shanghai,0.771057278541,1,0.9,0.777777777778
+Omit public commitment,2024,Sichuan,0.271049431142,9,0.9,0.777777777778
+Omit public commitment,2024,Tianjin,0.425221214031,4,0.9,0.777777777778
+Omit public commitment,2024,Zhejiang,0.443584296269,3,0.9,0.777777777778
+Omit household market context,2024,Beijing,0.754415478609,2,0.966666666667,0.888888888889
+Omit household market context,2024,Chongqing,0.252564034431,7,0.966666666667,0.888888888889
+Omit household market context,2024,Guangdong,0.377248585303,6,0.966666666667,0.888888888889
+Omit household market context,2024,Jiangsu,0.429967575398,4,0.966666666667,0.888888888889
+Omit household market context,2024,Shaanxi,0.252364821519,8,0.966666666667,0.888888888889
+Omit household market context,2024,Shanghai,0.783968444559,1,0.966666666667,0.888888888889
+Omit household market context,2024,Sichuan,0.230231216534,9,0.966666666667,0.888888888889
+Omit household market context,2024,Tianjin,0.390116852663,5,0.966666666667,0.888888888889
+Omit household market context,2024,Zhejiang,0.50954171665,3,0.966666666667,0.888888888889
+Scale transport-airport count by population,2024,Beijing,0.764746784126,1,0.933333333333,0.833333333333
+Scale transport-airport count by population,2024,Chongqing,0.388847845641,5,0.933333333333,0.833333333333
+Scale transport-airport count by population,2024,Guangdong,0.374330045428,6,0.933333333333,0.833333333333
+Scale transport-airport count by population,2024,Jiangsu,0.484657682519,4,0.933333333333,0.833333333333
+Scale transport-airport count by population,2024,Shaanxi,0.29875209678,9,0.933333333333,0.833333333333
+Scale transport-airport count by population,2024,Shanghai,0.710824584516,2,0.933333333333,0.833333333333
+Scale transport-airport count by population,2024,Sichuan,0.350571987777,8,0.933333333333,0.833333333333
+Scale transport-airport count by population,2024,Tianjin,0.360910545295,7,0.933333333333,0.833333333333
+Scale transport-airport count by population,2024,Zhejiang,0.568836314743,3,0.933333333333,0.833333333333
+Use revised 2023 R&D bulletin comparison,2024,Beijing,0.777828572232,2,1,1
+Use revised 2023 R&D bulletin comparison,2024,Chongqing,0.336088181813,7,1,1
+Use revised 2023 R&D bulletin comparison,2024,Guangdong,0.378863252113,5,1,1
+Use revised 2023 R&D bulletin comparison,2024,Jiangsu,0.476141196435,4,1,1
+Use revised 2023 R&D bulletin comparison,2024,Shaanxi,0.255735078543,9,1,1
+Use revised 2023 R&D bulletin comparison,2024,Shanghai,0.796970778305,1,1,1
+Use revised 2023 R&D bulletin comparison,2024,Sichuan,0.25699932568,8,1,1
+Use revised 2023 R&D bulletin comparison,2024,Tianjin,0.37378152537,6,1,1
+Use revised 2023 R&D bulletin comparison,2024,Zhejiang,0.554867437015,3,1,1

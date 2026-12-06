@@ -1,0 +1,12 @@
+indicator,domain,label,unit,direction,transformation,baseline_weight
+transport_airports_per_10000_km2,Aviation and connectivity,Civil transport airports with positive passenger movements,"airports/10,000 km2",1,"Transport airport count × 10,000 / fixed 2018 land area",0.1
+passengers_per_resident,Aviation and connectivity,Civil transport-airport passenger movements per resident,passenger movements/resident,1,Passenger throughput in ten thousands / year-end residents in ten thousands,0.1
+rd_gdp_pct,Innovation,Official R&D expenditure intensity,%,1,Published provincial R&D expenditure as a share of gross regional product,0.0333333333333
+inventions_per_10000,Innovation,"Domestic invention grants per 10,000 residents","grants/10,000 residents",1,Domestic invention grants / year-end residents in ten thousands,0.0666666666667
+technology_market_gdp_pct,Innovation,Technology-market turnover as a share of GRP,%,1,Annual booked technology-market contract turnover × 100 / same-year nominal GRP,0.0333333333333
+uas_degree_approvals_cumulative_per_million,Innovation,Cumulative UAS engineering degree approvals per million residents,approvals/million residents,1,Cumulative new approval/registration sites for degree code 082009T through the annual announcement year / current year-end population in millions,0.0666666666667
+real_retail_per_resident,Market,Real retail sales per resident,2010 CNY/resident,1,"Retail sales in CNY 100 million × 10,000 / residents in ten thousands / chained CPI relative to 2010",0.2
+fiscal_st_pct,Public commitment,Science and technology share of local public spending,%,1,Local general public budget science and technology expenditure × 100 / total expenditure on the same basis,0.2
+broadband_per_100,Digital context,Fixed broadband subscriptions per 100 residents,subscriptions/100 residents,1,Fixed broadband subscribers in ten thousands × 100 / residents in ten thousands,0.0666666666667
+mobile_per_100,Digital context,Mobile telephone subscriptions per 100 residents,subscriptions/100 residents,1,Published provincial mobile telephone penetration rate,0.0666666666667
+optical_cable_km_per_km2,Digital context,Optical fibre cable density,km of cable/km2,1,Total reported optical cable route length / fixed 2018 provincial land area,0.0666666666667

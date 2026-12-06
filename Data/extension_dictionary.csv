@@ -1,0 +1,5 @@
+﻿indicator,domain,label,unit,direction,transformation
+technology_market_gdp_pct,Innovation,Technology-market turnover as a share of GRP,%,1,Annual booked technology-market contract turnover × 100 / same-year nominal GRP
+optical_cable_km_per_km2,Digital context,Optical fibre cable density,km of cable/km2,1,Total reported optical cable route length / fixed 2018 provincial land area
+pilot_designation_cumulative,Public commitment,Host of at least one documented national pilot designation,binary,1,"Province has hosted a program site in the NDRC 2017 general aviation demonstration list or a CAAC 2020/2022 test-base list, as of that year"
+uas_degree_approvals_cumulative_per_million,Innovation,Cumulative UAS engineering degree approvals per million residents,approvals/million residents,1,Cumulative new approval/registration sites for degree code 082009T through the annual announcement year / current year-end population in millions

@@ -1,0 +1,12 @@
+position_zero_based,scoring_term,domain,indicator,indicator_share_within_term,term_share_within_domain
+0,transport_airports_per_10000_km2,Aviation and connectivity,transport_airports_per_10000_km2,1,0.5
+1,passengers_per_resident,Aviation and connectivity,passengers_per_resident,1,0.5
+2,research_and_technology_transactions,Innovation,rd_gdp_pct,0.5,0.333333333333
+2,research_and_technology_transactions,Innovation,technology_market_gdp_pct,0.5,0.333333333333
+3,inventions_per_10000,Innovation,inventions_per_10000,1,0.333333333333
+4,uas_degree_approvals_cumulative_per_million,Innovation,uas_degree_approvals_cumulative_per_million,1,0.333333333333
+5,real_retail_per_resident,Market,real_retail_per_resident,1,1
+6,fiscal_st_pct,Public commitment,fiscal_st_pct,1,1
+7,broadband_per_100,Digital context,broadband_per_100,1,0.333333333333
+8,mobile_per_100,Digital context,mobile_per_100,1,0.333333333333
+9,optical_cable_km_per_km2,Digital context,optical_cable_km_per_km2,1,0.333333333333

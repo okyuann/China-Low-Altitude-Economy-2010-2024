@@ -1,0 +1,11 @@
+code,year,region,reviewed_legacy_anchor,confirmed_value,unit,authority,source_url,index_use
+B4,2020,Zhejiang,28,15,national key laboratories,Zhejiang Province Department of Science and Technology and Provincial Statistics Bureau via Ministry of Science and Technology,https://www.most.gov.cn/dfkj/zj/zxdt/202112/t20211206_178369.html,Documented correction with the historical lab series screened out for comparable roster coverage
+D3,2024,Beijing,Estimated,565.20,100 million CNY,NBS statistical yearbook 2025 table 7-6,https://www.stats.gov.cn/sj/ndsj/2025/html/C07-06.jpg,Observed science and technology budget share numerator
+D3,2024,Chongqing,Estimated,106.11,100 million CNY,NBS statistical yearbook 2025 table 7-6,https://www.stats.gov.cn/sj/ndsj/2025/html/C07-06.jpg,Observed science and technology budget share numerator
+D3,2024,Guangdong,Estimated,885.73,100 million CNY,NBS statistical yearbook 2025 table 7-6,https://www.stats.gov.cn/sj/ndsj/2025/html/C07-06.jpg,Observed science and technology budget share numerator
+D3,2024,Jiangsu,Estimated,788.96,100 million CNY,NBS statistical yearbook 2025 table 7-6,https://www.stats.gov.cn/sj/ndsj/2025/html/C07-06.jpg,Observed science and technology budget share numerator
+D3,2024,Shaanxi,Estimated,107.93,100 million CNY,NBS statistical yearbook 2025 table 7-6,https://www.stats.gov.cn/sj/ndsj/2025/html/C07-06.jpg,Observed science and technology budget share numerator
+D3,2024,Shanghai,Estimated,635.49,100 million CNY,NBS statistical yearbook 2025 table 7-6,https://www.stats.gov.cn/sj/ndsj/2025/html/C07-06.jpg,Observed science and technology budget share numerator
+D3,2024,Sichuan,Estimated,278.12,100 million CNY,NBS statistical yearbook 2025 table 7-6,https://www.stats.gov.cn/sj/ndsj/2025/html/C07-06.jpg,Observed science and technology budget share numerator
+D3,2024,Tianjin,Estimated,67.60,100 million CNY,NBS statistical yearbook 2025 table 7-6,https://www.stats.gov.cn/sj/ndsj/2025/html/C07-06.jpg,Observed science and technology budget share numerator
+D3,2024,Zhejiang,Estimated,886.51,100 million CNY,NBS statistical yearbook 2025 table 7-6,https://www.stats.gov.cn/sj/ndsj/2025/html/C07-06.jpg,Observed science and technology budget share numerator

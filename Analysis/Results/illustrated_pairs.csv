@@ -1,0 +1,3 @@
+year,region_i,region_j,net_gap,gross_distance,mixed_signs,qualifies,cancelled_share,contribution_Aviation and connectivity,contribution_Innovation,contribution_Market,contribution_Public commitment,contribution_Digital context
+2024,Guangdong,Tianjin,0.00508172674373,0.222392341007,True,True,0.97714972233,-0.0135386957585,-0.0748475191706,0.0153763406322,0.0983606932431,-0.0202690922025
+2024,Shanghai,Zhejiang,0.24210334129,0.281853430345,True,False,0.14103106358,0.156362802205,0.0196867043817,0.0225619589624,-0.0198750445276,0.0633669202678

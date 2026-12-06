@@ -1,0 +1,5 @@
+scope,observed_count,null_mean,null_p05,null_median,null_p95,upper_tail_plus_one,draws
+endpoint,4,7.2004,3,7,13,0.91800819918,10000
+all_years,32,122.635,67,118,197,0.99900009999,10000
+endpoint_mixed,19,33.7298,30,34,36,1,10000
+all_years_mixed,240,506.2068,454,512,538,1,10000

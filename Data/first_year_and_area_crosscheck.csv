@@ -1,0 +1,37 @@
+﻿year,region,variable,workbook_value,published_value,absolute_difference,locator,source_url
+2018,Beijing,fixed_area_km2,16000.0,16000.0,0.0,"p. 57, area",https://xcoss.henan.gov.cn/typtfile/20250519/3b486788680f41e49fdad2750987492f.pdf#page=63
+2010,Beijing,broadband_10k,498.4,498.4,0.0,"table 4, broadband access subscribers",https://wap.miit.gov.cn/gxsj/tjfx/txy/art/2020/art_55e8ca61f0f44b33bf832a5c748ee872.html
+2010,Beijing,mobile_per_100,121.36,121.4,0.04000000000000625,"table 5, mobile phone penetration rate",https://wap.miit.gov.cn/gxsj/tjfx/txy/art/2020/art_55e8ca61f0f44b33bf832a5c748ee872.html
+2010,Beijing,optical_cable_km,123530.0,123530,0.0,"table 5, optical cable network length",https://wap.miit.gov.cn/gxsj/tjfx/txy/art/2020/art_55e8ca61f0f44b33bf832a5c748ee872.html
+2018,Chongqing,fixed_area_km2,82000.0,82000.0,0.0,"p. 57, area",https://xcoss.henan.gov.cn/typtfile/20250519/3b486788680f41e49fdad2750987492f.pdf#page=63
+2010,Chongqing,broadband_10k,263.1,263.1,0.0,"table 4, broadband access subscribers",https://wap.miit.gov.cn/gxsj/tjfx/txy/art/2020/art_55e8ca61f0f44b33bf832a5c748ee872.html
+2010,Chongqing,mobile_per_100,58.22,58.2,0.01999999999999602,"table 5, mobile phone penetration rate",https://wap.miit.gov.cn/gxsj/tjfx/txy/art/2020/art_55e8ca61f0f44b33bf832a5c748ee872.html
+2010,Chongqing,optical_cable_km,258550.0,258550,0.0,"table 5, optical cable network length",https://wap.miit.gov.cn/gxsj/tjfx/txy/art/2020/art_55e8ca61f0f44b33bf832a5c748ee872.html
+2018,Guangdong,fixed_area_km2,179000.0,179000.0,0.0,"p. 57, area",https://xcoss.henan.gov.cn/typtfile/20250519/3b486788680f41e49fdad2750987492f.pdf#page=63
+2010,Guangdong,broadband_10k,1400.0,1400,0.0,"table 4, broadband access subscribers",https://wap.miit.gov.cn/gxsj/tjfx/txy/art/2020/art_55e8ca61f0f44b33bf832a5c748ee872.html
+2010,Guangdong,mobile_per_100,99.86,99.9,0.04000000000000625,"table 5, mobile phone penetration rate",https://wap.miit.gov.cn/gxsj/tjfx/txy/art/2020/art_55e8ca61f0f44b33bf832a5c748ee872.html
+2010,Guangdong,optical_cable_km,761532.0,761532,0.0,"table 5, optical cable network length",https://wap.miit.gov.cn/gxsj/tjfx/txy/art/2020/art_55e8ca61f0f44b33bf832a5c748ee872.html
+2018,Jiangsu,fixed_area_km2,103000.0,103000.0,0.0,"p. 57, area",https://xcoss.henan.gov.cn/typtfile/20250519/3b486788680f41e49fdad2750987492f.pdf#page=63
+2010,Jiangsu,broadband_10k,1048.4,1048.4,0.0,"table 4, broadband access subscribers",https://wap.miit.gov.cn/gxsj/tjfx/txy/art/2020/art_55e8ca61f0f44b33bf832a5c748ee872.html
+2010,Jiangsu,mobile_per_100,76.67,76.7,0.030000000000001137,"table 5, mobile phone penetration rate",https://wap.miit.gov.cn/gxsj/tjfx/txy/art/2020/art_55e8ca61f0f44b33bf832a5c748ee872.html
+2010,Jiangsu,optical_cable_km,814464.0,814464,0.0,"table 5, optical cable network length",https://wap.miit.gov.cn/gxsj/tjfx/txy/art/2020/art_55e8ca61f0f44b33bf832a5c748ee872.html
+2018,Shaanxi,fixed_area_km2,206000.0,206000.0,0.0,"p. 57, area",https://xcoss.henan.gov.cn/typtfile/20250519/3b486788680f41e49fdad2750987492f.pdf#page=63
+2010,Shaanxi,broadband_10k,308.3,308.3,0.0,"table 4, broadband access subscribers",https://wap.miit.gov.cn/gxsj/tjfx/txy/art/2020/art_55e8ca61f0f44b33bf832a5c748ee872.html
+2010,Shaanxi,mobile_per_100,66.76,66.8,0.03999999999999204,"table 5, mobile phone penetration rate",https://wap.miit.gov.cn/gxsj/tjfx/txy/art/2020/art_55e8ca61f0f44b33bf832a5c748ee872.html
+2010,Shaanxi,optical_cable_km,293513.0,293513,0.0,"table 5, optical cable network length",https://wap.miit.gov.cn/gxsj/tjfx/txy/art/2020/art_55e8ca61f0f44b33bf832a5c748ee872.html
+2018,Shanghai,fixed_area_km2,6000.0,6000.0,0.0,"p. 57, area",https://xcoss.henan.gov.cn/typtfile/20250519/3b486788680f41e49fdad2750987492f.pdf#page=63
+2010,Shanghai,broadband_10k,486.7,486.7,0.0,"table 4, broadband access subscribers",https://wap.miit.gov.cn/gxsj/tjfx/txy/art/2020/art_55e8ca61f0f44b33bf832a5c748ee872.html
+2010,Shanghai,mobile_per_100,122.93,122.9,0.030000000000001137,"table 5, mobile phone penetration rate",https://wap.miit.gov.cn/gxsj/tjfx/txy/art/2020/art_55e8ca61f0f44b33bf832a5c748ee872.html
+2010,Shanghai,optical_cable_km,153365.0,153365,0.0,"table 5, optical cable network length",https://wap.miit.gov.cn/gxsj/tjfx/txy/art/2020/art_55e8ca61f0f44b33bf832a5c748ee872.html
+2018,Sichuan,fixed_area_km2,485000.0,485000.0,0.0,"p. 57, area",https://xcoss.henan.gov.cn/typtfile/20250519/3b486788680f41e49fdad2750987492f.pdf#page=63
+2010,Sichuan,broadband_10k,526.4,526.4,0.0,"table 4, broadband access subscribers",https://wap.miit.gov.cn/gxsj/tjfx/txy/art/2020/art_55e8ca61f0f44b33bf832a5c748ee872.html
+2010,Sichuan,mobile_per_100,50.78,50.8,0.01999999999999602,"table 5, mobile phone penetration rate",https://wap.miit.gov.cn/gxsj/tjfx/txy/art/2020/art_55e8ca61f0f44b33bf832a5c748ee872.html
+2010,Sichuan,optical_cable_km,562131.0,562131,0.0,"table 5, optical cable network length",https://wap.miit.gov.cn/gxsj/tjfx/txy/art/2020/art_55e8ca61f0f44b33bf832a5c748ee872.html
+2018,Tianjin,fixed_area_km2,12000.0,12000.0,0.0,"p. 57, area",https://xcoss.henan.gov.cn/typtfile/20250519/3b486788680f41e49fdad2750987492f.pdf#page=63
+2010,Tianjin,broadband_10k,173.0,173,0.0,"table 4, broadband access subscribers",https://wap.miit.gov.cn/gxsj/tjfx/txy/art/2020/art_55e8ca61f0f44b33bf832a5c748ee872.html
+2010,Tianjin,mobile_per_100,88.75,88.7,0.04999999999999716,"table 5, mobile phone penetration rate",https://wap.miit.gov.cn/gxsj/tjfx/txy/art/2020/art_55e8ca61f0f44b33bf832a5c748ee872.html
+2010,Tianjin,optical_cable_km,67098.0,67098,0.0,"table 5, optical cable network length",https://wap.miit.gov.cn/gxsj/tjfx/txy/art/2020/art_55e8ca61f0f44b33bf832a5c748ee872.html
+2018,Zhejiang,fixed_area_km2,102000.0,102000.0,0.0,"p. 57, area",https://xcoss.henan.gov.cn/typtfile/20250519/3b486788680f41e49fdad2750987492f.pdf#page=63
+2010,Zhejiang,broadband_10k,869.5,869.5,0.0,"table 4, broadband access subscribers",https://wap.miit.gov.cn/gxsj/tjfx/txy/art/2020/art_55e8ca61f0f44b33bf832a5c748ee872.html
+2010,Zhejiang,mobile_per_100,97.44,97.4,0.03999999999999204,"table 5, mobile phone penetration rate",https://wap.miit.gov.cn/gxsj/tjfx/txy/art/2020/art_55e8ca61f0f44b33bf832a5c748ee872.html
+2010,Zhejiang,optical_cable_km,646457.0,646457,0.0,"table 5, optical cable network length",https://wap.miit.gov.cn/gxsj/tjfx/txy/art/2020/art_55e8ca61f0f44b33bf832a5c748ee872.html

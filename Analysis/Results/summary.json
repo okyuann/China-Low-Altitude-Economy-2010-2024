@@ -1,0 +1,1137 @@
+{
+  "rows": 135,
+  "years": [
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "draws": 10000,
+  "model_seed": 20261206,
+  "permutation_seed": 20261207,
+  "specification": [
+    "transport_airports_per_10000_km2",
+    "passengers_per_resident",
+    "rd_gdp_pct",
+    "inventions_per_10000",
+    "technology_market_gdp_pct",
+    "uas_degree_approvals_cumulative_per_million",
+    "real_retail_per_resident",
+    "fiscal_st_pct",
+    "broadband_per_100",
+    "mobile_per_100",
+    "optical_cable_km_per_km2"
+  ],
+  "narrow_specification": [
+    "transport_airports_per_10000_km2",
+    "passengers_per_resident",
+    "rd_gdp_pct",
+    "inventions_per_10000",
+    "real_retail_per_resident",
+    "fiscal_st_pct",
+    "broadband_per_100",
+    "mobile_per_100"
+  ],
+  "annual": [
+    {
+      "year": 2010,
+      "mean_score": 0.206305410399,
+      "absolute_mean_pair_gap": 0.211719755679,
+      "absolute_median_pair_gap": 0.160028972126,
+      "score_range": 0.520876235028,
+      "parsimonious_mean": 0.228051184794,
+      "parsimonious_absolute_mean_pair_gap": 0.231010287133,
+      "parsimonious_rank_rho": 0.983333333333
+    },
+    {
+      "year": 2011,
+      "mean_score": 0.214173013355,
+      "absolute_mean_pair_gap": 0.204304919967,
+      "absolute_median_pair_gap": 0.163365485158,
+      "score_range": 0.49274611892,
+      "parsimonious_mean": 0.23782469442,
+      "parsimonious_absolute_mean_pair_gap": 0.222842147679,
+      "parsimonious_rank_rho": 1.0
+    },
+    {
+      "year": 2012,
+      "mean_score": 0.238039905881,
+      "absolute_mean_pair_gap": 0.209409627995,
+      "absolute_median_pair_gap": 0.175256876389,
+      "score_range": 0.499559293516,
+      "parsimonious_mean": 0.265662792241,
+      "parsimonious_absolute_mean_pair_gap": 0.227714252538,
+      "parsimonious_rank_rho": 1.0
+    },
+    {
+      "year": 2013,
+      "mean_score": 0.25700596384,
+      "absolute_mean_pair_gap": 0.208535942819,
+      "absolute_median_pair_gap": 0.181600437051,
+      "score_range": 0.504909446426,
+      "parsimonious_mean": 0.286379878401,
+      "parsimonious_absolute_mean_pair_gap": 0.226558845779,
+      "parsimonious_rank_rho": 0.983333333333
+    },
+    {
+      "year": 2014,
+      "mean_score": 0.26950835465,
+      "absolute_mean_pair_gap": 0.216974267478,
+      "absolute_median_pair_gap": 0.16990940984,
+      "score_range": 0.537204816084,
+      "parsimonious_mean": 0.299027276246,
+      "parsimonious_absolute_mean_pair_gap": 0.233526705602,
+      "parsimonious_rank_rho": 1.0
+    },
+    {
+      "year": 2015,
+      "mean_score": 0.287298750532,
+      "absolute_mean_pair_gap": 0.202848817657,
+      "absolute_median_pair_gap": 0.178914712424,
+      "score_range": 0.495338120312,
+      "parsimonious_mean": 0.319822568596,
+      "parsimonious_absolute_mean_pair_gap": 0.218601454444,
+      "parsimonious_rank_rho": 0.983333333333
+    },
+    {
+      "year": 2016,
+      "mean_score": 0.307650028869,
+      "absolute_mean_pair_gap": 0.20480596149,
+      "absolute_median_pair_gap": 0.185964899537,
+      "score_range": 0.489959428087,
+      "parsimonious_mean": 0.34148173297,
+      "parsimonious_absolute_mean_pair_gap": 0.217630984908,
+      "parsimonious_rank_rho": 0.966666666667
+    },
+    {
+      "year": 2017,
+      "mean_score": 0.335275380836,
+      "absolute_mean_pair_gap": 0.214738044569,
+      "absolute_median_pair_gap": 0.18227251062,
+      "score_range": 0.519991283344,
+      "parsimonious_mean": 0.369242912389,
+      "parsimonious_absolute_mean_pair_gap": 0.222879191296,
+      "parsimonious_rank_rho": 0.983333333333
+    },
+    {
+      "year": 2018,
+      "mean_score": 0.367723088679,
+      "absolute_mean_pair_gap": 0.220679277232,
+      "absolute_median_pair_gap": 0.20488101143,
+      "score_range": 0.521552916947,
+      "parsimonious_mean": 0.407422918191,
+      "parsimonious_absolute_mean_pair_gap": 0.229898985114,
+      "parsimonious_rank_rho": 1.0
+    },
+    {
+      "year": 2019,
+      "mean_score": 0.391227498117,
+      "absolute_mean_pair_gap": 0.225799730622,
+      "absolute_median_pair_gap": 0.212226662911,
+      "score_range": 0.54130098842,
+      "parsimonious_mean": 0.428046984623,
+      "parsimonious_absolute_mean_pair_gap": 0.237075877795,
+      "parsimonious_rank_rho": 1.0
+    },
+    {
+      "year": 2020,
+      "mean_score": 0.364520677179,
+      "absolute_mean_pair_gap": 0.200069878887,
+      "absolute_median_pair_gap": 0.189614325354,
+      "score_range": 0.477757004636,
+      "parsimonious_mean": 0.399637574056,
+      "parsimonious_absolute_mean_pair_gap": 0.210406845165,
+      "parsimonious_rank_rho": 0.966666666667
+    },
+    {
+      "year": 2021,
+      "mean_score": 0.401094234878,
+      "absolute_mean_pair_gap": 0.20280940258,
+      "absolute_median_pair_gap": 0.180758343929,
+      "score_range": 0.487766280114,
+      "parsimonious_mean": 0.437817065403,
+      "parsimonious_absolute_mean_pair_gap": 0.21486662038,
+      "parsimonious_rank_rho": 0.983333333333
+    },
+    {
+      "year": 2022,
+      "mean_score": 0.390010545449,
+      "absolute_mean_pair_gap": 0.188334126633,
+      "absolute_median_pair_gap": 0.162463607025,
+      "score_range": 0.449559294754,
+      "parsimonious_mean": 0.42789582275,
+      "parsimonious_absolute_mean_pair_gap": 0.204023377297,
+      "parsimonious_rank_rho": 0.983333333333
+    },
+    {
+      "year": 2023,
+      "mean_score": 0.445238536117,
+      "absolute_mean_pair_gap": 0.21998316048,
+      "absolute_median_pair_gap": 0.199729940354,
+      "score_range": 0.504760277777,
+      "parsimonious_mean": 0.48612675906,
+      "parsimonious_absolute_mean_pair_gap": 0.235632270052,
+      "parsimonious_rank_rho": 0.933333333333
+    },
+    {
+      "year": 2024,
+      "mean_score": 0.467475038612,
+      "absolute_mean_pair_gap": 0.237074928898,
+      "absolute_median_pair_gap": 0.218960562979,
+      "score_range": 0.541235699762,
+      "parsimonious_mean": 0.508319101064,
+      "parsimonious_absolute_mean_pair_gap": 0.255576174823,
+      "parsimonious_rank_rho": 0.966666666667
+    }
+  ],
+  "endpoint": [
+    {
+      "region": "Shanghai",
+      "Aviation and connectivity": 0.968685445911,
+      "Innovation": 0.298867706067,
+      "Market": 0.848980113288,
+      "Public commitment": 0.900624777362,
+      "Digital context": 0.967695848897,
+      "score": 0.796970778305,
+      "rank": 1.0,
+      "year": 2024,
+      "score_p05": 0.696192291257,
+      "score_p50": 0.863027108199,
+      "score_p95": 0.941257831346,
+      "rank_p05": 1.0,
+      "rank_median": 2.0,
+      "rank_p95": 2.0,
+      "top3_frequency": 0.9993,
+      "within_one_baseline_rank_frequency": 0.989,
+      "median_gap_Aviation and connectivity": 0.781814011027,
+      "median_gap_Innovation": 0.073335771373,
+      "median_gap_Market": 0.188144432705,
+      "median_gap_Public commitment": 0.240798540422,
+      "median_gap_Digital context": 0.374887125574
+    },
+    {
+      "region": "Beijing",
+      "Aviation and connectivity": 0.673223350254,
+      "Innovation": 0.728547121075,
+      "Market": 0.871480946722,
+      "Public commitment": 0.948047621359,
+      "Digital context": 0.66784382175,
+      "score": 0.777828572232,
+      "rank": 2.0,
+      "year": 2024,
+      "score_p05": 0.684090029664,
+      "score_p50": 0.907808505316,
+      "score_p95": 0.961303893472,
+      "rank_p05": 1.0,
+      "rank_median": 1.0,
+      "rank_p95": 2.0,
+      "top3_frequency": 1.0,
+      "within_one_baseline_rank_frequency": 1.0,
+      "median_gap_Aviation and connectivity": 0.486351915369,
+      "median_gap_Innovation": 0.503015186382,
+      "median_gap_Market": 0.210645266139,
+      "median_gap_Public commitment": 0.288221384419,
+      "median_gap_Digital context": 0.075035098427
+    },
+    {
+      "region": "Zhejiang",
+      "Aviation and connectivity": 0.186871434885,
+      "Innovation": 0.200434184159,
+      "Market": 0.736170318476,
+      "Public commitment": 1.0,
+      "Digital context": 0.650861247558,
+      "score": 0.554867437015,
+      "rank": 3.0,
+      "year": 2024,
+      "score_p05": 0.427939314448,
+      "score_p50": 0.735628694317,
+      "score_p95": 0.865471576019,
+      "rank_p05": 3.0,
+      "rank_median": 3.0,
+      "rank_p95": 4.0,
+      "top3_frequency": 0.9315,
+      "within_one_baseline_rank_frequency": 0.9972,
+      "median_gap_Aviation and connectivity": 0.0,
+      "median_gap_Innovation": -0.025097750535,
+      "median_gap_Market": 0.075334637893,
+      "median_gap_Public commitment": 0.34017376306,
+      "median_gap_Digital context": 0.058052524235
+    },
+    {
+      "region": "Jiangsu",
+      "Aviation and connectivity": 0.164314348422,
+      "Innovation": 0.225531934694,
+      "Market": 0.660835680582,
+      "Public commitment": 0.696042699613,
+      "Digital context": 0.633981318863,
+      "score": 0.476141196435,
+      "rank": 4.0,
+      "year": 2024,
+      "score_p05": 0.380951148048,
+      "score_p50": 0.630357714128,
+      "score_p95": 0.79518107762,
+      "rank_p05": 4.0,
+      "rank_median": 4.0,
+      "rank_p95": 5.0,
+      "top3_frequency": 0.0474,
+      "within_one_baseline_rank_frequency": 0.9778,
+      "median_gap_Aviation and connectivity": -0.022557086463,
+      "median_gap_Innovation": 0.0,
+      "median_gap_Market": 0.0,
+      "median_gap_Public commitment": 0.036216462673,
+      "median_gap_Digital context": 0.041172595541
+    },
+    {
+      "region": "Guangdong",
+      "Aviation and connectivity": 0.16208415943,
+      "Innovation": 0.19562068253,
+      "Market": 0.385321919356,
+      "Public commitment": 0.65982623694,
+      "Digital context": 0.49146326231,
+      "score": 0.378863252113,
+      "rank": 5.0,
+      "year": 2024,
+      "score_p05": 0.309231087956,
+      "score_p50": 0.569552267198,
+      "score_p95": 0.704176045406,
+      "rank_p05": 5.0,
+      "rank_median": 5.0,
+      "rank_p95": 7.0,
+      "top3_frequency": 0.0,
+      "within_one_baseline_rank_frequency": 0.9277,
+      "median_gap_Aviation and connectivity": -0.024787275454,
+      "median_gap_Innovation": -0.029911252163,
+      "median_gap_Market": -0.275513761227,
+      "median_gap_Public commitment": 0.0,
+      "median_gap_Digital context": -0.101345461012
+    },
+    {
+      "region": "Tianjin",
+      "Aviation and connectivity": 0.229777638223,
+      "Innovation": 0.569858278383,
+      "Market": 0.308440216195,
+      "Public commitment": 0.168022770725,
+      "Digital context": 0.592808723323,
+      "score": 0.37378152537,
+      "rank": 6.0,
+      "year": 2024,
+      "score_p05": 0.303674738809,
+      "score_p50": 0.492062308939,
+      "score_p95": 0.683977240214,
+      "rank_p05": 4.0,
+      "rank_median": 6.0,
+      "rank_p95": 7.0,
+      "top3_frequency": 0.0218,
+      "within_one_baseline_rank_frequency": 0.9391,
+      "median_gap_Aviation and connectivity": 0.042906203339,
+      "median_gap_Innovation": 0.34432634369,
+      "median_gap_Market": -0.352395464388,
+      "median_gap_Public commitment": -0.491803466216,
+      "median_gap_Digital context": 0.0
+    },
+    {
+      "region": "Chongqing",
+      "Aviation and connectivity": 0.203859223921,
+      "Innovation": 0.086954675378,
+      "Market": 0.670184771338,
+      "Public commitment": 0.171863074082,
+      "Digital context": 0.547579164345,
+      "score": 0.336088181813,
+      "rank": 7.0,
+      "year": 2024,
+      "score_p05": 0.243317620626,
+      "score_p50": 0.472198225939,
+      "score_p95": 0.651645698757,
+      "rank_p05": 5.0,
+      "rank_median": 7.0,
+      "rank_p95": 7.0,
+      "top3_frequency": 0.0,
+      "within_one_baseline_rank_frequency": 0.904,
+      "median_gap_Aviation and connectivity": 0.016987789036,
+      "median_gap_Innovation": -0.138577259316,
+      "median_gap_Market": 0.009349090756,
+      "median_gap_Public commitment": -0.487963162859,
+      "median_gap_Digital context": -0.045229558977
+    },
+    {
+      "region": "Sichuan",
+      "Aviation and connectivity": 0.127022032219,
+      "Innovation": 0.142046101073,
+      "Market": 0.364071762267,
+      "Public commitment": 0.200798903835,
+      "Digital context": 0.451057829008,
+      "score": 0.25699932568,
+      "rank": 8.0,
+      "year": 2024,
+      "score_p05": 0.204173318575,
+      "score_p50": 0.380636625436,
+      "score_p95": 0.556896724785,
+      "rank_p05": 8.0,
+      "rank_median": 8.0,
+      "rank_p95": 9.0,
+      "top3_frequency": 0.0,
+      "within_one_baseline_rank_frequency": 1.0,
+      "median_gap_Aviation and connectivity": -0.059849402665,
+      "median_gap_Innovation": -0.083485833621,
+      "median_gap_Market": -0.296763918316,
+      "median_gap_Public commitment": -0.459027333105,
+      "median_gap_Digital context": -0.141750894314
+    },
+    {
+      "region": "Shaanxi",
+      "Aviation and connectivity": 0.119715255749,
+      "Innovation": 0.275808526158,
+      "Market": 0.269216106641,
+      "Public commitment": 0.106367599296,
+      "Digital context": 0.507567904872,
+      "score": 0.255735078543,
+      "rank": 9.0,
+      "year": 2024,
+      "score_p05": 0.191397317801,
+      "score_p50": 0.328692473106,
+      "score_p95": 0.550401051027,
+      "rank_p05": 8.0,
+      "rank_median": 9.0,
+      "rank_p95": 9.0,
+      "top3_frequency": 0.0,
+      "within_one_baseline_rank_frequency": 0.9663,
+      "median_gap_Aviation and connectivity": -0.067156179136,
+      "median_gap_Innovation": 0.050276591464,
+      "median_gap_Market": -0.391619573941,
+      "median_gap_Public commitment": -0.553458637644,
+      "median_gap_Digital context": -0.085240818451
+    }
+  ],
+  "rank_moves": {
+    "total": 126,
+    "unchanged": 80,
+    "largest": 2.0
+  },
+  "examples": [
+    {
+      "year": 2024,
+      "region_i": "Guangdong",
+      "region_j": "Tianjin",
+      "net_gap": 0.005081726744,
+      "gross_distance": 0.222392341007,
+      "mixed_signs": true,
+      "qualifies": true,
+      "cancelled_share": 0.97714972233,
+      "contribution_Aviation and connectivity": -0.013538695758,
+      "contribution_Innovation": -0.074847519171,
+      "contribution_Market": 0.015376340632,
+      "contribution_Public commitment": 0.098360693243,
+      "contribution_Digital context": -0.020269092202
+    },
+    {
+      "year": 2024,
+      "region_i": "Shanghai",
+      "region_j": "Zhejiang",
+      "net_gap": 0.24210334129,
+      "gross_distance": 0.281853430345,
+      "mixed_signs": true,
+      "qualifies": false,
+      "cancelled_share": 0.14103106358,
+      "contribution_Aviation and connectivity": 0.156362802205,
+      "contribution_Innovation": 0.019686704382,
+      "contribution_Market": 0.022561958962,
+      "contribution_Public commitment": -0.019875044528,
+      "contribution_Digital context": 0.063366920268
+    }
+  ],
+  "permutation": [
+    {
+      "scope": "endpoint",
+      "observed_count": 4,
+      "null_mean": 7.2004,
+      "null_p05": 3,
+      "null_median": 7,
+      "null_p95": 13,
+      "upper_tail_plus_one": 0.91800819918,
+      "draws": 10000
+    },
+    {
+      "scope": "all_years",
+      "observed_count": 32,
+      "null_mean": 122.635,
+      "null_p05": 67,
+      "null_median": 118,
+      "null_p95": 197,
+      "upper_tail_plus_one": 0.99900009999,
+      "draws": 10000
+    },
+    {
+      "scope": "endpoint_mixed",
+      "observed_count": 19,
+      "null_mean": 33.7298,
+      "null_p05": 30,
+      "null_median": 34,
+      "null_p95": 36,
+      "upper_tail_plus_one": 1.0,
+      "draws": 10000
+    },
+    {
+      "scope": "all_years_mixed",
+      "observed_count": 240,
+      "null_mean": 506.2068,
+      "null_p05": 454,
+      "null_median": 512,
+      "null_p95": 538,
+      "upper_tail_plus_one": 1.0,
+      "draws": 10000
+    }
+  ],
+  "thresholds_2024": [
+    {
+      "year": 2024,
+      "net_max": 0.025,
+      "gross_min": 0.05,
+      "qualified_count": 3,
+      "pairs": 36,
+      "share": 0.083333333333
+    },
+    {
+      "year": 2024,
+      "net_max": 0.025,
+      "gross_min": 0.1,
+      "qualified_count": 2,
+      "pairs": 36,
+      "share": 0.055555555556
+    },
+    {
+      "year": 2024,
+      "net_max": 0.025,
+      "gross_min": 0.15,
+      "qualified_count": 2,
+      "pairs": 36,
+      "share": 0.055555555556
+    },
+    {
+      "year": 2024,
+      "net_max": 0.05,
+      "gross_min": 0.05,
+      "qualified_count": 5,
+      "pairs": 36,
+      "share": 0.138888888889
+    },
+    {
+      "year": 2024,
+      "net_max": 0.05,
+      "gross_min": 0.1,
+      "qualified_count": 4,
+      "pairs": 36,
+      "share": 0.111111111111
+    },
+    {
+      "year": 2024,
+      "net_max": 0.05,
+      "gross_min": 0.15,
+      "qualified_count": 4,
+      "pairs": 36,
+      "share": 0.111111111111
+    },
+    {
+      "year": 2024,
+      "net_max": 0.1,
+      "gross_min": 0.05,
+      "qualified_count": 8,
+      "pairs": 36,
+      "share": 0.222222222222
+    },
+    {
+      "year": 2024,
+      "net_max": 0.1,
+      "gross_min": 0.1,
+      "qualified_count": 6,
+      "pairs": 36,
+      "share": 0.166666666667
+    },
+    {
+      "year": 2024,
+      "net_max": 0.1,
+      "gross_min": 0.15,
+      "qualified_count": 5,
+      "pairs": 36,
+      "share": 0.138888888889
+    }
+  ],
+  "dimensionality": [
+    {
+      "sample": "pooled",
+      "rows": 135,
+      "indicators": 11,
+      "kmo": 0.753156024854,
+      "bartlett_chisq": 1642.604629141032,
+      "bartlett_df": 55,
+      "bartlett_independence_reference_p": 1.74663797367e-307,
+      "pc1_share": 0.564314579487,
+      "pc2_share": 0.154370121817
+    },
+    {
+      "sample": "year_demeaned",
+      "rows": 135,
+      "indicators": 11,
+      "kmo": 0.760876314502,
+      "bartlett_chisq": 1634.185476821699,
+      "bartlett_df": 55,
+      "bartlett_independence_reference_p": 1.02643881761e-305,
+      "pc1_share": 0.548931602886,
+      "pc2_share": 0.169152065695
+    }
+  ],
+  "sensitivity": [
+    {
+      "design": "Only transport-airport density in aviation",
+      "year": 2024,
+      "region": "Beijing",
+      "score": 0.712473242283,
+      "rank": 2.0,
+      "rho_vs_baseline": 0.983333333333,
+      "tau_b_vs_baseline": 0.944444444444
+    },
+    {
+      "design": "Only throughput per resident in aviation",
+      "year": 2024,
+      "region": "Beijing",
+      "score": 0.843183902181,
+      "rank": 1.0,
+      "rho_vs_baseline": 0.966666666667,
+      "tau_b_vs_baseline": 0.888888888889
+    },
+    {
+      "design": "Omit technology transactions",
+      "year": 2024,
+      "region": "Beijing",
+      "score": 0.776329771273,
+      "rank": 2.0,
+      "rho_vs_baseline": 1.0,
+      "tau_b_vs_baseline": 1.0
+    },
+    {
+      "design": "Omit cumulative UAS degree approvals",
+      "year": 2024,
+      "region": "Beijing",
+      "score": 0.829870946578,
+      "rank": 1.0,
+      "rho_vs_baseline": 0.95,
+      "tau_b_vs_baseline": 0.833333333333
+    },
+    {
+      "design": "Omit optical cable density",
+      "year": 2024,
+      "region": "Beijing",
+      "score": 0.818135774139,
+      "rank": 1.0,
+      "rho_vs_baseline": 0.966666666667,
+      "tau_b_vs_baseline": 0.888888888889
+    },
+    {
+      "design": "Only fixed broadband in digital",
+      "year": 2024,
+      "region": "Beijing",
+      "score": 0.797344513859,
+      "rank": 1.0,
+      "rho_vs_baseline": 0.95,
+      "tau_b_vs_baseline": 0.833333333333
+    },
+    {
+      "design": "Only mobile subscriptions in digital",
+      "year": 2024,
+      "region": "Beijing",
+      "score": 0.83892703442,
+      "rank": 1.0,
+      "rho_vs_baseline": 0.966666666667,
+      "tau_b_vs_baseline": 0.888888888889
+    },
+    {
+      "design": "Only optical cable density in digital",
+      "year": 2024,
+      "region": "Beijing",
+      "score": 0.697214168417,
+      "rank": 2.0,
+      "rho_vs_baseline": 1.0,
+      "tau_b_vs_baseline": 1.0
+    },
+    {
+      "design": "Omit digital context",
+      "year": 2024,
+      "region": "Beijing",
+      "score": 0.805324759852,
+      "rank": 1.0,
+      "rho_vs_baseline": 0.983333333333,
+      "tau_b_vs_baseline": 0.944444444444
+    },
+    {
+      "design": "Omit public commitment",
+      "year": 2024,
+      "region": "Beijing",
+      "score": 0.73527380995,
+      "rank": 2.0,
+      "rho_vs_baseline": 0.9,
+      "tau_b_vs_baseline": 0.777777777778
+    },
+    {
+      "design": "Omit household market context",
+      "year": 2024,
+      "region": "Beijing",
+      "score": 0.754415478609,
+      "rank": 2.0,
+      "rho_vs_baseline": 0.966666666667,
+      "tau_b_vs_baseline": 0.888888888889
+    },
+    {
+      "design": "Scale transport-airport count by population",
+      "year": 2024,
+      "region": "Beijing",
+      "score": 0.764746784126,
+      "rank": 1.0,
+      "rho_vs_baseline": 0.933333333333,
+      "tau_b_vs_baseline": 0.833333333333
+    },
+    {
+      "design": "Use revised 2023 R&D bulletin comparison",
+      "year": 2024,
+      "region": "Beijing",
+      "score": 0.777828572232,
+      "rank": 2.0,
+      "rho_vs_baseline": 1.0,
+      "tau_b_vs_baseline": 1.0
+    }
+  ],
+  "monetary": [
+    {
+      "prices": "nominal",
+      "first_year": 2010,
+      "sample": "pooled",
+      "rows": 135,
+      "pearson_r": 0.974807056102,
+      "two_indicator_vif": 20.100016324685
+    },
+    {
+      "prices": "nominal",
+      "first_year": 2010,
+      "sample": "year_demeaned",
+      "rows": 135,
+      "pearson_r": 0.959119434999,
+      "two_indicator_vif": 12.485967425763
+    },
+    {
+      "prices": "nominal",
+      "first_year": 2013,
+      "sample": "pooled",
+      "rows": 108,
+      "pearson_r": 0.96989750128,
+      "two_indicator_vif": 16.863737139208
+    },
+    {
+      "prices": "nominal",
+      "first_year": 2013,
+      "sample": "year_demeaned",
+      "rows": 108,
+      "pearson_r": 0.957870615666,
+      "two_indicator_vif": 12.123580459832
+    },
+    {
+      "prices": "real",
+      "first_year": 2010,
+      "sample": "pooled",
+      "rows": 135,
+      "pearson_r": 0.968311919296,
+      "two_indicator_vif": 16.032828319152
+    },
+    {
+      "prices": "real",
+      "first_year": 2010,
+      "sample": "year_demeaned",
+      "rows": 135,
+      "pearson_r": 0.953940667807,
+      "two_indicator_vif": 11.111456516431
+    },
+    {
+      "prices": "real",
+      "first_year": 2013,
+      "sample": "pooled",
+      "rows": 108,
+      "pearson_r": 0.961450520922,
+      "two_indicator_vif": 13.22525726838
+    },
+    {
+      "prices": "real",
+      "first_year": 2013,
+      "sample": "year_demeaned",
+      "rows": 108,
+      "pearson_r": 0.95121678733,
+      "two_indicator_vif": 10.505677827542
+    }
+  ],
+  "external": [
+    {
+      "year": 2024,
+      "metric": "Wang et al. national low-altitude development rank",
+      "n": 9,
+      "spearman_rho": 0.4,
+      "kendall_tau_b": 0.111111111111,
+      "common_top_three": 1.0,
+      "binary_median_difference": null,
+      "mc_p05_rho": 0.15,
+      "mc_median_rho": 0.4,
+      "mc_p95_rho": 0.45,
+      "recent_ga_index_rho": 0.366666666667
+    },
+    {
+      "year": 2020,
+      "metric": "CAAC first-batch test-area host",
+      "n": 9,
+      "spearman_rho": 0.310529501704,
+      "kendall_tau_b": 0.267261241912,
+      "common_top_three": null,
+      "binary_median_difference": 0.075175937576,
+      "mc_p05_rho": 0.103509833901,
+      "mc_median_rho": 0.207019667803,
+      "mc_p95_rho": 0.310529501704,
+      "recent_ga_index_rho": null
+    },
+    {
+      "year": 2023,
+      "metric": "CAAC UAS licence-holder count",
+      "n": 9,
+      "spearman_rho": -0.533333333333,
+      "kendall_tau_b": -0.388888888889,
+      "common_top_three": 0.0,
+      "binary_median_difference": null,
+      "mc_p05_rho": -0.666666666667,
+      "mc_median_rho": -0.4,
+      "mc_p95_rho": -0.316666666667,
+      "recent_ga_index_rho": -0.55
+    },
+    {
+      "year": 2023,
+      "metric": "CAAC UAS licence holders per 10,000 residents",
+      "n": 9,
+      "spearman_rho": -0.366666666667,
+      "kendall_tau_b": -0.444444444444,
+      "common_top_three": 1.0,
+      "binary_median_difference": null,
+      "mc_p05_rho": -0.516666666667,
+      "mc_median_rho": -0.383333333333,
+      "mc_p95_rho": -0.283333333333,
+      "recent_ga_index_rho": -0.5
+    }
+  ],
+  "matched_ga": [
+    {
+      "year": 2022,
+      "rank_rho": 1.0,
+      "rank_tau_b": 1.0,
+      "largest_rank_change": 0.0
+    },
+    {
+      "year": 2023,
+      "rank_rho": 0.983333333333,
+      "rank_tau_b": 0.944444444444,
+      "largest_rank_change": 1.0
+    },
+    {
+      "year": 2024,
+      "rank_rho": 0.983333333333,
+      "rank_tau_b": 0.944444444444,
+      "largest_rank_change": 1.0
+    }
+  ],
+  "gap_stability": [
+    {
+      "region": "Beijing",
+      "domain": "Aviation and connectivity",
+      "sum": 0,
+      "count": 54
+    },
+    {
+      "region": "Beijing",
+      "domain": "Digital context",
+      "sum": 0,
+      "count": 54
+    },
+    {
+      "region": "Beijing",
+      "domain": "Innovation",
+      "sum": 0,
+      "count": 54
+    },
+    {
+      "region": "Beijing",
+      "domain": "Market",
+      "sum": 0,
+      "count": 54
+    },
+    {
+      "region": "Beijing",
+      "domain": "Public commitment",
+      "sum": 0,
+      "count": 54
+    },
+    {
+      "region": "Chongqing",
+      "domain": "Aviation and connectivity",
+      "sum": 0,
+      "count": 54
+    },
+    {
+      "region": "Chongqing",
+      "domain": "Digital context",
+      "sum": 36,
+      "count": 54
+    },
+    {
+      "region": "Chongqing",
+      "domain": "Innovation",
+      "sum": 54,
+      "count": 54
+    },
+    {
+      "region": "Chongqing",
+      "domain": "Market",
+      "sum": 0,
+      "count": 54
+    },
+    {
+      "region": "Chongqing",
+      "domain": "Public commitment",
+      "sum": 54,
+      "count": 54
+    },
+    {
+      "region": "Guangdong",
+      "domain": "Aviation and connectivity",
+      "sum": 27,
+      "count": 54
+    },
+    {
+      "region": "Guangdong",
+      "domain": "Digital context",
+      "sum": 52,
+      "count": 54
+    },
+    {
+      "region": "Guangdong",
+      "domain": "Innovation",
+      "sum": 3,
+      "count": 54
+    },
+    {
+      "region": "Guangdong",
+      "domain": "Market",
+      "sum": 54,
+      "count": 54
+    },
+    {
+      "region": "Guangdong",
+      "domain": "Public commitment",
+      "sum": 0,
+      "count": 54
+    },
+    {
+      "region": "Jiangsu",
+      "domain": "Aviation and connectivity",
+      "sum": 13,
+      "count": 54
+    },
+    {
+      "region": "Jiangsu",
+      "domain": "Digital context",
+      "sum": 0,
+      "count": 54
+    },
+    {
+      "region": "Jiangsu",
+      "domain": "Innovation",
+      "sum": 9,
+      "count": 54
+    },
+    {
+      "region": "Jiangsu",
+      "domain": "Market",
+      "sum": 0,
+      "count": 54
+    },
+    {
+      "region": "Jiangsu",
+      "domain": "Public commitment",
+      "sum": 0,
+      "count": 54
+    },
+    {
+      "region": "Shaanxi",
+      "domain": "Aviation and connectivity",
+      "sum": 54,
+      "count": 54
+    },
+    {
+      "region": "Shaanxi",
+      "domain": "Digital context",
+      "sum": 54,
+      "count": 54
+    },
+    {
+      "region": "Shaanxi",
+      "domain": "Innovation",
+      "sum": 0,
+      "count": 54
+    },
+    {
+      "region": "Shaanxi",
+      "domain": "Market",
+      "sum": 54,
+      "count": 54
+    },
+    {
+      "region": "Shaanxi",
+      "domain": "Public commitment",
+      "sum": 54,
+      "count": 54
+    },
+    {
+      "region": "Shanghai",
+      "domain": "Aviation and connectivity",
+      "sum": 0,
+      "count": 54
+    },
+    {
+      "region": "Shanghai",
+      "domain": "Digital context",
+      "sum": 0,
+      "count": 54
+    },
+    {
+      "region": "Shanghai",
+      "domain": "Innovation",
+      "sum": 0,
+      "count": 54
+    },
+    {
+      "region": "Shanghai",
+      "domain": "Market",
+      "sum": 0,
+      "count": 54
+    },
+    {
+      "region": "Shanghai",
+      "domain": "Public commitment",
+      "sum": 0,
+      "count": 54
+    },
+    {
+      "region": "Sichuan",
+      "domain": "Aviation and connectivity",
+      "sum": 54,
+      "count": 54
+    },
+    {
+      "region": "Sichuan",
+      "domain": "Digital context",
+      "sum": 54,
+      "count": 54
+    },
+    {
+      "region": "Sichuan",
+      "domain": "Innovation",
+      "sum": 33,
+      "count": 54
+    },
+    {
+      "region": "Sichuan",
+      "domain": "Market",
+      "sum": 54,
+      "count": 54
+    },
+    {
+      "region": "Sichuan",
+      "domain": "Public commitment",
+      "sum": 54,
+      "count": 54
+    },
+    {
+      "region": "Tianjin",
+      "domain": "Aviation and connectivity",
+      "sum": 0,
+      "count": 54
+    },
+    {
+      "region": "Tianjin",
+      "domain": "Digital context",
+      "sum": 0,
+      "count": 54
+    },
+    {
+      "region": "Tianjin",
+      "domain": "Innovation",
+      "sum": 0,
+      "count": 54
+    },
+    {
+      "region": "Tianjin",
+      "domain": "Market",
+      "sum": 54,
+      "count": 54
+    },
+    {
+      "region": "Tianjin",
+      "domain": "Public commitment",
+      "sum": 54,
+      "count": 54
+    },
+    {
+      "region": "Zhejiang",
+      "domain": "Aviation and connectivity",
+      "sum": 0,
+      "count": 54
+    },
+    {
+      "region": "Zhejiang",
+      "domain": "Digital context",
+      "sum": 0,
+      "count": 54
+    },
+    {
+      "region": "Zhejiang",
+      "domain": "Innovation",
+      "sum": 3,
+      "count": 54
+    },
+    {
+      "region": "Zhejiang",
+      "domain": "Market",
+      "sum": 0,
+      "count": 54
+    },
+    {
+      "region": "Zhejiang",
+      "domain": "Public commitment",
+      "sum": 0,
+      "count": 54
+    }
+  ],
+  "input_sha256": {
+    "panel.csv": "c8eae072647b96cd043f81fa55d728a9b67d16b2f920cf4ac3a5a635194e285a",
+    "dictionary.csv": "980395175c1c85759abf40110c19237bd135619e05ff35fb43dd1d16455deec3",
+    "extension_panel.csv": "315190eab454a32934b0deef154ce78c49cdf547d9aeda9f834d5e2b9a717e9a",
+    "extension_dictionary.csv": "5f79fee3757e49fc9643137f7999c6a9575b74a97bbe20ab35b8f7e576afdfa5",
+    "monetary_audit.csv": "57f5a047eb63f0629f7966c345955c29de8912281e9c74644f2a9c93ee41d673",
+    "supplemental_ga.csv": "a73867b9485cd2336f9d79f2d7376a0245e5a6b7fd389518257df553df2235af",
+    "airport_per_capita.csv": "4bca7bd92446f1430f12b61375f3c17a03ac2947b7c90cefa1caea7cbce2956d",
+    "external.csv": "c91da6e19323e9b84ac9ca27fedee7230da9b09fc1213d56ed63efe3e902af16",
+    "rd_revision_2023.csv": "8d963f7da0bd8c75f0228a6bacef9c9f85b50ecf93e720b3fb9cc169257af0db",
+    "raw_cells.csv": "fa22964ee2686a08a366e2b57b17576f72280faa0c6a1e26f61f1b16cf68989e",
+    "caac_licensed_pilots.csv": "c0c6e92af542cc7b983539f55301572ab9dd770230865f02df5276259eba02b1"
+  }
+}
